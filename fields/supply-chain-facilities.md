@@ -1,11 +1,11 @@
 ---
 title: "Entry-level supply chain and facilities jobs at space companies (new grad 2026 and 2027)"
-description: "16 open entry-level supply chain and facilities roles at space companies in the US (US Space Force, Relativity Space, Lockheed Martin, Blue Origin and more), updated daily."
+description: "11 open entry-level supply chain and facilities roles at space companies in the US (US Space Force, Relativity Space, Lockheed Martin, Frontgrade Technologies and more), updated daily."
 ---
 
 # Entry-level supply chain and facilities jobs at space companies (new grad 2026 and 2027)
 
-**16 open in the United States at 10 companies, most at US Space Force, Relativity Space, Lockheed Martin, Blue Origin, Sierra Space. Updated 28 Nov 2026.**
+**11 open in the United States at 7 companies, most at US Space Force, Relativity Space, Lockheed Martin, Frontgrade Technologies, Rocket Lab. Updated 29 Nov 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/supply-chain-facilities?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,19 +13,14 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Frontgrade Technologies** | [Inventory Control Clerk I](https://spacejobs.now/jobs/frontgrade/inventory-control-clerk-i?utm_source=github&utm_medium=new-grad-list) | Carlsbad, CA | $18.45–$22.15/hr | Nov 23 |
 | **US Space Force** | [FUEL Distribution Systems Mechanic](https://spacejobs.now/jobs/us-space-force/fuel-distribution-systems-mechanic?utm_source=github&utm_medium=new-grad-list) | Patrick AFB, FL | $64,802–$75,508/yr | Nov 20 |
 | **US Space Force** | [Utility Systems Operator](https://spacejobs.now/jobs/us-space-force/utility-systems-operator?utm_source=github&utm_medium=new-grad-list) | Schriever AFB, CO | $66,179–$77,198/yr | Nov 18 |
 | **Lockheed Martin** | [Purchasing & Material Administration Analyst Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/purchasing-material-administration-analyst-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $55,700–$103,400/yr | Nov 17 |
 | **SpaceX** | [Operations Engineer (Starship)](https://spacejobs.now/jobs/spacex/operations-engineer-starship?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA and 1 more |  | Nov 17 |
 | **US Space Force** | [Maintenance Mechanic](https://spacejobs.now/jobs/us-space-force/maintenance-mechanic?utm_source=github&utm_medium=new-grad-list) | Patrick AFB, FL | $64,801–$75,508/yr | Nov 6 |
-| **Axiom Space** | [Buyer I](https://spacejobs.now/jobs/axiom-space/buyer-i?utm_source=github&utm_medium=new-grad-list) | Houston, TX |  | Nov 4 |
 | **E-Space** | [Junior Facilities Maintenance Technician](https://spacejobs.now/jobs/e-space/junior-facilities-maintenance-technician?utm_source=github&utm_medium=new-grad-list) | Arlington, TX |  | Nov 3 |
-| **Blue Origin** | [Facilities Design Civil Engineer I](https://spacejobs.now/jobs/blue-origin/facilities-design-civil-engineer-i?utm_source=github&utm_medium=new-grad-list) | Space Coast, FL |  | Nov 3 |
-| **Amentum** | [Logistics Specialist I](https://spacejobs.now/jobs/amentum/logistics-specialist-i?utm_source=github&utm_medium=new-grad-list) | FL | $28.71/hr | Nov 3 |
 | **Relativity Space** | [Logistics Specialist I - Transportation](https://spacejobs.now/jobs/relativity-space/logistics-specialist-i-transportation?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, Florida | $19.18–$28.76/hr | Oct 29 |
 | **Relativity Space** | [Logistics Specialist I - Inventory](https://spacejobs.now/jobs/relativity-space/logistics-specialist-i-inventory?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, Florida | $19.18–$28.76/hr | Oct 29 |
 | **Rocket Lab** | [Production Planner I](https://spacejobs.now/jobs/rocket-lab/production-planner-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $63,000–$79,000/yr | Oct 2 |
 | **Lockheed Martin** | [Manufacturing Support Team Member / Buy Part Planner - Level 1](https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-team-member-buy-part-planner-level-1?utm_source=github&utm_medium=new-grad-list) | Highlands Ranch, CO | $55,700–$103,400/yr | Oct 1 |
-| **Sierra Space** | [Logistics Specialist I](https://spacejobs.now/jobs/sierra-space/logistics-specialist-i?utm_source=github&utm_medium=new-grad-list) | Louisville, CO | $19.89–$27.35/hr | Oct 1 |
-| **Blue Origin** | [Facilities Engineering Design Mechanical Engineer I](https://spacejobs.now/jobs/blue-origin/facilities-engineering-design-mechanical-engineer-i?utm_source=github&utm_medium=new-grad-list) | Space Coast, FL | $81,313–$113,838/yr | Aug 20 |
-| **Sierra Space** | [Facilities Technician I (Contractor)](https://spacejobs.now/jobs/sierra-space/facilities-technician-i-contractor?utm_source=github&utm_medium=new-grad-list) | Middleton, WI |  | Apr 30 |

@@ -1,11 +1,11 @@
 ---
 title: "Entry-level space and aerospace jobs in Alabama (new grad 2026 and 2027)"
-description: "21 open entry-level space jobs in Alabama (Blue Origin, Lockheed Martin, United Launch Alliance, Amentum and more), updated daily."
+description: "9 open entry-level space jobs in Alabama (Lockheed Martin, United Launch Alliance and more), updated daily."
 ---
 
 # Entry-level space and aerospace jobs in Alabama (new grad 2026 and 2027)
 
-**21 open at 4 companies, most at Blue Origin, Lockheed Martin, United Launch Alliance, Amentum. Updated 28 Nov 2026.**
+**9 open at 2 companies, most at Lockheed Martin, United Launch Alliance. Updated 29 Nov 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/alabama?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -19,18 +19,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **United Launch Alliance** | [Electrical Test Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/electrical-test-engineer-1?utm_source=github&utm_medium=new-grad-list) | Decatur, AL | $61,657–$102,762/yr | Nov 21 |
 | **Lockheed Martin** | [Electro Mechanical Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Huntsville, AL | $58,200–$108,200/yr | Nov 20 |
 | **Lockheed Martin** | [Project Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/project-engineer-associate-early-career?utm_source=github&utm_medium=new-grad-list) | Huntsville, AL and 1 more | $58,200–$121,700/yr | Nov 18 |
-| **Amentum** | [Software Tools Developer, Entry Level](https://spacejobs.now/jobs/amentum/software-tools-developer-entry-level?utm_source=github&utm_medium=new-grad-list) | Huntsville, AL |  | Nov 3 |
 | **United Launch Alliance** | [Systems Test Engineer 1 (3x12 Fri-Sun Day Shift)](https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-1-3x12-fri-sun-day-shift?utm_source=github&utm_medium=new-grad-list) | Decatur, AL |  | Oct 30 |
 | **United Launch Alliance** | [Material & Process Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/material-process-engineer-1?utm_source=github&utm_medium=new-grad-list) | Decatur, AL |  | Oct 30 |
 | **United Launch Alliance** | [Weld Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/weld-engineer-1?utm_source=github&utm_medium=new-grad-list) | Decatur, AL |  | Oct 30 |
-| **Blue Origin** | [Engineer - Quality I (Machine Shops) - Early Career (2027 Starts) (Evergreen)](https://spacejobs.now/jobs/blue-origin/engineer-quality-i-machine-shops-early-career-2027-starts-evergreen?utm_source=github&utm_medium=new-grad-list) | Huntsville, AL | $75,289–$105,404/yr | Oct 28 |
-| **Blue Origin** | [Engineer - Materials & Processes I (Propulsion) - Early Career (Evergreen)](https://spacejobs.now/jobs/blue-origin/engineer-materials-processes-i-propulsion-early-career-evergreen?utm_source=github&utm_medium=new-grad-list) | Huntsville, AL | $81,313–$113,838/yr | Oct 22 |
-| **Amentum** | [Structural Analyst, Early Career (ES2)](https://spacejobs.now/jobs/amentum/structural-analyst-early-career-es2?utm_source=github&utm_medium=new-grad-list) | Huntsville, AL |  | Oct 14 |
-| **Blue Origin** | [Manufacturing Engineer I - Early Career & New Graduate Rotation (2027 Starts)](https://spacejobs.now/jobs/blue-origin/manufacturing-engineer-i-early-career-new-graduate-rotation-2027-starts?utm_source=github&utm_medium=new-grad-list) | Seattle, WA and 4 more | $69,015–$96,621/yr | Sep 10 |
-| **Blue Origin** | [Aerospace Systems Engineer I – Early Career & New Graduate Rotation (2027 Starts)](https://spacejobs.now/jobs/blue-origin/aerospace-systems-engineer-i-early-career-new-graduate-rotation-2027-starts?utm_source=github&utm_medium=new-grad-list) | Seattle, WA and 4 more | $74,537–$104,351/yr | Sep 10 |
-| **Blue Origin** | [Test Engineer I - Early Career & New Graduate Rotation (2027 Starts)](https://spacejobs.now/jobs/blue-origin/test-engineer-i-early-career-new-graduate-rotation-2027-starts?utm_source=github&utm_medium=new-grad-list) | Seattle, WA and 4 more | $74,537–$104,351/yr | Sep 10 |
-| **Blue Origin** | [Structural & Mechanical Engineer I - Early Career & New Graduate Rotation (2027 Starts)](https://spacejobs.now/jobs/blue-origin/structural-mechanical-engineer-i-early-career-new-graduate-rotation-2027-starts?utm_source=github&utm_medium=new-grad-list) | Seattle, WA and 4 more | $81,313–$113,838/yr | Sep 10 |
-| **Blue Origin** | [Avionics / Embedded Software Engineer I - Early Career & New Graduate Rotation (2027 Starts)](https://spacejobs.now/jobs/blue-origin/avionics-embedded-software-engineer-i-early-career-new-graduate-rotation-2027-starts?utm_source=github&utm_medium=new-grad-list) | Seattle, WA and 4 more | $101,405–$141,966/yr | Sep 10 |
-| **Blue Origin** | [Guidance, Navigation & Control Engineer I - Early Career & New Graduate Rotation (2027 Starts)](https://spacejobs.now/jobs/blue-origin/guidance-navigation-control-engineer-i-early-career-new-graduate-rotation-2027-starts?utm_source=github&utm_medium=new-grad-list) | Seattle, WA and 4 more | $87,816–$122,942/yr | Sep 10 |
-| **Blue Origin** | [Fluid Systems & Propulsion Engineer I – Early Career & New Graduate Rotation (2027 Starts)](https://spacejobs.now/jobs/blue-origin/fluid-systems-propulsion-engineer-i-early-career-new-graduate-rotation-2027-starts?utm_source=github&utm_medium=new-grad-list) | Seattle, WA and 4 more | $74,537–$104,351/yr | Sep 10 |
-| **Amentum** | [SLS Orion Trajectory Analyst, Entry Level (ES2)](https://spacejobs.now/jobs/amentum/sls-orion-trajectory-analyst-entry-level-es2?utm_source=github&utm_medium=new-grad-list) | Huntsville, AL |  | Jul 16 |

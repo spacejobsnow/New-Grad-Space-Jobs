@@ -1,11 +1,11 @@
 ---
 title: "Entry-level avionics and electrical jobs at space companies (new grad 2026 and 2027)"
-description: "32 open entry-level avionics and electrical roles at space companies in the US (SpaceX, NASA Jet Propulsion Laboratory (JPL), Firefly Aerospace, Rocket Lab and more), updated daily."
+description: "29 open entry-level avionics and electrical roles at space companies in the US (SpaceX, NASA Jet Propulsion Laboratory (JPL), Rocket Lab, True Anomaly and more), updated daily."
 ---
 
 # Entry-level avionics and electrical jobs at space companies (new grad 2026 and 2027)
 
-**32 open in the United States at 16 companies, most at SpaceX, NASA Jet Propulsion Laboratory (JPL), Firefly Aerospace, Rocket Lab, True Anomaly. Updated 28 Nov 2026.**
+**29 open in the United States at 14 companies, most at SpaceX, NASA Jet Propulsion Laboratory (JPL), Rocket Lab, True Anomaly, Lockheed Martin. Updated 29 Nov 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/avionics-electrical?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -37,11 +37,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **NASA Jet Propulsion Laboratory (JPL)** | [Power Electronics Engineer I](https://spacejobs.now/jobs/jpl/power-electronics-engineer-i?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $97,656–$114,192/yr | Oct 19 |
 | **SpaceX** | [FPGA Engineer (Starshield)](https://spacejobs.now/jobs/spacex/fpga-engineer-starshield?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Oct 14 |
 | **Star Catcher** | [Electrical Engineer](https://spacejobs.now/jobs/star-catcher/electrical-engineer?utm_source=github&utm_medium=new-grad-list) | Jacksonville, Florida |  | Oct 12 |
-| **Moog** | [Electronics Design Engineer I](https://spacejobs.now/jobs/moog/electronics-design-engineer-i?utm_source=github&utm_medium=new-grad-list) | Johnson City, TN | $75,000–$100,000/yr | Sep 23 |
 | **SpaceX** | [New Graduate Engineer, Power Generation (Starship)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-power-generation-starship?utm_source=github&utm_medium=new-grad-list) | Starbase, TX |  | Sep 11 |
-| **Blue Origin** | [Electrical Engineer I – Early Career & New Graduate Rotation (2027 Starts)](https://spacejobs.now/jobs/blue-origin/electrical-engineer-i-early-career-new-graduate-rotation-2027-starts?utm_source=github&utm_medium=new-grad-list) | Seattle, WA | $87,816–$122,942/yr | Sep 10 |
 | **Frontgrade Technologies** | [Digital Hardware Engineer II](https://spacejobs.now/jobs/frontgrade/digital-hardware-engineer-ii?utm_source=github&utm_medium=new-grad-list) | Colorado Springs, CO | $84,000–$105,000/yr | Aug 20 |
-| **Blue Origin** | [ASIC Engineer - Early Career](https://spacejobs.now/jobs/blue-origin/asic-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | Seattle, WA | $129,032–$180,644/yr | Aug 20 |
 | **SpaceX** | [New Graduate Engineer, Electrical (Starship)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-electrical-starship?utm_source=github&utm_medium=new-grad-list) | Starbase, TX |  | Aug 19 |
 | **SpaceX** | [New Graduate Engineer, Electrical - '26/'27 (Starlink)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-electrical-26-27-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA and 1 more |  | Aug 14 |
 | **True Anomaly** | [Electrical Engineer I- IIII (eGSE)](https://spacejobs.now/jobs/true-anomaly/electrical-engineer-i-iiii-egse?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $90,000–$110,000/yr | Jan 21 |

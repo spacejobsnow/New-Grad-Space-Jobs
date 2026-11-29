@@ -1,7 +1,7 @@
 {
  "source": "SpaceJobs.Now (https://spacejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "jobs": [
   {
    "company": "Rocket Lab",
@@ -133,20 +133,6 @@
   },
   {
    "company": "United Launch Alliance",
-   "title": "Manufacturing Engineer 1",
-   "location": "Pueblo, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$61,658\u2013$102,764/yr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-11-25",
-   "url": "https://spacejobs.now/jobs/united-launch-alliance/manufacturing-engineer-1?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "United Launch Alliance",
    "title": "Systems Test Engineer 1",
    "location": "Pueblo, CO",
    "in_us": true,
@@ -158,6 +144,20 @@
    "field": "systems-test",
    "posted": "2026-11-25",
    "url": "https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-1?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "United Launch Alliance",
+   "title": "Manufacturing Engineer 1",
+   "location": "Pueblo, CO",
+   "in_us": true,
+   "states": [
+    "CO"
+   ],
+   "pay": "$61,658\u2013$102,764/yr",
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-11-25",
+   "url": "https://spacejobs.now/jobs/united-launch-alliance/manufacturing-engineer-1?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Lockheed Martin",
@@ -444,6 +444,20 @@
    "field": "systems-test",
    "posted": "2026-11-23",
    "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineer-associate-early-career?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Frontgrade Technologies",
+   "title": "Inventory Control Clerk I",
+   "location": "Carlsbad, CA",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$18.45\u2013$22.15/hr",
+   "term": null,
+   "field": "supply-chain-facilities",
+   "posted": "2026-11-23",
+   "url": "https://spacejobs.now/jobs/frontgrade/inventory-control-clerk-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Lockheed Martin",
@@ -741,6 +755,20 @@
    "field": "systems-test",
    "posted": "2026-11-19",
    "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Frontgrade Technologies",
+   "title": "Software Engineer I",
+   "location": "Colorado Springs, CO",
+   "in_us": true,
+   "states": [
+    "CO"
+   ],
+   "pay": "$65,000\u2013$80,000/yr",
+   "term": null,
+   "field": "ground-software",
+   "posted": "2026-11-19",
+   "url": "https://spacejobs.now/jobs/frontgrade/software-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Lockheed Martin",
@@ -1295,20 +1323,6 @@
    "url": "https://spacejobs.now/jobs/vast/compensation-analyst-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Axiom Space",
-   "title": "Mission Operations Engineer (Entry Level)",
-   "location": "Houston, TX",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "launch-mission-ops",
-   "posted": "2026-11-13",
-   "url": "https://spacejobs.now/jobs/axiom-space/mission-operations-engineer-entry-level?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Rocket Lab",
    "title": "IQC Inspector I",
    "location": "Silver Spring, MD",
@@ -1447,20 +1461,6 @@
    "url": "https://spacejobs.now/jobs/rocket-lab/test-and-launch-operations-engineer-i-avionics?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Sierra Space",
-   "title": "Software Engineer I - DevOps / DevSecOps",
-   "location": "Louisville, CO and 1 more",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$83,999\u2013$115,498/yr",
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-11-12",
-   "url": "https://spacejobs.now/jobs/sierra-space/software-engineer-i-devops-devsecops?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "OHB",
    "title": "Junior Plant Operator AFP (m/f/d)",
    "location": "Augsburg, Germany",
@@ -1499,20 +1499,6 @@
    "field": "propulsion",
    "posted": "2026-11-12",
    "url": "https://spacejobs.now/jobs/firefly-aerospace/propulsion-engineer-i-valves?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Solar PV Test Engineer III \u2013 Solar Center of Excellence",
-   "location": "Seattle, WA",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$121,023\u2013$169,432/yr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-11-12",
-   "url": "https://spacejobs.now/jobs/blue-origin/solar-pv-test-engineer-iii-solar-center-of-excellence?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
@@ -1569,34 +1555,6 @@
    "field": "mechanical-structures",
    "posted": "2026-11-11",
    "url": "https://spacejobs.now/jobs/relativity-space/vehicle-fluids-hardware-development-engineer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "The Aerospace Corporation",
-   "title": "Jr. Data Solutions and Software Engineer",
-   "location": "El Segundo, CA",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-11-11",
-   "url": "https://spacejobs.now/jobs/aerospace-corporation/jr-data-solutions-and-software-engineer?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Lunar Systems Administrator - Level 1",
-   "location": "Space Coast, FL",
-   "in_us": true,
-   "states": [
-    "FL"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-11-11",
-   "url": "https://spacejobs.now/jobs/blue-origin/lunar-systems-administrator-level-1?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Anduril",
@@ -1663,20 +1621,6 @@
    "field": "systems-test",
    "posted": "2026-11-10",
    "url": "https://spacejobs.now/jobs/thales-alenia-space/ingenieur-systeme-satcom-junior-h-f?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Sierra Space",
-   "title": "Manufacturing Specialist I - Tooling",
-   "location": "Louisville, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$73,231\u2013$100,714/yr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-11-10",
-   "url": "https://spacejobs.now/jobs/sierra-space/manufacturing-specialist-i-tooling?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Amazon Leo",
@@ -1943,20 +1887,6 @@
    "url": "https://spacejobs.now/jobs/bae-systems-space/space-operations-specialist-i-space-systems-ops-sustainment?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Amentum",
-   "title": "Early Career Spaceflight Hardware Propulsion Engineer",
-   "location": "Houston, TX",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-11-06",
-   "url": "https://spacejobs.now/jobs/amentum/early-career-spaceflight-hardware-propulsion-engineer?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "SpaceX",
    "title": "Site Reliability Engineer (Starlink)",
    "location": "Redmond, WA and 2 more",
@@ -2058,20 +1988,6 @@
    "url": "https://spacejobs.now/jobs/spacex/software-engineer-telemetry-top-secret-clearance-starlink?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Sierra Space",
-   "title": "Test Technician I",
-   "location": "Durham, NC",
-   "in_us": true,
-   "states": [
-    "NC"
-   ],
-   "pay": "$22.74\u2013$31.28/hr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-11-05",
-   "url": "https://spacejobs.now/jobs/sierra-space/test-technician-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "RTX",
    "title": "Mechanical Engineer I (Onsite)",
    "location": "El Segundo, CA",
@@ -2168,44 +2084,6 @@
    "field": "ground-software",
    "posted": "2026-11-04",
    "url": "https://spacejobs.now/jobs/spacex/site-reliability-engineer?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Axiom Space",
-   "title": "Buyer I",
-   "location": "Houston, TX",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "supply-chain-facilities",
-   "posted": "2026-11-04",
-   "url": "https://spacejobs.now/jobs/axiom-space/buyer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Airbus Defence and Space",
-   "title": "Microwave Instrument Digital & Signal Processing Engineer (entry-level)",
-   "location": "Getafe Area, Spain",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "rf-communications",
-   "posted": "2026-11-04",
-   "url": "https://spacejobs.now/jobs/airbus-defence-and-space/microwave-instrument-digital-signal-processing-engineer-entry-level?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Airbus Defence and Space",
-   "title": "Microwave Radiometer RF Engineer (entry level)",
-   "location": "Getafe Area, Spain",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "rf-communications",
-   "posted": "2026-11-04",
-   "url": "https://spacejobs.now/jobs/airbus-defence-and-space/microwave-radiometer-rf-engineer-entry-level?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
@@ -2332,62 +2210,6 @@
    "field": "avionics-electrical",
    "posted": "2026-11-03",
    "url": "https://spacejobs.now/jobs/x-bow-systems/junior-controls-engineer?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Vantor",
-   "title": "Junior Data Engineer (TS/SCI)",
-   "location": "Herndon, VA",
-   "in_us": true,
-   "states": [
-    "VA"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-11-03",
-   "url": "https://spacejobs.now/jobs/vantor/junior-data-engineer-ts-sci?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Facilities Design Civil Engineer I",
-   "location": "Space Coast, FL",
-   "in_us": true,
-   "states": [
-    "FL"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "supply-chain-facilities",
-   "posted": "2026-11-03",
-   "url": "https://spacejobs.now/jobs/blue-origin/facilities-design-civil-engineer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Amentum",
-   "title": "Software Tools Developer, Entry Level",
-   "location": "Huntsville, AL",
-   "in_us": true,
-   "states": [
-    "AL"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-11-03",
-   "url": "https://spacejobs.now/jobs/amentum/software-tools-developer-entry-level?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Amentum",
-   "title": "Logistics Specialist I",
-   "location": "FL",
-   "in_us": true,
-   "states": [
-    "FL"
-   ],
-   "pay": "$28.71/hr",
-   "term": null,
-   "field": "supply-chain-facilities",
-   "posted": "2026-11-03",
-   "url": "https://spacejobs.now/jobs/amentum/logistics-specialist-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
@@ -2552,20 +2374,6 @@
    "field": "gnc-flight-software",
    "posted": "2026-10-30",
    "url": "https://spacejobs.now/jobs/caci/nasa-moon-base-flight-software-systems-engineer?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Sierra Space",
-   "title": "Test Engineer I",
-   "location": "Durham, NC",
-   "in_us": true,
-   "states": [
-    "NC"
-   ],
-   "pay": "$73,175\u2013$100,615/yr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/sierra-space/test-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Eutelsat",
@@ -2733,20 +2541,6 @@
    "url": "https://spacejobs.now/jobs/boeing/entry-level-fabrication-specialist-preparing-and-painting?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "The Aerospace Corporation",
-   "title": "2027 Entry Level DSP & SDR Engineer",
-   "location": "Chantilly, VA",
-   "in_us": true,
-   "states": [
-    "VA"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "rf-communications",
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/aerospace-corporation/2027-entry-level-dsp-sdr-engineer?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Northrop Grumman",
    "title": "Systems Engineer \u2013 Space Superiority Missions",
    "location": "Dulles, VA",
@@ -2846,20 +2640,6 @@
   },
   {
    "company": "Firefly Aerospace",
-   "title": "AFP Operator I",
-   "location": "Briggs, TX",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-10-29",
-   "url": "https://spacejobs.now/jobs/firefly-aerospace/afp-operator-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Firefly Aerospace",
    "title": "Launch Vehicle Mechanisms Engineer I",
    "location": "Cedar Park, TX",
    "in_us": true,
@@ -2873,18 +2653,18 @@
    "url": "https://spacejobs.now/jobs/firefly-aerospace/launch-vehicle-mechanisms-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Blue Origin",
-   "title": "New Graduate - Business Rotation Program \u2013 (Spring / Summer / Fall 2027 Start Date)",
-   "location": "Seattle, WA",
+   "company": "Firefly Aerospace",
+   "title": "AFP Operator I",
+   "location": "Briggs, TX",
    "in_us": true,
    "states": [
-    "WA"
+    "TX"
    ],
-   "pay": "$145,188\u2013$203,263/yr",
+   "pay": null,
    "term": null,
-   "field": "business-programs",
+   "field": "manufacturing",
    "posted": "2026-10-29",
-   "url": "https://spacejobs.now/jobs/blue-origin/new-graduate-business-rotation-program-spring-summer-fall-2027-start-date?utm_source=github&utm_medium=new-grad-list"
+   "url": "https://spacejobs.now/jobs/firefly-aerospace/afp-operator-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Rocket Lab",
@@ -3053,34 +2833,6 @@
    "url": "https://spacejobs.now/jobs/firefly-aerospace/fluids-gse-design-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Blue Origin",
-   "title": "Integration Technician I",
-   "location": "Seattle, WA",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$24.74\u2013$34.63/hr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-10-28",
-   "url": "https://spacejobs.now/jobs/blue-origin/integration-technician-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Engineer - Quality I (Machine Shops) - Early Career (2027 Starts) (Evergreen)",
-   "location": "Huntsville, AL",
-   "in_us": true,
-   "states": [
-    "AL"
-   ],
-   "pay": "$75,289\u2013$105,404/yr",
-   "term": null,
-   "field": "quality-safety",
-   "posted": "2026-10-28",
-   "url": "https://spacejobs.now/jobs/blue-origin/engineer-quality-i-machine-shops-early-career-2027-starts-evergreen?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Viasat",
    "title": "Embedded Software Engineer, Early Career",
    "location": "Marlborough, MA",
@@ -3152,20 +2904,6 @@
    "url": "https://spacejobs.now/jobs/rocket-lab/electrical-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Sierra Space",
-   "title": "Production Support Technician I (Part-time)",
-   "location": "Middleton, WI",
-   "in_us": true,
-   "states": [
-    "WI"
-   ],
-   "pay": "$16\u2013$20/hr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-10-27",
-   "url": "https://spacejobs.now/jobs/sierra-space/production-support-technician-i-part-time?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Firefly Aerospace",
    "title": "Wire Harness Electrical Engineer I",
    "location": "Cedar Park, TX",
@@ -3206,32 +2944,6 @@
    "field": "manufacturing",
    "posted": "2026-10-26",
    "url": "https://spacejobs.now/jobs/ast-spacemobile/technician-i-1st-shift-site-2?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "The Aerospace Corporation",
-   "title": "2027 Quantum Photonics Scientist - Engineer I",
-   "location": "El Segundo, CA",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "science-imaging",
-   "posted": "2026-10-26",
-   "url": "https://spacejobs.now/jobs/aerospace-corporation/2027-quantum-photonics-scientist-engineer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Telespazio",
-   "title": "Junior Spacecraft Operations Engineer",
-   "location": "Fucino, Italy",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "launch-mission-ops",
-   "posted": "2026-10-26",
-   "url": "https://spacejobs.now/jobs/telespazio/junior-spacecraft-operations-engineer?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Northrop Grumman",
@@ -3330,20 +3042,6 @@
    "url": "https://spacejobs.now/jobs/firefly-aerospace/structures-engineer-i-spacecraft?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Blue Origin",
-   "title": "Test Engineer I - TeraWave",
-   "location": "Seattle, WA",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$81,313\u2013$113,838/yr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-10-23",
-   "url": "https://spacejobs.now/jobs/blue-origin/test-engineer-i-terawave?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Relativity Space",
    "title": "Environmental Test Technician I, First Shift",
    "location": "Long Beach, California",
@@ -3438,20 +3136,6 @@
    "field": "propulsion",
    "posted": "2026-10-22",
    "url": "https://spacejobs.now/jobs/firefly-aerospace/propulsion-engineer-i-spacecraft-engine-team?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Engineer - Materials & Processes I (Propulsion) - Early Career (Evergreen)",
-   "location": "Huntsville, AL",
-   "in_us": true,
-   "states": [
-    "AL"
-   ],
-   "pay": "$81,313\u2013$113,838/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-10-22",
-   "url": "https://spacejobs.now/jobs/blue-origin/engineer-materials-processes-i-propulsion-early-career-evergreen?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Amazon Leo",
@@ -3553,34 +3237,6 @@
    "url": "https://spacejobs.now/jobs/frontgrade/test-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Sierra Space",
-   "title": "Configuration Management Analyst I (Software Systems)",
-   "location": "Louisville, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$60,885\u2013$83,717/yr",
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-10-20",
-   "url": "https://spacejobs.now/jobs/sierra-space/configuration-management-analyst-i-software-systems?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Sierra Space",
-   "title": "Configuration Management Analyst I (Analyst & Data Librarian)",
-   "location": "Louisville, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$60,885\u2013$83,717/yr",
-   "term": null,
-   "field": "business-programs",
-   "posted": "2026-10-20",
-   "url": "https://spacejobs.now/jobs/sierra-space/configuration-management-analyst-i-analyst-data-librarian?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Firefly Aerospace",
    "title": "Production Technician I-Composites",
    "location": "Briggs, TX",
@@ -3675,20 +3331,6 @@
    "field": "manufacturing",
    "posted": "2026-10-19",
    "url": "https://spacejobs.now/jobs/relativity-space/cnc-setup-operator-i-first-shift?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Sierra Space",
-   "title": "Material Science Engineer I",
-   "location": "Louisville, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$77,234\u2013$106,197/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-10-19",
-   "url": "https://spacejobs.now/jobs/sierra-space/material-science-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
@@ -3992,34 +3634,6 @@
    "url": "https://spacejobs.now/jobs/rtx/electro-optics-systems-engineer-i-onsite?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Parsons",
-   "title": "Jr System Administrator",
-   "location": "Reston, VA",
-   "in_us": true,
-   "states": [
-    "VA"
-   ],
-   "pay": "$74,800\u2013$130,900/yr",
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-10-14",
-   "url": "https://spacejobs.now/jobs/parsons/jr-system-administrator?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Amentum",
-   "title": "Structural Analyst, Early Career (ES2)",
-   "location": "Huntsville, AL",
-   "in_us": true,
-   "states": [
-    "AL"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-10-14",
-   "url": "https://spacejobs.now/jobs/amentum/structural-analyst-early-career-es2?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Relativity Space",
    "title": "CNC Machine Operator I",
    "location": "Long Beach, California",
@@ -4034,20 +3648,6 @@
    "url": "https://spacejobs.now/jobs/relativity-space/cnc-machine-operator-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Sierra Space",
-   "title": "Software Engineer I - Flight Software",
-   "location": "Louisville, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$83,999\u2013$115,498/yr",
-   "term": null,
-   "field": "gnc-flight-software",
-   "posted": "2026-10-13",
-   "url": "https://spacejobs.now/jobs/sierra-space/software-engineer-i-flight-software?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Star Catcher",
    "title": "Electrical Engineer",
    "location": "Jacksonville, Florida",
@@ -4060,48 +3660,6 @@
    "field": "avionics-electrical",
    "posted": "2026-10-12",
    "url": "https://spacejobs.now/jobs/star-catcher/electrical-engineer?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Robotics Engineer I",
-   "location": "Seattle, WA",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$110,623\u2013$154,872/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-10-12",
-   "url": "https://spacejobs.now/jobs/blue-origin/robotics-engineer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "AeroVironment (AV)",
-   "title": "Systems Engineer \u2013 Space Technologies",
-   "location": "Albuquerque, NM",
-   "in_us": true,
-   "states": [
-    "NM"
-   ],
-   "pay": "$74,500\u2013$113,500/yr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-10-12",
-   "url": "https://spacejobs.now/jobs/aerovironment/systems-engineer-space-technologies?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Sierra Space",
-   "title": "Mechanical Engineer I (Mechanisms)",
-   "location": "Durham, NC",
-   "in_us": true,
-   "states": [
-    "NC"
-   ],
-   "pay": "$77,234\u2013$106,197/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-10-11",
-   "url": "https://spacejobs.now/jobs/sierra-space/mechanical-engineer-i-mechanisms?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Rocket Lab",
@@ -4130,34 +3688,6 @@
    "field": "manufacturing",
    "posted": "2026-10-09",
    "url": "https://spacejobs.now/jobs/relativity-space/factory-test-technical-specialist-i-1st-shift?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Sierra Space",
-   "title": "Mechanical Engineer I (Thermal Design)",
-   "location": "Centennial, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$77,234\u2013$106,197/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-10-09",
-   "url": "https://spacejobs.now/jobs/sierra-space/mechanical-engineer-i-thermal-design?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Sierra Space",
-   "title": "Mechanical Engineer I (Environmental/Propulsion)",
-   "location": "Madison, WI and 1 more",
-   "in_us": true,
-   "states": [
-    "WI"
-   ],
-   "pay": "$70,213\u2013$96,543/yr",
-   "term": null,
-   "field": "propulsion",
-   "posted": "2026-10-09",
-   "url": "https://spacejobs.now/jobs/sierra-space/mechanical-engineer-i-environmental-propulsion?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "BAE Systems Space & Mission Systems",
@@ -4270,76 +3800,6 @@
    "url": "https://spacejobs.now/jobs/spacex/application-software-engineer-employee-experience?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Sierra Space",
-   "title": "Mechanical Engineer I (Solar Arrays)",
-   "location": "Broomfield, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$77,234\u2013$106,197/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-10-07",
-   "url": "https://spacejobs.now/jobs/sierra-space/mechanical-engineer-i-solar-arrays?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Sierra Space",
-   "title": "Structural Analysis Engineer I (Stress Analysis)",
-   "location": "Centennial, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$77,234\u2013$106,197/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-10-07",
-   "url": "https://spacejobs.now/jobs/sierra-space/structural-analysis-engineer-i-stress-analysis?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Sierra Space",
-   "title": "Thermal Analysis Engineer I",
-   "location": "Louisville, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$82,646\u2013$113,638/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-10-07",
-   "url": "https://spacejobs.now/jobs/sierra-space/thermal-analysis-engineer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Sierra Space",
-   "title": "Mission Design Engineer I",
-   "location": "Centennial, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$77,685\u2013$106,817/yr",
-   "term": null,
-   "field": "gnc-flight-software",
-   "posted": "2026-10-07",
-   "url": "https://spacejobs.now/jobs/sierra-space/mission-design-engineer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "NDT Technician \u2013 Radiography (RT) - Level I & Level II - EVERGREEN",
-   "location": "Space Coast, FL",
-   "in_us": true,
-   "states": [
-    "FL"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-10-07",
-   "url": "https://spacejobs.now/jobs/blue-origin/ndt-technician-radiography-rt-level-i-level-ii-evergreen?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Rocket Lab",
    "title": "HITL Engineer I",
    "location": "Long Beach, CA",
@@ -4380,78 +3840,6 @@
    "field": "manufacturing",
    "posted": "2026-10-05",
    "url": "https://spacejobs.now/jobs/relativity-space/propulsion-technician-i-first-shift?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Airbus Defence and Space",
-   "title": "Manufacturing Technician Craft Apprenticeship (Level 2)",
-   "location": "Stevenage, United Kingdom",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-10-05",
-   "url": "https://spacejobs.now/jobs/airbus-defence-and-space/manufacturing-technician-craft-apprenticeship-level-2?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Airbus Defence and Space",
-   "title": "Panels Manufacturing Technician Apprenticeship (Level 2)",
-   "location": "Stevenage, United Kingdom",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-10-05",
-   "url": "https://spacejobs.now/jobs/airbus-defence-and-space/panels-manufacturing-technician-apprenticeship-level-2?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Airbus Defence and Space",
-   "title": "Propulsion Manufacturing Technician Apprenticeship (Level 2)",
-   "location": "Stevenage, United Kingdom",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-10-05",
-   "url": "https://spacejobs.now/jobs/airbus-defence-and-space/propulsion-manufacturing-technician-apprenticeship-level-2?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Airbus Defence and Space",
-   "title": "Satellites Assemble, Integrate and Test Craft Apprenticeship (Level 2)",
-   "location": "Stevenage, United Kingdom",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-10-05",
-   "url": "https://spacejobs.now/jobs/airbus-defence-and-space/satellites-assemble-integrate-and-test-craft-apprenticeship-level-2?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Airbus Defence and Space",
-   "title": "Space Manufacturing Engineering Higher Technical Apprenticeship",
-   "location": "Portsmouth, United Kingdom",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-10-05",
-   "url": "https://spacejobs.now/jobs/airbus-defence-and-space/space-manufacturing-engineering-higher-technical-apprenticeship?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Airbus Defence and Space",
-   "title": "Structures Manufacturing Technician Craft Apprenticeship (Level 2)",
-   "location": "Stevenage, United Kingdom",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-10-05",
-   "url": "https://spacejobs.now/jobs/airbus-defence-and-space/structures-manufacturing-technician-craft-apprenticeship-level-2?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Relativity Space",
@@ -4580,20 +3968,6 @@
    "url": "https://spacejobs.now/jobs/spacex/full-stack-software-engineer-platform?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Sierra Space",
-   "title": "Logistics Specialist I",
-   "location": "Louisville, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$19.89\u2013$27.35/hr",
-   "term": null,
-   "field": "supply-chain-facilities",
-   "posted": "2026-10-01",
-   "url": "https://spacejobs.now/jobs/sierra-space/logistics-specialist-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "L3Harris",
    "title": "Specialist, Integration and Test Engineer 1",
    "location": "Palm Bay, FL",
@@ -4660,20 +4034,6 @@
    "field": "mechanical-structures",
    "posted": "2026-09-28",
    "url": "https://spacejobs.now/jobs/rocket-lab/spacecraft-structural-engineer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Finance & Accounting Rotation Program (Early Career)",
-   "location": "Seattle, WA",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$69,711\u2013$97,595/yr",
-   "term": null,
-   "field": "business-programs",
-   "posted": "2026-09-28",
-   "url": "https://spacejobs.now/jobs/blue-origin/finance-accounting-rotation-program-early-career?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
@@ -4782,34 +4142,6 @@
    "url": "https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-i-ii?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Moog",
-   "title": "Electronics Design Engineer I",
-   "location": "Johnson City, TN",
-   "in_us": true,
-   "states": [
-    "TN"
-   ],
-   "pay": "$75,000\u2013$100,000/yr",
-   "term": null,
-   "field": "avionics-electrical",
-   "posted": "2026-09-23",
-   "url": "https://spacejobs.now/jobs/moog/electronics-design-engineer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "GSE & Tooling Engineer I - Early Career",
-   "location": "Seattle, WA",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$81,313\u2013$113,838/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-09-23",
-   "url": "https://spacejobs.now/jobs/blue-origin/gse-tooling-engineer-i-early-career?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Relativity Space",
    "title": "Software Engineer II (Factory Platform)",
    "location": "Long Beach, California",
@@ -4852,20 +4184,6 @@
    "url": "https://spacejobs.now/jobs/cowboy-space/tca-mechanical-design-engineer-level-1?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "KBR",
-   "title": "Jr Fullstack Software Engineer",
-   "location": "Colorado Springs, Colorado",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$115,000\u2013$130,000/yr",
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-09-21",
-   "url": "https://spacejobs.now/jobs/kbr/jr-fullstack-software-engineer?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "SpaceX",
    "title": "Software Engineer (Controls Software)",
    "location": "Starbase, TX",
@@ -4878,20 +4196,6 @@
    "field": "ground-software",
    "posted": "2026-09-18",
    "url": "https://spacejobs.now/jobs/spacex/software-engineer-controls-software?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "EDM Machinist (Early Career)",
-   "location": "Seattle, WA",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$32.15\u2013$45/hr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-09-17",
-   "url": "https://spacejobs.now/jobs/blue-origin/edm-machinist-early-career?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
@@ -4920,32 +4224,6 @@
    "field": "mechanical-structures",
    "posted": "2026-09-15",
    "url": "https://spacejobs.now/jobs/cowboy-space/fluids-engineer-early-career?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Vantor",
-   "title": "Junior Data Scientist",
-   "location": "Remote (United States)",
-   "in_us": true,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "science-imaging",
-   "posted": "2026-09-15",
-   "url": "https://spacejobs.now/jobs/vantor/junior-data-scientist?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "KBR",
-   "title": "Jr PNT Engineer",
-   "location": "Beavercreek Township, Ohio",
-   "in_us": true,
-   "states": [
-    "OH"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-09-15",
-   "url": "https://spacejobs.now/jobs/kbr/jr-pnt-engineer?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Rocket Lab",
@@ -5057,216 +4335,6 @@
    "url": "https://spacejobs.now/jobs/relativity-space/vehicle-structures-design-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Moog",
-   "title": "Machinist I - 2nd Shift",
-   "location": "Buffalo, NY",
-   "in_us": true,
-   "states": [
-    "NY"
-   ],
-   "pay": "$22.00\u2013$27.00/hr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-09-10",
-   "url": "https://spacejobs.now/jobs/moog/machinist-i-2nd-shift?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "AM Applications Engineer - Early Career (2027 Starts)",
-   "location": "Seattle, WA",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$81,313\u2013$113,838/yr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-09-10",
-   "url": "https://spacejobs.now/jobs/blue-origin/am-applications-engineer-early-career-2027-starts?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Manufacturing Engineer I - Early Career & New Graduate Rotation (2027 Starts)",
-   "location": "Seattle, WA and 4 more",
-   "in_us": true,
-   "states": [
-    "WA",
-    "TX",
-    "FL",
-    "AL",
-    "CO"
-   ],
-   "pay": "$69,015\u2013$96,621/yr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-09-10",
-   "url": "https://spacejobs.now/jobs/blue-origin/manufacturing-engineer-i-early-career-new-graduate-rotation-2027-starts?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Aerospace Systems Engineer I \u2013 Early Career & New Graduate Rotation (2027 Starts)",
-   "location": "Seattle, WA and 4 more",
-   "in_us": true,
-   "states": [
-    "WA",
-    "TX",
-    "FL",
-    "AL",
-    "CO"
-   ],
-   "pay": "$74,537\u2013$104,351/yr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-09-10",
-   "url": "https://spacejobs.now/jobs/blue-origin/aerospace-systems-engineer-i-early-career-new-graduate-rotation-2027-starts?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Test Engineer I - Early Career & New Graduate Rotation (2027 Starts)",
-   "location": "Seattle, WA and 4 more",
-   "in_us": true,
-   "states": [
-    "WA",
-    "TX",
-    "FL",
-    "AL",
-    "CO"
-   ],
-   "pay": "$74,537\u2013$104,351/yr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-09-10",
-   "url": "https://spacejobs.now/jobs/blue-origin/test-engineer-i-early-career-new-graduate-rotation-2027-starts?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Materials and Processes Engineer I - Early Career (2027 Starts)",
-   "location": "Seattle, WA",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$81,313\u2013$113,838/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-09-10",
-   "url": "https://spacejobs.now/jobs/blue-origin/materials-and-processes-engineer-i-early-career-2027-starts?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Structural & Mechanical Engineer I - Early Career & New Graduate Rotation (2027 Starts)",
-   "location": "Seattle, WA and 4 more",
-   "in_us": true,
-   "states": [
-    "WA",
-    "FL",
-    "AL",
-    "CO",
-    "CA"
-   ],
-   "pay": "$81,313\u2013$113,838/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-09-10",
-   "url": "https://spacejobs.now/jobs/blue-origin/structural-mechanical-engineer-i-early-career-new-graduate-rotation-2027-starts?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Thermal Engineer I - Early Career (2027 Starts)",
-   "location": "Seattle, WA",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$80,499\u2013$112,698/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-09-10",
-   "url": "https://spacejobs.now/jobs/blue-origin/thermal-engineer-i-early-career-2027-starts?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Avionics / Embedded Software Engineer I - Early Career & New Graduate Rotation (2027 Starts)",
-   "location": "Seattle, WA and 4 more",
-   "in_us": true,
-   "states": [
-    "WA",
-    "TX",
-    "FL",
-    "AL",
-    "CO"
-   ],
-   "pay": "$101,405\u2013$141,966/yr",
-   "term": null,
-   "field": "gnc-flight-software",
-   "posted": "2026-09-10",
-   "url": "https://spacejobs.now/jobs/blue-origin/avionics-embedded-software-engineer-i-early-career-new-graduate-rotation-2027-starts?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Guidance, Navigation & Control Engineer I - Early Career & New Graduate Rotation (2027 Starts)",
-   "location": "Seattle, WA and 4 more",
-   "in_us": true,
-   "states": [
-    "WA",
-    "FL",
-    "AL",
-    "CO",
-    "CA"
-   ],
-   "pay": "$87,816\u2013$122,942/yr",
-   "term": null,
-   "field": "gnc-flight-software",
-   "posted": "2026-09-10",
-   "url": "https://spacejobs.now/jobs/blue-origin/guidance-navigation-control-engineer-i-early-career-new-graduate-rotation-2027-starts?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Electrical Engineer I \u2013 Early Career & New Graduate Rotation (2027 Starts)",
-   "location": "Seattle, WA",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$87,816\u2013$122,942/yr",
-   "term": null,
-   "field": "avionics-electrical",
-   "posted": "2026-09-10",
-   "url": "https://spacejobs.now/jobs/blue-origin/electrical-engineer-i-early-career-new-graduate-rotation-2027-starts?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Fluid Systems & Propulsion Engineer I \u2013 Early Career & New Graduate Rotation (2027 Starts)",
-   "location": "Seattle, WA and 4 more",
-   "in_us": true,
-   "states": [
-    "WA",
-    "TX",
-    "FL",
-    "AL",
-    "CO"
-   ],
-   "pay": "$74,537\u2013$104,351/yr",
-   "term": null,
-   "field": "propulsion",
-   "posted": "2026-09-10",
-   "url": "https://spacejobs.now/jobs/blue-origin/fluid-systems-propulsion-engineer-i-early-career-new-graduate-rotation-2027-starts?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Software Development Engineer I - Early Career (2027 Starts)",
-   "location": "Seattle, WA",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$110,623\u2013$154,872/yr",
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-09-10",
-   "url": "https://spacejobs.now/jobs/blue-origin/software-development-engineer-i-early-career-2027-starts?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "True Anomaly",
    "title": "Machine Learning Engineer (II-III), Space Edge Deployment",
    "location": "Denver, CO and 2 more",
@@ -5368,20 +4436,6 @@
    "url": "https://spacejobs.now/jobs/spacex/full-stack-software-engineer-flight-software?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Moog",
-   "title": "Machinist I - 3rd Shift",
-   "location": "Buffalo, NY",
-   "in_us": true,
-   "states": [
-    "NY"
-   ],
-   "pay": "$22.00\u2013$27.00/hr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-09-04",
-   "url": "https://spacejobs.now/jobs/moog/machinist-i-3rd-shift?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "SpaceX",
    "title": "New Graduate Engineer, Starship Components",
    "location": "Hawthorne, CA",
@@ -5422,20 +4476,6 @@
    "field": "ground-software",
    "posted": "2026-09-03",
    "url": "https://spacejobs.now/jobs/spacex/site-reliability-engineer-platform-infrastructure?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Additive Machine Programmer Level 1",
-   "location": "Seattle, WA",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$26.59\u2013$37.22/hr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-09-03",
-   "url": "https://spacejobs.now/jobs/blue-origin/additive-machine-programmer-level-1?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
@@ -5490,20 +4530,6 @@
    "field": "manufacturing",
    "posted": "2026-09-01",
    "url": "https://spacejobs.now/jobs/lockheed-martin/engineering-aide-electro-mechanical-entry-level-hourly?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "KBR",
-   "title": "Junior Geometric Calibration Engineer",
-   "location": "Sioux Falls, South Dakota",
-   "in_us": true,
-   "states": [
-    "SD"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "science-imaging",
-   "posted": "2026-09-01",
-   "url": "https://spacejobs.now/jobs/kbr/junior-geometric-calibration-engineer?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
@@ -5589,34 +4615,6 @@
    "field": "manufacturing",
    "posted": "2026-08-28",
    "url": "https://spacejobs.now/jobs/spacex/new-graduate-engineer-manufacturing-starshield?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "KBR",
-   "title": "Jr Software Developer Astro Engineer",
-   "location": "Colorado Springs, Colorado",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$110,000\u2013$130,000/yr",
-   "term": null,
-   "field": "gnc-flight-software",
-   "posted": "2026-08-28",
-   "url": "https://spacejobs.now/jobs/kbr/jr-software-developer-astro-engineer?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "KBR",
-   "title": "Jr Software Developer",
-   "location": "Colorado Springs, Colorado",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$110,000\u2013$130,000/yr",
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-08-27",
-   "url": "https://spacejobs.now/jobs/kbr/jr-software-developer?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
@@ -5705,18 +4703,6 @@
    "url": "https://spacejobs.now/jobs/spacex/full-stack-software-engineer-data-platform-starlink?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "ArianeGroup",
-   "title": "Duales Studium Allgemeiner Maschinenbau - Bachelor of Engineering (m/w/d)",
-   "location": "Lampoldshausen, Germany",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-08-25",
-   "url": "https://spacejobs.now/jobs/arianegroup/duales-studium-allgemeiner-maschinenbau-bachelor-of-engineering-m-w-d?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "SpaceX",
    "title": "Full Stack Software Engineer, Internal Systems",
    "location": "Cape Canaveral, FL",
@@ -5729,58 +4715,6 @@
    "field": "ground-software",
    "posted": "2026-08-24",
    "url": "https://spacejobs.now/jobs/spacex/full-stack-software-engineer-internal-systems?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "KBR",
-   "title": "Data Engineer, JR",
-   "location": "Chantilly, Virginia",
-   "in_us": true,
-   "states": [
-    "VA"
-   ],
-   "pay": "$119,000/yr",
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-08-24",
-   "url": "https://spacejobs.now/jobs/kbr/data-engineer-jr?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "NPI Systems Engineer - Solar Center of Excellence",
-   "location": "Hutto, TX",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-08-24",
-   "url": "https://spacejobs.now/jobs/blue-origin/npi-systems-engineer-solar-center-of-excellence?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "ArianeGroup",
-   "title": "Ausbildung zum Industriemechaniker (m/w/d)",
-   "location": "Lampoldshausen, Germany",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-08-24",
-   "url": "https://spacejobs.now/jobs/arianegroup/ausbildung-zum-industriemechaniker-m-w-d?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "ArianeGroup",
-   "title": "Ausbildung zum Mechatroniker (m/w/d)",
-   "location": "Lampoldshausen, Germany",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-08-24",
-   "url": "https://spacejobs.now/jobs/arianegroup/ausbildung-zum-mechatroniker-m-w-d?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
@@ -5879,34 +4813,6 @@
    "field": "quality-safety",
    "posted": "2026-08-20",
    "url": "https://spacejobs.now/jobs/spacex/nde-inspector-trainee-starship-temporary?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "ASIC Engineer - Early Career",
-   "location": "Seattle, WA",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$129,032\u2013$180,644/yr",
-   "term": null,
-   "field": "avionics-electrical",
-   "posted": "2026-08-20",
-   "url": "https://spacejobs.now/jobs/blue-origin/asic-engineer-early-career?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Facilities Engineering Design Mechanical Engineer I",
-   "location": "Space Coast, FL",
-   "in_us": true,
-   "states": [
-    "FL"
-   ],
-   "pay": "$81,313\u2013$113,838/yr",
-   "term": null,
-   "field": "supply-chain-facilities",
-   "posted": "2026-08-20",
-   "url": "https://spacejobs.now/jobs/blue-origin/facilities-engineering-design-mechanical-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
@@ -6126,20 +5032,6 @@
    "url": "https://spacejobs.now/jobs/spacex/full-stack-engineer-application-software?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "KBR",
-   "title": "Jr. Systems Engineer (Digital Engineering Engagement)",
-   "location": "Chantilly, Virginia",
-   "in_us": true,
-   "states": [
-    "VA"
-   ],
-   "pay": "$82,000\u2013$102,000/yr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-08-13",
-   "url": "https://spacejobs.now/jobs/kbr/jr-systems-engineer-digital-engineering-engagement?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "SpaceX",
    "title": "Machining Technician (Starlink) - Entry Level",
    "location": "Woodinville, WA",
@@ -6152,20 +5044,6 @@
    "field": "manufacturing",
    "posted": "2026-08-12",
    "url": "https://spacejobs.now/jobs/spacex/machining-technician-starlink-entry-level?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Fluid Systems & Propulsion Engineer I \u2013 Early Career (2026 starts)",
-   "location": "Seattle, WA",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$81,313\u2013$113,838/yr",
-   "term": null,
-   "field": "propulsion",
-   "posted": "2026-08-12",
-   "url": "https://spacejobs.now/jobs/blue-origin/fluid-systems-propulsion-engineer-i-early-career-2026-starts?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Amazon Leo",
@@ -6239,134 +5117,6 @@
    "field": "ground-software",
    "posted": "2026-08-11",
    "url": "https://spacejobs.now/jobs/spacex/application-software-engineer?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Avionics / Embedded Software Engineer I - Early Career (2026 Starts)",
-   "location": "Seattle, WA",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$110,623\u2013$154,872/yr",
-   "term": null,
-   "field": "gnc-flight-software",
-   "posted": "2026-08-10",
-   "url": "https://spacejobs.now/jobs/blue-origin/avionics-embedded-software-engineer-i-early-career-2026-starts?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Guidance, Navigation & Control Engineer I - Early Career (2026 Starts)",
-   "location": "Seattle, WA",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$87,816\u2013$122,942/yr",
-   "term": null,
-   "field": "gnc-flight-software",
-   "posted": "2026-08-10",
-   "url": "https://spacejobs.now/jobs/blue-origin/guidance-navigation-control-engineer-i-early-career-2026-starts?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Aerospace Systems Engineer I \u2013 Early Career (2026 Starts)",
-   "location": "Seattle, WA and 3 more",
-   "in_us": true,
-   "states": [
-    "WA",
-    "FL",
-    "CO"
-   ],
-   "pay": "$74,537\u2013$138,880/yr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-08-10",
-   "url": "https://spacejobs.now/jobs/blue-origin/aerospace-systems-engineer-i-early-career-2026-starts?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Test Engineer I (TX) - Early Career (2026 Starts)",
-   "location": "Van Horn, TX",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-08-10",
-   "url": "https://spacejobs.now/jobs/blue-origin/test-engineer-i-tx-early-career-2026-starts?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Engines: Materials and Processes Engineer I - Early Career (2026 Starts)",
-   "location": "Seattle, WA",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$81,313\u2013$113,838/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-08-10",
-   "url": "https://spacejobs.now/jobs/blue-origin/engines-materials-and-processes-engineer-i-early-career-2026-starts?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Materials and Processes Engineer I - Early Career (2026 Starts)",
-   "location": "Seattle, WA",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$81,313\u2013$113,838/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-08-10",
-   "url": "https://spacejobs.now/jobs/blue-origin/materials-and-processes-engineer-i-early-career-2026-starts?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Software Development Engineer I - Early Career (2026 Starts)",
-   "location": "Seattle, WA",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$110,623\u2013$154,872/yr",
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-08-10",
-   "url": "https://spacejobs.now/jobs/blue-origin/software-development-engineer-i-early-career-2026-starts?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Manufacturing Engineer I - Early Career (2026 Starts)",
-   "location": "Space Coast, FL",
-   "in_us": true,
-   "states": [
-    "FL"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-08-10",
-   "url": "https://spacejobs.now/jobs/blue-origin/manufacturing-engineer-i-early-career-2026-starts?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "SpaceX",
-   "title": "Full Stack Software Engineer, Internal Systems - Memphis",
-   "location": "Memphis, TN",
-   "in_us": true,
-   "states": [
-    "TN"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-08-05",
-   "url": "https://spacejobs.now/jobs/spacex/full-stack-software-engineer-internal-systems-memphis?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
@@ -6525,18 +5275,40 @@
    "url": "https://spacejobs.now/jobs/ispace/junior-government-affairs-policy?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Blue Origin",
-   "title": "Test Engineer I - Early Career (2026 Starts)",
-   "location": "Space Coast, FL",
-   "in_us": true,
-   "states": [
-    "FL"
-   ],
+   "company": "OHB",
+   "title": "Ausbildung Konstruktionsmechaniker*in (m/w/d) ab 2027 in unserer Technologiewerkstatt",
+   "location": "Augsburg, Germany",
+   "in_us": false,
+   "states": [],
    "pay": null,
    "term": null,
-   "field": "systems-test",
-   "posted": "2026-07-29",
-   "url": "https://spacejobs.now/jobs/blue-origin/test-engineer-i-early-career-2026-starts?utm_source=github&utm_medium=new-grad-list"
+   "field": "manufacturing",
+   "posted": "2026-07-28",
+   "url": "https://spacejobs.now/jobs/ohb/ausbildung-konstruktionsmechaniker-in-m-w-d-ab-2027-in-unserer-technologiewerkstatt?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "OHB",
+   "title": "Ausbildung Leichtflugzeugbauer*in (m/w/d) ab 2027 in unserer Technologiewerkstatt",
+   "location": "Augsburg, Germany",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-07-28",
+   "url": "https://spacejobs.now/jobs/ohb/ausbildung-leichtflugzeugbauer-in-m-w-d-ab-2027-in-unserer-technologiewerkstatt?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "OHB",
+   "title": "Ausbildung Zerspanungsmechaniker*in (m/w/d) ab 2027 in unserer Technologiewerkstatt",
+   "location": "Augsburg, Germany",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-07-28",
+   "url": "https://spacejobs.now/jobs/ohb/ausbildung-zerspanungsmechaniker-in-m-w-d-ab-2027-in-unserer-technologiewerkstatt?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "AST SpaceMobile",
@@ -6551,20 +5323,6 @@
    "field": "ground-software",
    "posted": "2026-07-27",
    "url": "https://spacejobs.now/jobs/ast-spacemobile/junior-tulip-platform-engineer?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "SpaceX",
-   "title": "Full Stack Software Engineer, Application Software - Memphis",
-   "location": "Memphis, TN",
-   "in_us": true,
-   "states": [
-    "TN"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-07-24",
-   "url": "https://spacejobs.now/jobs/spacex/full-stack-software-engineer-application-software-memphis?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
@@ -6649,20 +5407,6 @@
    "field": "ground-software",
    "posted": "2026-07-18",
    "url": "https://spacejobs.now/jobs/spacex/full-stack-software-engineer-application-software?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Amentum",
-   "title": "SLS Orion Trajectory Analyst, Entry Level (ES2)",
-   "location": "Huntsville, AL",
-   "in_us": true,
-   "states": [
-    "AL"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "gnc-flight-software",
-   "posted": "2026-07-16",
-   "url": "https://spacejobs.now/jobs/amentum/sls-orion-trajectory-analyst-entry-level-es2?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
@@ -6778,105 +5522,6 @@
    "url": "https://spacejobs.now/jobs/spacex/software-engineer-high-performance-computing?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Blue Origin",
-   "title": "Structural & Mechanical Engineer I - Early Career (2026 Starts)",
-   "location": "Seattle, WA",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$81,313\u2013$113,838/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-07-02",
-   "url": "https://spacejobs.now/jobs/blue-origin/structural-mechanical-engineer-i-early-career-2026-starts?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "KBR",
-   "title": "Junior Orbit Analyst",
-   "location": "Springfield, Virginia",
-   "in_us": true,
-   "states": [
-    "VA"
-   ],
-   "pay": "$101,700\u2013$124,300/yr",
-   "term": null,
-   "field": "gnc-flight-software",
-   "posted": "2026-07-01",
-   "url": "https://spacejobs.now/jobs/kbr/junior-orbit-analyst?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "KBR",
-   "title": "Threat Analyst \u2013 Junior",
-   "location": "Springfield, Virginia",
-   "in_us": true,
-   "states": [
-    "VA"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "science-imaging",
-   "posted": "2026-07-01",
-   "url": "https://spacejobs.now/jobs/kbr/threat-analyst-junior?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "KBR",
-   "title": "Battlespace Awareness Operator \u2013 Junior",
-   "location": "Chantilly, Virginia and 1 more",
-   "in_us": true,
-   "states": [
-    "VA",
-    "CO"
-   ],
-   "pay": "$92,900\u2013$124,300/yr",
-   "term": null,
-   "field": "launch-mission-ops",
-   "posted": "2026-07-01",
-   "url": "https://spacejobs.now/jobs/kbr/battlespace-awareness-operator-junior?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "KBR",
-   "title": "Integrated Protection Strategy Engineer \u2013 Junior",
-   "location": "Springfield, Virginia",
-   "in_us": true,
-   "states": [
-    "VA"
-   ],
-   "pay": "$101,700\u2013$124,300/yr",
-   "term": null,
-   "field": "launch-mission-ops",
-   "posted": "2026-07-01",
-   "url": "https://spacejobs.now/jobs/kbr/integrated-protection-strategy-engineer-junior?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "KBR",
-   "title": "Watch Operator \u2013 Junior",
-   "location": "Chantilly, Virginia",
-   "in_us": true,
-   "states": [
-    "VA"
-   ],
-   "pay": "$101,700\u2013$124,300/yr",
-   "term": null,
-   "field": "launch-mission-ops",
-   "posted": "2026-07-01",
-   "url": "https://spacejobs.now/jobs/kbr/watch-operator-junior?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "SpaceX",
-   "title": "Application Software Engineer - Memphis",
-   "location": "Memphis, TN",
-   "in_us": true,
-   "states": [
-    "TN"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-06-26",
-   "url": "https://spacejobs.now/jobs/spacex/application-software-engineer-memphis?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "SpaceX",
    "title": "Full Stack Software Engineer (Starshield)",
    "location": "Hawthorne, CA",
@@ -6947,18 +5592,6 @@
    "url": "https://spacejobs.now/jobs/relativity-space/instrumentation-and-controls-engineer-i-operations?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Airbus Defence and Space",
-   "title": "Duales Studium B.Eng. (d/m/w) Elektrotechnik\u200b und Informationstechnik / Automation zum 01.09.2027",
-   "location": "Immenstaad am Bodensee, Germany",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "avionics-electrical",
-   "posted": "2026-06-19",
-   "url": "https://spacejobs.now/jobs/airbus-defence-and-space/duales-studium-b-eng-d-m-w-elektrotechnik-und-informationstechnik-automation-zum-01-09?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "SpaceX",
    "title": "Software Engineer, Flight Software C++ (Starshield)",
    "location": "Hawthorne, CA",
@@ -6985,56 +5618,6 @@
    "field": "mechanical-structures",
    "posted": "2026-06-09",
    "url": "https://spacejobs.now/jobs/spacex/new-graduate-engineer-launch-test-starship?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Airbus Defence and Space",
-   "title": "Duales Studium B.Eng. Embedded Systems (d/m/w) zum 01.09.2027",
-   "location": "Stuttgart Area, Germany",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "gnc-flight-software",
-   "posted": "2026-06-08",
-   "url": "https://spacejobs.now/jobs/airbus-defence-and-space/duales-studium-b-eng-embedded-systems-d-m-w-zum-01-09-2027?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Airbus Defence and Space",
-   "title": "Duales Studium B.Eng. Elektrotechnik und Informationstechnik, Elektronik/Kommunikationstechnik (d/m/w) zum 01.09.2027",
-   "location": "Stuttgart Area, Germany",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "avionics-electrical",
-   "posted": "2026-06-08",
-   "url": "https://spacejobs.now/jobs/airbus-defence-and-space/duales-studium-b-eng-elektrotechnik-und-informationstechnik-elektronik?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Airbus Defence and Space",
-   "title": "Duales Studium B.Eng. Optical Engineering (d/m/w) zum 01.09.2027",
-   "location": "Stuttgart Area, Germany",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "rf-communications",
-   "posted": "2026-06-08",
-   "url": "https://spacejobs.now/jobs/airbus-defence-and-space/duales-studium-b-eng-optical-engineering-d-m-w-zum-01-09-2027?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Production Engineer I (Industrial/Manufacturing) - MK2",
-   "location": "Space Coast, FL",
-   "in_us": true,
-   "states": [
-    "FL"
-   ],
-   "pay": "$75,289\u2013$105,404/yr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-06-05",
-   "url": "https://spacejobs.now/jobs/blue-origin/production-engineer-i-industrial-manufacturing-mk2?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
@@ -7123,48 +5706,6 @@
    "url": "https://spacejobs.now/jobs/true-anomaly/machine-learning-engineer-ii-iii-space-agentic-ai?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "KBR",
-   "title": "Systems Engineer, Jr.",
-   "location": "Chantilly, Virginia",
-   "in_us": true,
-   "states": [
-    "VA"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-05-06",
-   "url": "https://spacejobs.now/jobs/kbr/systems-engineer-jr?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Blue Origin",
-   "title": "Manufacturing Engineer I - Early Career",
-   "location": "Van Horn, TX",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-05-01",
-   "url": "https://spacejobs.now/jobs/blue-origin/manufacturing-engineer-i-early-career?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Sierra Space",
-   "title": "Facilities Technician I (Contractor)",
-   "location": "Middleton, WI",
-   "in_us": true,
-   "states": [
-    "WI"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "supply-chain-facilities",
-   "posted": "2026-04-30",
-   "url": "https://spacejobs.now/jobs/sierra-space/facilities-technician-i-contractor?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Relativity Space",
    "title": "Propulsion Test Engineer I",
    "location": "Mississippi",
@@ -7218,6 +5759,20 @@
    "field": "gnc-flight-software",
    "posted": "2026-02-17",
    "url": "https://spacejobs.now/jobs/okapi-orbits/junior-aerospace-engineer-space-safety-ssa-m-w-d?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Manufacturing Technician 1/2",
+   "location": "Corinne, UT",
+   "in_us": true,
+   "states": [
+    "UT"
+   ],
+   "pay": "$37,400\u2013$62,400/yr",
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-01-28",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/manufacturing-technician-1-2?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "True Anomaly",
@@ -7290,6 +5845,18 @@
    "url": "https://spacejobs.now/jobs/rocket-lab/manufacturing-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
+   "company": "CesiumAstro",
+   "title": "Communications Test Engineer I",
+   "location": "Milton Keynes, United Kingdom",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "term": null,
+   "field": "systems-test",
+   "posted": "2025-09-03",
+   "url": "https://spacejobs.now/jobs/cesiumastro/communications-test-engineer-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "TRL11",
    "title": "Jr Algorithms/Video Engineer",
    "location": "Irvine, California",
@@ -7302,20 +5869,6 @@
    "field": "science-imaging",
    "posted": "2025-05-30",
    "url": "https://spacejobs.now/jobs/trl11/jr-algorithms-video-engineer?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Amentum",
-   "title": "JSC Operator 1 of 2",
-   "location": "Houston, TX",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "launch-mission-ops",
-   "posted": "2025-01-10",
-   "url": "https://spacejobs.now/jobs/amentum/jsc-operator-1-of-2?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Astranis",
