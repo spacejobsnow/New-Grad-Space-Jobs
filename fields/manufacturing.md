@@ -1,11 +1,11 @@
 ---
 title: "Entry-level manufacturing jobs at space companies (new grad 2026 and 2027)"
-description: "73 open entry-level manufacturing roles at space companies in the US (Relativity Space, SpaceX, Rocket Lab, AST SpaceMobile and more), updated daily."
+description: "73 open entry-level manufacturing roles at space companies in the US (Relativity Space, SpaceX, Rocket Lab, Firefly Aerospace and more), updated daily."
 ---
 
 # Entry-level manufacturing jobs at space companies (new grad 2026 and 2027)
 
-**73 open in the United States at 20 companies, most at Relativity Space, SpaceX, Rocket Lab, AST SpaceMobile, Firefly Aerospace. Updated 29 Nov 2026.**
+**73 open in the United States at 20 companies, most at Relativity Space, SpaceX, Rocket Lab, Firefly Aerospace, AST SpaceMobile. Updated 30 Nov 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/manufacturing?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

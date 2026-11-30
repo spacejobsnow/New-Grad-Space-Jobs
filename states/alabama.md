@@ -1,11 +1,11 @@
 ---
 title: "Entry-level space and aerospace jobs in Alabama (new grad 2026 and 2027)"
-description: "9 open entry-level space jobs in Alabama (Lockheed Martin, United Launch Alliance and more), updated daily."
+description: "8 open entry-level space jobs in Alabama (Lockheed Martin, United Launch Alliance and more), updated daily."
 ---
 
 # Entry-level space and aerospace jobs in Alabama (new grad 2026 and 2027)
 
-**9 open at 2 companies, most at Lockheed Martin, United Launch Alliance. Updated 29 Nov 2026.**
+**8 open at 2 companies, most at Lockheed Martin, United Launch Alliance. Updated 30 Nov 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/alabama?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -20,5 +20,4 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Lockheed Martin** | [Electro Mechanical Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Huntsville, AL | $58,200–$108,200/yr | Nov 20 |
 | **Lockheed Martin** | [Project Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/project-engineer-associate-early-career?utm_source=github&utm_medium=new-grad-list) | Huntsville, AL and 1 more | $58,200–$121,700/yr | Nov 18 |
 | **United Launch Alliance** | [Systems Test Engineer 1 (3x12 Fri-Sun Day Shift)](https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-1-3x12-fri-sun-day-shift?utm_source=github&utm_medium=new-grad-list) | Decatur, AL |  | Oct 30 |
-| **United Launch Alliance** | [Material & Process Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/material-process-engineer-1?utm_source=github&utm_medium=new-grad-list) | Decatur, AL |  | Oct 30 |
 | **United Launch Alliance** | [Weld Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/weld-engineer-1?utm_source=github&utm_medium=new-grad-list) | Decatur, AL |  | Oct 30 |

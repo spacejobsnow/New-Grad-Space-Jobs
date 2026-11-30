@@ -1,11 +1,11 @@
 ---
 title: "Entry-level space and aerospace jobs in Colorado (new grad 2026 and 2027)"
-description: "65 open entry-level space jobs in Colorado (Lockheed Martin, United Launch Alliance, True Anomaly, BAE Systems Space & Mission Systems and more), updated daily."
+description: "65 open entry-level space jobs in Colorado (Lockheed Martin, United Launch Alliance, True Anomaly, Rocket Lab and more), updated daily."
 ---
 
 # Entry-level space and aerospace jobs in Colorado (new grad 2026 and 2027)
 
-**65 open at 14 companies, most at Lockheed Martin, United Launch Alliance, True Anomaly, BAE Systems Space & Mission Systems, Rocket Lab. Updated 29 Nov 2026.**
+**65 open at 14 companies, most at Lockheed Martin, United Launch Alliance, True Anomaly, Rocket Lab, BAE Systems Space & Mission Systems. Updated 30 Nov 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/colorado?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

@@ -1,11 +1,11 @@
 ---
 title: "Entry-level space and aerospace jobs in Texas (new grad 2026 and 2027)"
-description: "76 open entry-level space jobs in Texas (SpaceX, Firefly Aerospace, AST SpaceMobile, CACI and more), updated daily."
+description: "76 open entry-level space jobs in Texas (SpaceX, Firefly Aerospace, AST SpaceMobile, X-Bow Systems and more), updated daily."
 ---
 
 # Entry-level space and aerospace jobs in Texas (new grad 2026 and 2027)
 
-**76 open at 11 companies, most at SpaceX, Firefly Aerospace, AST SpaceMobile, CACI, Intuitive Machines. Updated 29 Nov 2026.**
+**76 open at 11 companies, most at SpaceX, Firefly Aerospace, AST SpaceMobile, X-Bow Systems, E-Space. Updated 30 Nov 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/texas?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

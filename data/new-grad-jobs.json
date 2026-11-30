@@ -1,7 +1,7 @@
 {
  "source": "SpaceJobs.Now (https://spacejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "jobs": [
   {
    "company": "Rocket Lab",
@@ -2471,20 +2471,6 @@
   },
   {
    "company": "United Launch Alliance",
-   "title": "Material & Process Engineer 1",
-   "location": "Decatur, AL",
-   "in_us": true,
-   "states": [
-    "AL"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/united-launch-alliance/material-process-engineer-1?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "United Launch Alliance",
    "title": "Strength Analyst 1 - Vulcan Development",
    "location": "Centennial, CO",
    "in_us": true,
@@ -3387,18 +3373,6 @@
    "field": "systems-test",
    "posted": "2026-10-16",
    "url": "https://spacejobs.now/jobs/lockheed-martin/sustainment-engineer-asc-entry-level?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Rocket Lab",
-   "title": "Junior Ground Systems Engineer - Instrumentation & Control",
-   "location": "Auckland, New Zealand",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-10-16",
-   "url": "https://spacejobs.now/jobs/rocket-lab/junior-ground-systems-engineer-instrumentation-control?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",

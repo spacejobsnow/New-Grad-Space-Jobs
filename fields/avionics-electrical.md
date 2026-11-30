@@ -5,7 +5,7 @@ description: "29 open entry-level avionics and electrical roles at space compani
 
 # Entry-level avionics and electrical jobs at space companies (new grad 2026 and 2027)
 
-**29 open in the United States at 14 companies, most at SpaceX, NASA Jet Propulsion Laboratory (JPL), Rocket Lab, True Anomaly, Lockheed Martin. Updated 29 Nov 2026.**
+**29 open in the United States at 14 companies, most at SpaceX, NASA Jet Propulsion Laboratory (JPL), Rocket Lab, True Anomaly, Lockheed Martin. Updated 30 Nov 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/avionics-electrical?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

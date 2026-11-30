@@ -2,12 +2,12 @@
 
 Every open entry-level job at space companies, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list), a free job board for the space industry. A role is listed when its posting asks for no prior experience, names new or recent graduates, or is an early-career level.
 
-**389 open in the United States, 31 in Europe, Canada and Asia-Pacific, at 58 companies. Updated 29 Nov 2026.**
+**388 open in the United States, 30 in Europe, Canada and Asia-Pacific, at 58 companies. Updated 30 Nov 2026.**
 
 A role is added when the company posts it and taken off when the company takes it down. Pay is shown only where the posting states it. Each role opens its page on SpaceJobs.Now with the full posting, who may apply and how.
 
 - United States: the table below
-- [Europe, Canada and Asia-Pacific](INTERNATIONAL.md) (31 roles)
+- [Europe, Canada and Asia-Pacific](INTERNATIONAL.md) (30 roles)
 - Internships and co-ops have their own list: [Summer2027-Space-Internships](https://github.com/spacejobsnow/Summer2027-Space-Internships)
 - The same list as data: [data/new-grad-jobs.json](data/new-grad-jobs.json) (CC BY 4.0)
 
@@ -17,7 +17,7 @@ Many US roles require US citizenship or US person status (export rules); each ro
 
 - [Software and IT](fields/ground-software.md) (81 in the US)
 - [Flight software and GNC](fields/gnc-flight-software.md) (35 in the US)
-- [Mechanical, structures and thermal](fields/mechanical-structures.md) (44 in the US)
+- [Mechanical, structures and thermal](fields/mechanical-structures.md) (43 in the US)
 - [Avionics and electrical](fields/avionics-electrical.md) (29 in the US)
 - [RF, communications and payloads](fields/rf-communications.md) (8 in the US)
 - [Propulsion](fields/propulsion.md) (9 in the US)
@@ -31,11 +31,11 @@ Many US roles require US citizenship or US person status (export rules); each ro
 
 ## By state
 
-[California](states/california.md) (177), [Texas](states/texas.md) (76), [Colorado](states/colorado.md) (65), [Washington](states/washington.md) (33), [Florida](states/florida.md) (31), [Pennsylvania](states/pennsylvania.md) (10), [Alabama](states/alabama.md) (9), [Maryland](states/maryland.md) (8), [Arizona](states/arizona.md) (7), [Virginia](states/virginia.md) (7), [New Mexico](states/new-mexico.md) (6), [Mississippi](states/mississippi.md) (6), [District of Columbia](states/district-of-columbia.md) (4), [Utah](states/utah.md) (3), [New York](states/new-york.md) (3), [Ohio](states/ohio.md) (1), [Tennessee](states/tennessee.md) (1)
+[California](states/california.md) (177), [Texas](states/texas.md) (76), [Colorado](states/colorado.md) (65), [Washington](states/washington.md) (33), [Florida](states/florida.md) (31), [Pennsylvania](states/pennsylvania.md) (10), [Alabama](states/alabama.md) (8), [Maryland](states/maryland.md) (8), [Arizona](states/arizona.md) (7), [Virginia](states/virginia.md) (7), [New Mexico](states/new-mexico.md) (6), [Mississippi](states/mississippi.md) (6), [District of Columbia](states/district-of-columbia.md) (4), [Utah](states/utah.md) (3), [New York](states/new-york.md) (3), [Ohio](states/ohio.md) (1), [Tennessee](states/tennessee.md) (1)
 
 ## By company
 
-[SpaceX](companies/spacex.md) (122), [Relativity Space](companies/relativity-space.md) (55), [Lockheed Martin](companies/lockheed-martin.md) (38), [Rocket Lab](companies/rocket-lab.md) (29), [United Launch Alliance](companies/united-launch-alliance.md) (16), [Firefly Aerospace](companies/firefly-aerospace.md) (16), [True Anomaly](companies/true-anomaly.md) (11), [Frontgrade Technologies](companies/frontgrade.md) (8), [AST SpaceMobile](companies/ast-spacemobile.md) (8), [US Space Force](companies/us-space-force.md) (6), [NASA Jet Propulsion Laboratory (JPL)](companies/jpl.md) (6), [BAE Systems Space & Mission Systems](companies/bae-systems-space.md) (6), [Amazon Leo](companies/amazon-leo.md) (6), [Iridium](companies/iridium.md) (5)
+[SpaceX](companies/spacex.md) (122), [Relativity Space](companies/relativity-space.md) (55), [Lockheed Martin](companies/lockheed-martin.md) (38), [Rocket Lab](companies/rocket-lab.md) (29), [Firefly Aerospace](companies/firefly-aerospace.md) (16), [United Launch Alliance](companies/united-launch-alliance.md) (15), [True Anomaly](companies/true-anomaly.md) (11), [Frontgrade Technologies](companies/frontgrade.md) (8), [AST SpaceMobile](companies/ast-spacemobile.md) (8), [US Space Force](companies/us-space-force.md) (6), [NASA Jet Propulsion Laboratory (JPL)](companies/jpl.md) (6), [BAE Systems Space & Mission Systems](companies/bae-systems-space.md) (6), [Amazon Leo](companies/amazon-leo.md) (6), [Iridium](companies/iridium.md) (5)
 
 ## Also useful
 
@@ -44,7 +44,7 @@ Many US roles require US citizenship or US person status (export rules); each ro
 - [Entry-level space jobs that need a security clearance](https://spacejobs.now/space-jobs-with-security-clearance/entry-level?utm_source=github&utm_medium=new-grad-list) (ROTC, veterans, clearance-eligible graduates)
 - [What space employers pay, by employer and kind of work](https://spacejobs.now/salaries?utm_source=github&utm_medium=new-grad-list)
 
-## United States (389)
+## United States (388)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -212,7 +212,6 @@ Many US roles require US citizenship or US person status (export rules); each ro
 | **Iridium** | [Network Operations Engineer I](https://spacejobs.now/jobs/iridium/network-operations-engineer-i?utm_source=github&utm_medium=new-grad-list) | Tempe, AZ | $65,000–$80,000/yr | Oct 30 |
 | **Virgin Galactic** | [Stress Engineer I](https://spacejobs.now/jobs/virgin-galactic/stress-engineer-i?utm_source=github&utm_medium=new-grad-list) | Truth or Consequences, New Mexico | $93,387–$135,508/yr | Oct 30 |
 | **United Launch Alliance** | [Systems Test Engineer 1 (3x12 Fri-Sun Day Shift)](https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-1-3x12-fri-sun-day-shift?utm_source=github&utm_medium=new-grad-list) | Decatur, AL |  | Oct 30 |
-| **United Launch Alliance** | [Material & Process Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/material-process-engineer-1?utm_source=github&utm_medium=new-grad-list) | Decatur, AL |  | Oct 30 |
 | **United Launch Alliance** | [Strength Analyst 1 - Vulcan Development](https://spacejobs.now/jobs/united-launch-alliance/strength-analyst-1-vulcan-development?utm_source=github&utm_medium=new-grad-list) | Centennial, CO | $67,895–$113,159/yr | Oct 30 |
 | **United Launch Alliance** | [Weld Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/weld-engineer-1?utm_source=github&utm_medium=new-grad-list) | Decatur, AL |  | Oct 30 |
 | **United Launch Alliance** | [Contamination Control Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/contamination-control-engineer-1?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL and 1 more |  | Oct 30 |

@@ -1,11 +1,11 @@
 ---
 title: "Entry-level propulsion jobs at space companies (new grad 2026 and 2027)"
-description: "9 open entry-level propulsion roles at space companies in the US (Firefly Aerospace, Rocket Lab, SpaceX, Varda Space Industries and more), updated daily."
+description: "9 open entry-level propulsion roles at space companies in the US (Firefly Aerospace, SpaceX, Rocket Lab, Varda Space Industries and more), updated daily."
 ---
 
 # Entry-level propulsion jobs at space companies (new grad 2026 and 2027)
 
-**9 open in the United States at 5 companies, most at Firefly Aerospace, Rocket Lab, SpaceX, Varda Space Industries, True Anomaly. Updated 29 Nov 2026.**
+**9 open in the United States at 5 companies, most at Firefly Aerospace, SpaceX, Rocket Lab, Varda Space Industries, True Anomaly. Updated 30 Nov 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/propulsion?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

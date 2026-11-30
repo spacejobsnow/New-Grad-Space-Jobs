@@ -5,7 +5,7 @@ description: "45 open entry-level systems, integration and test roles at space c
 
 # Entry-level systems, integration and test jobs at space companies (new grad 2026 and 2027)
 
-**45 open in the United States at 19 companies, most at Lockheed Martin, SpaceX, Rocket Lab, United Launch Alliance, Firefly Aerospace. Updated 29 Nov 2026.**
+**45 open in the United States at 19 companies, most at Lockheed Martin, SpaceX, Rocket Lab, United Launch Alliance, Firefly Aerospace. Updated 30 Nov 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/systems-test?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

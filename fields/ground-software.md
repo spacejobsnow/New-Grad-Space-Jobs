@@ -5,7 +5,7 @@ description: "81 open entry-level software and it roles at space companies in th
 
 # Entry-level software and it jobs at space companies (new grad 2026 and 2027)
 
-**81 open in the United States at 17 companies, most at SpaceX, Relativity Space, True Anomaly, Lockheed Martin, Iridium. Updated 29 Nov 2026.**
+**81 open in the United States at 17 companies, most at SpaceX, Relativity Space, True Anomaly, Lockheed Martin, Amazon Leo. Updated 30 Nov 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/ground-software?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

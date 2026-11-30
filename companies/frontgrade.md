@@ -1,11 +1,11 @@
 ---
 title: "Frontgrade Technologies new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "8 open entry-level Frontgrade Technologies roles in the US (Manufacturing; Systems, integration and test; Software and IT), updated daily."
+description: "8 open entry-level Frontgrade Technologies roles in the US (Manufacturing; Systems, integration and test; Avionics and electrical), updated daily."
 ---
 
 # Frontgrade Technologies new grad and entry-level jobs
 
-**8 open in the United States. Updated 29 Nov 2026.**
+**8 open in the United States. Updated 30 Nov 2026.**
 
 Every Frontgrade Technologies role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from Frontgrade Technologies's own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/frontgrade?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
