@@ -1,11 +1,11 @@
 ---
 title: "Entry-level space and aerospace jobs in Washington (new grad 2026 and 2027)"
-description: "33 open entry-level space jobs in Washington (SpaceX, Amazon Leo, Cowboy Space, Stoke Space and more), updated daily."
+description: "35 open entry-level space jobs in Washington (SpaceX, Amazon Leo, Cowboy Space, Stoke Space and more), updated daily."
 ---
 
 # Entry-level space and aerospace jobs in Washington (new grad 2026 and 2027)
 
-**33 open at 4 companies, most at SpaceX, Amazon Leo, Cowboy Space, Stoke Space. Updated 30 Nov 2026.**
+**35 open at 4 companies, most at SpaceX, Amazon Leo, Cowboy Space, Stoke Space. Updated 1 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/washington?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **SpaceX** | [Production Technician - Entry Level](https://spacejobs.now/jobs/spacex/production-technician-entry-level?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $22.00–$26.50/hr | Nov 30 |
+| **SpaceX** | [Infrastructure Engineer (Starlink)](https://spacejobs.now/jobs/spacex/infrastructure-engineer-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA and 2 more | $135,000–$175,000/yr | Nov 30 |
 | **SpaceX** | [Software Engineer, Development Test (Starlink)](https://spacejobs.now/jobs/spacex/software-engineer-development-test-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $125,000–$165,000/yr | Nov 20 |
 | **SpaceX** | [Hardware Test Automation Engineer, Satellites (Starlink)](https://spacejobs.now/jobs/spacex/hardware-test-automation-engineer-satellites-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $105,000–$145,000/yr | Nov 17 |
 | **Amazon Leo** | [IT Application Engineer I, Amazon Leo, ALM365](https://spacejobs.now/jobs/amazon-leo/it-application-engineer-i-amazon-leo-alm365?utm_source=github&utm_medium=new-grad-list) | Bellevue, Washington | $90,700–$158,700/yr | Nov 10 |
@@ -30,7 +32,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **SpaceX** | [New Graduate Engineer, Software - '26/'27 (Starlink)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-software-26-27-starlink?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX and 2 more |  | Aug 14 |
 | **SpaceX** | [New Graduate Engineer, Mechanical - '26/'27 (Starlink)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-mechanical-26-27-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $100,000–$135,000/yr | Aug 14 |
 | **SpaceX** | [New Graduate Engineer, GNC- '26/'27 (Starlink)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-gnc-26-27-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $125,000–$165,000/yr | Aug 14 |
-| **SpaceX** | [New Graduate Engineer, Electrical - '26/'27 (Starlink)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-electrical-26-27-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA and 1 more |  | Aug 14 |
+| **SpaceX** | [New Graduate Engineer, Electrical - '26/'27 (Starlink)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-electrical-26-27-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $105,000–$145,000/yr | Aug 14 |
 | **SpaceX** | [Full Stack Engineer (Application Software)](https://spacejobs.now/jobs/spacex/full-stack-engineer-application-software?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL and 3 more |  | Aug 14 |
 | **SpaceX** | [Machining Technician (Starlink) - Entry Level](https://spacejobs.now/jobs/spacex/machining-technician-starlink-entry-level?utm_source=github&utm_medium=new-grad-list) | Woodinville, WA | $22.00–$26.50/hr | Aug 12 |
 | **Amazon Leo** | [Manufacturing Technician I](https://spacejobs.now/jobs/amazon-leo/manufacturing-technician-i?utm_source=github&utm_medium=new-grad-list) | Kirkland, Washington | $26–$30/hr | Aug 12 |

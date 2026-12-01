@@ -1,11 +1,11 @@
 ---
 title: "Entry-level supply chain and facilities jobs at space companies (new grad 2026 and 2027)"
-description: "11 open entry-level supply chain and facilities roles at space companies in the US (US Space Force, Relativity Space, Lockheed Martin, SpaceX and more), updated daily."
+description: "10 open entry-level supply chain and facilities roles at space companies in the US (US Space Force, Lockheed Martin, Relativity Space, Frontgrade Technologies and more), updated daily."
 ---
 
 # Entry-level supply chain and facilities jobs at space companies (new grad 2026 and 2027)
 
-**11 open in the United States at 7 companies, most at US Space Force, Relativity Space, Lockheed Martin, SpaceX, Frontgrade Technologies. Updated 30 Nov 2026.**
+**10 open in the United States at 7 companies, most at US Space Force, Lockheed Martin, Relativity Space, Frontgrade Technologies, E-Space. Updated 1 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/supply-chain-facilities?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -18,7 +18,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **US Space Force** | [Utility Systems Operator](https://spacejobs.now/jobs/us-space-force/utility-systems-operator?utm_source=github&utm_medium=new-grad-list) | Schriever AFB, CO | $66,179–$77,198/yr | Nov 18 |
 | **Lockheed Martin** | [Purchasing & Material Administration Analyst Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/purchasing-material-administration-analyst-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $55,700–$103,400/yr | Nov 17 |
 | **SpaceX** | [Operations Engineer (Starship)](https://spacejobs.now/jobs/spacex/operations-engineer-starship?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA and 1 more |  | Nov 17 |
-| **US Space Force** | [Maintenance Mechanic](https://spacejobs.now/jobs/us-space-force/maintenance-mechanic?utm_source=github&utm_medium=new-grad-list) | Patrick AFB, FL | $64,801–$75,508/yr | Nov 6 |
 | **E-Space** | [Junior Facilities Maintenance Technician](https://spacejobs.now/jobs/e-space/junior-facilities-maintenance-technician?utm_source=github&utm_medium=new-grad-list) | Arlington, TX |  | Nov 3 |
 | **Relativity Space** | [Logistics Specialist I - Transportation](https://spacejobs.now/jobs/relativity-space/logistics-specialist-i-transportation?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, Florida | $19.18–$28.76/hr | Oct 29 |
 | **Relativity Space** | [Logistics Specialist I - Inventory](https://spacejobs.now/jobs/relativity-space/logistics-specialist-i-inventory?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, Florida | $19.18–$28.76/hr | Oct 29 |

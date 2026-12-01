@@ -1,11 +1,11 @@
 ---
 title: "Entry-level space and aerospace jobs in Pennsylvania (new grad 2026 and 2027)"
-description: "10 open entry-level space jobs in Pennsylvania (Lockheed Martin, Frontgrade Technologies, Voyager Technologies and more), updated daily."
+description: "11 open entry-level space jobs in Pennsylvania (Lockheed Martin, Frontgrade Technologies, Voyager Technologies and more), updated daily."
 ---
 
 # Entry-level space and aerospace jobs in Pennsylvania (new grad 2026 and 2027)
 
-**10 open at 3 companies, most at Lockheed Martin, Frontgrade Technologies, Voyager Technologies. Updated 30 Nov 2026.**
+**11 open at 3 companies, most at Lockheed Martin, Frontgrade Technologies, Voyager Technologies. Updated 1 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/pennsylvania?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Frontgrade Technologies** | [Temporary Assembler I (Aerospace & Defense)](https://spacejobs.now/jobs/frontgrade/temporary-assembler-i-aerospace-defense?utm_source=github&utm_medium=new-grad-list) | York, PA | $21/hr | Nov 30 |
 | **Lockheed Martin** | [Software Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/software-engineer-associate-early-career?utm_source=github&utm_medium=new-grad-list) | King of Prussia, PA and 1 more | $75,400–$140,000/yr | Nov 24 |
 | **Lockheed Martin** | [Software Engineer - Early Career](https://spacejobs.now/jobs/lockheed-martin/software-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO and 6 more | $75,400–$140,000/yr | Nov 24 |
 | **Lockheed Martin** | [Systems Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-associate-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO and 5 more | $58,200–$121,700/yr | Nov 23 |

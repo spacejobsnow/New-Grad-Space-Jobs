@@ -1,11 +1,11 @@
 ---
 title: "Entry-level propulsion jobs at space companies (new grad 2026 and 2027)"
-description: "9 open entry-level propulsion roles at space companies in the US (Firefly Aerospace, SpaceX, Rocket Lab, Varda Space Industries and more), updated daily."
+description: "10 open entry-level propulsion roles at space companies in the US (Firefly Aerospace, Rocket Lab, SpaceX, True Anomaly and more), updated daily."
 ---
 
 # Entry-level propulsion jobs at space companies (new grad 2026 and 2027)
 
-**9 open in the United States at 5 companies, most at Firefly Aerospace, SpaceX, Rocket Lab, Varda Space Industries, True Anomaly. Updated 30 Nov 2026.**
+**10 open in the United States at 5 companies, most at Firefly Aerospace, Rocket Lab, SpaceX, True Anomaly, Varda Space Industries. Updated 1 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/propulsion?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -22,3 +22,4 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Varda Space Industries** | [Propulsion Engineer I - Hardware and Bus Systems](https://spacejobs.now/jobs/varda/propulsion-engineer-i-hardware-and-bus-systems?utm_source=github&utm_medium=new-grad-list) | El Segundo, California | $109,148–$139,466/yr | Oct 20 |
 | **Firefly Aerospace** | [Propulsion Engineer I (Spacecraft Fluids)](https://spacejobs.now/jobs/firefly-aerospace/propulsion-engineer-i-spacecraft-fluids?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Oct 8 |
 | **SpaceX** | [New Graduate Engineer, Propulsion (Starship)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-propulsion-starship?utm_source=github&utm_medium=new-grad-list) | Starbase, TX |  | Aug 19 |
+| **Rocket Lab** | [Propulsion Engineer I - Engine Systems](https://spacejobs.now/jobs/rocket-lab/propulsion-engineer-i-engine-systems?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $89,350–$135,625/yr | Sep 5 |
