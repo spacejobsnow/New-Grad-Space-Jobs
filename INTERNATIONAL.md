@@ -1,6 +1,6 @@
 # New grad space jobs in Europe, Canada and Asia-Pacific
 
-32 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 1 Dec 2026.
+33 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 2 Dec 2026.
 
 [Back to the United States list](README.md)
 
@@ -32,6 +32,7 @@
 | **Rocket Lab** | [Junior Development Engineer - Neutron](https://spacejobs.now/jobs/rocket-lab/junior-development-engineer-neutron?utm_source=github&utm_medium=new-grad-list) | Auckland, New Zealand |  | Sep 14 |
 | **ISISPACE** | [Mechanical Engineer - Junior/Medior](https://spacejobs.now/jobs/isispace/mechanical-engineer-junior-medior?utm_source=github&utm_medium=new-grad-list) | Delft, Netherlands |  | Sep 14 |
 | **Rocket Lab** | [Launch Technician I - Mechanical](https://spacejobs.now/jobs/rocket-lab/launch-technician-i-mechanical?utm_source=github&utm_medium=new-grad-list) | Mahia, New Zealand |  | Sep 2 |
+| **OHB** | [Duales Studium - Informatik Software- und Systemtechnik-Space Systems Eng. (m/w/d)](https://spacejobs.now/jobs/ohb/duales-studium-informatik-software-und-systemtechnik-space-systems-eng-m-w-d?utm_source=github&utm_medium=new-grad-list) | Bremen, Germany |  | Aug 12 |
 | **ispace** | [Junior Government Affairs & Policy](https://spacejobs.now/jobs/ispace/junior-government-affairs-policy?utm_source=github&utm_medium=new-grad-list) | Luxembourg |  | Jul 29 |
 | **OHB** | [Ausbildung Konstruktionsmechaniker*in (m/w/d) ab 2027 in unserer Technologiewerkstatt](https://spacejobs.now/jobs/ohb/ausbildung-konstruktionsmechaniker-in-m-w-d-ab-2027-in-unserer-technologiewerkstatt?utm_source=github&utm_medium=new-grad-list) | Augsburg, Germany |  | Jul 28 |
 | **OHB** | [Ausbildung Leichtflugzeugbauer*in (m/w/d) ab 2027 in unserer Technologiewerkstatt](https://spacejobs.now/jobs/ohb/ausbildung-leichtflugzeugbauer-in-m-w-d-ab-2027-in-unserer-technologiewerkstatt?utm_source=github&utm_medium=new-grad-list) | Augsburg, Germany |  | Jul 28 |
