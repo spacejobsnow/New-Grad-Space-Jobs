@@ -1,11 +1,11 @@
 ---
 title: "SpaceX new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "124 open entry-level SpaceX roles in the US (Software and IT; Flight software and GNC; Manufacturing), updated daily."
+description: "120 open entry-level SpaceX roles in the US (Software and IT; Flight software and GNC; Mechanical, structures and thermal), updated daily."
 ---
 
 # SpaceX new grad and entry-level jobs
 
-**124 open in the United States. Updated 2 Dec 2026.**
+**120 open in the United States. Updated 3 Dec 2026.**
 
 Every SpaceX role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from SpaceX's own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/spacex?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -26,7 +26,6 @@ Every SpaceX role whose posting asks for no prior experience, names new or recen
 | **SpaceX** | [Hardware Test Automation Engineer, Satellites (Starlink)](https://spacejobs.now/jobs/spacex/hardware-test-automation-engineer-satellites-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $105,000–$145,000/yr | Nov 17 |
 | **SpaceX** | [Operations Engineer (Starship)](https://spacejobs.now/jobs/spacex/operations-engineer-starship?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA and 1 more |  | Nov 17 |
 | **SpaceX** | [Aerospace Software Engineer (Starfall)](https://spacejobs.now/jobs/spacex/aerospace-software-engineer-starfall?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$150,000/yr | Nov 12 |
-| **SpaceX** | [New Graduate Engineer, Aerospace Software (Starfall)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-aerospace-software-starfall?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Nov 12 |
 | **SpaceX** | [Data Engineer (Starship)](https://spacejobs.now/jobs/spacex/data-engineer-starship?utm_source=github&utm_medium=new-grad-list) | Starbase, TX |  | Nov 11 |
 | **SpaceX** | [Full Stack Software Engineer, Manufacturing Systems](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-manufacturing-systems?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX and 2 more |  | Nov 9 |
 | **SpaceX** | [Full Stack Software Engineer, Internal Platforms](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-internal-platforms?utm_source=github&utm_medium=new-grad-list) | Starbase, TX and 1 more |  | Nov 9 |
@@ -37,7 +36,6 @@ Every SpaceX role whose posting asks for no prior experience, names new or recen
 | **SpaceX** | [New Graduate Engineer, Mechanical - '26/'27 (Starlink/Starmind)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-mechanical-26-27-starlink-starmind?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX |  | Nov 5 |
 | **SpaceX** | [Software Engineer, Telemetry - Top Secret Clearance (Starlink)](https://spacejobs.now/jobs/spacex/software-engineer-telemetry-top-secret-clearance-starlink?utm_source=github&utm_medium=new-grad-list) | Washington, DC and 1 more | $125,000–$160,000/yr | Nov 5 |
 | **SpaceX** | [Site Reliability Engineer (Application Software)](https://spacejobs.now/jobs/spacex/site-reliability-engineer-application-software?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Nov 4 |
-| **SpaceX** | [Starlink Aviation Production Technician (Entry Level, Temporary)](https://spacejobs.now/jobs/spacex/starlink-aviation-production-technician-entry-level-temporary?utm_source=github&utm_medium=new-grad-list) | Woodinville, WA | $23.00–$29.00/hr | Nov 4 |
 | **SpaceX** | [Site Reliability Engineer](https://spacejobs.now/jobs/spacex/site-reliability-engineer?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX |  | Nov 4 |
 | **SpaceX** | [Avionics Systems Engineer (Special Programs) - Top Secret Clearance](https://spacejobs.now/jobs/spacex/avionics-systems-engineer-special-programs-top-secret-clearance?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $105,000–$140,000/yr | Nov 3 |
 | **SpaceX** | [Avionics Systems Engineer (Special Programs)](https://spacejobs.now/jobs/spacex/avionics-systems-engineer-special-programs?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $105,000–$140,000/yr | Nov 3 |
@@ -59,7 +57,6 @@ Every SpaceX role whose posting asks for no prior experience, names new or recen
 | **SpaceX** | [Application Software Engineer, Employee Experience](https://spacejobs.now/jobs/spacex/application-software-engineer-employee-experience?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Oct 7 |
 | **SpaceX** | [Application Software Engineer, Manufacturing Systems](https://spacejobs.now/jobs/spacex/application-software-engineer-manufacturing-systems?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX |  | Oct 1 |
 | **SpaceX** | [Full Stack Software Engineer, Platform](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-platform?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Oct 1 |
-| **SpaceX** | [New Graduate Engineer, Software (Starfall)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-software-starfall?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Sep 29 |
 | **SpaceX** | [Software Engineer, Manufacturing Infrastructure](https://spacejobs.now/jobs/spacex/software-engineer-manufacturing-infrastructure?utm_source=github&utm_medium=new-grad-list) | Starbase, TX |  | Sep 26 |
 | **SpaceX** | [Site Reliability Engineer (High Performance Computing)](https://spacejobs.now/jobs/spacex/site-reliability-engineer-high-performance-computing?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Sep 23 |
 | **SpaceX** | [Full Stack Software Engineer](https://spacejobs.now/jobs/spacex/full-stack-software-engineer?utm_source=github&utm_medium=new-grad-list) | Starbase, TX and 1 more |  | Sep 23 |
@@ -78,7 +75,7 @@ Every SpaceX role whose posting asks for no prior experience, names new or recen
 | **SpaceX** | [Full Stack Engineer, Flight Software](https://spacejobs.now/jobs/spacex/full-stack-engineer-flight-software?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Sep 1 |
 | **SpaceX** | [Software Engineer, HITL - Top Secret Clearance](https://spacejobs.now/jobs/spacex/software-engineer-hitl-top-secret-clearance?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Aug 31 |
 | **SpaceX** | [Full Stack Engineer, Employee Experience](https://spacejobs.now/jobs/spacex/full-stack-engineer-employee-experience?utm_source=github&utm_medium=new-grad-list) | Palo Alto, CA | $135,000–$160,000/yr | Aug 30 |
-| **SpaceX** | [Software Engineer, Application Software - Memphis](https://spacejobs.now/jobs/spacex/software-engineer-application-software-memphis?utm_source=github&utm_medium=new-grad-list) | Memphis, TN |  | Aug 30 |
+| **SpaceX** | [Software Engineer, Application Software](https://spacejobs.now/jobs/spacex/software-engineer-application-software?utm_source=github&utm_medium=new-grad-list) | Memphis, TN and 1 more |  | Aug 30 |
 | **SpaceX** | [Full Stack Software Engineer, Developer Systems](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-developer-systems?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Aug 30 |
 | **SpaceX** | [Software Engineer](https://spacejobs.now/jobs/spacex/software-engineer?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL and 2 more |  | Aug 30 |
 | **SpaceX** | [New Graduate Engineer, Manufacturing (Starshield)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-manufacturing-starshield?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $100,000–$130,000/yr | Aug 28 |
@@ -86,12 +83,11 @@ Every SpaceX role whose posting asks for no prior experience, names new or recen
 | **SpaceX** | [Software Engineer, Embedded Software (Starlink)](https://spacejobs.now/jobs/spacex/software-engineer-embedded-software-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $125,000–$165,000/yr | Aug 26 |
 | **SpaceX** | [Apprentice Controls Technician](https://spacejobs.now/jobs/spacex/apprentice-controls-technician?utm_source=github&utm_medium=new-grad-list) | McGregor, TX |  | Aug 25 |
 | **SpaceX** | [Full Stack Software Engineer, Data Platform (Starlink)](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-data-platform-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $125,000–$165,000/yr | Aug 25 |
-| **SpaceX** | [Full Stack Software Engineer, Internal Systems](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-internal-systems?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL |  | Aug 24 |
+| **SpaceX** | [Full Stack Software Engineer, Internal Systems](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-internal-systems?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL and 1 more |  | Aug 24 |
 | **SpaceX** | [Full Stack Software Engineer - Simulation & Flight Systems](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-simulation-flight-systems?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Aug 21 |
 | **SpaceX** | [Software Engineer - Simulation & Flight Systems](https://spacejobs.now/jobs/spacex/software-engineer-simulation-flight-systems?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Aug 21 |
 | **SpaceX** | [New Graduate Engineer, Civil/Structural (Starship)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-civil-structural-starship?utm_source=github&utm_medium=new-grad-list) | Starbase, TX |  | Aug 20 |
 | **SpaceX** | [NDE Inspector Trainee (Starship) - Temporary](https://spacejobs.now/jobs/spacex/nde-inspector-trainee-starship-temporary?utm_source=github&utm_medium=new-grad-list) | Starbase, TX |  | Aug 20 |
-| **SpaceX** | [Software Engineer (Application Software)](https://spacejobs.now/jobs/spacex/software-engineer-application-software?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Aug 19 |
 | **SpaceX** | [New Graduate Engineer, Software (Application Software)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-software-application-software?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Aug 19 |
 | **SpaceX** | [Software Engineer, Inference (AI Data Engineering)](https://spacejobs.now/jobs/spacex/software-engineer-inference-ai-data-engineering?utm_source=github&utm_medium=new-grad-list) | Palo Alto, CA | $135,000–$175,000/yr | Aug 19 |
 | **SpaceX** | [New Graduate Engineer, Software Security - '26/'27 (Starlink)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-software-security-26-27-starlink?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA and 3 more |  | Aug 19 |
@@ -108,7 +104,7 @@ Every SpaceX role whose posting asks for no prior experience, names new or recen
 | **SpaceX** | [Software Infrastructure Engineer, Flight Software (Starlink)](https://spacejobs.now/jobs/spacex/software-infrastructure-engineer-flight-software-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $125,000–$165,000/yr | Aug 11 |
 | **SpaceX** | [Platform Engineer, Flight Software (Starlink)](https://spacejobs.now/jobs/spacex/platform-engineer-flight-software-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $125,000–$165,000/yr | Aug 11 |
 | **SpaceX** | [Flight Software Infrastructure Engineer (Starlink)](https://spacejobs.now/jobs/spacex/flight-software-infrastructure-engineer-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $125,000–$165,000/yr | Aug 11 |
-| **SpaceX** | [Application Software Engineer](https://spacejobs.now/jobs/spacex/application-software-engineer?utm_source=github&utm_medium=new-grad-list) | Redmond, WA and 4 more |  | Aug 11 |
+| **SpaceX** | [Application Software Engineer](https://spacejobs.now/jobs/spacex/application-software-engineer?utm_source=github&utm_medium=new-grad-list) | Redmond, WA and 5 more |  | Aug 11 |
 | **SpaceX** | [Apprentice Fabrication Technician - 2nd Shift](https://spacejobs.now/jobs/spacex/apprentice-fabrication-technician-2nd-shift?utm_source=github&utm_medium=new-grad-list) | McGregor, TX |  | Aug 5 |
 | **SpaceX** | [Application Software Engineer, Applied AI](https://spacejobs.now/jobs/spacex/application-software-engineer-applied-ai?utm_source=github&utm_medium=new-grad-list) | Redmond, WA and 6 more |  | Jul 30 |
 | **SpaceX** | [Entry-Level Production Technician, PCBA](https://spacejobs.now/jobs/spacex/entry-level-production-technician-pcba?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $22.00–$26.50/hr | Jul 30 |
@@ -116,9 +112,9 @@ Every SpaceX role whose posting asks for no prior experience, names new or recen
 | **SpaceX** | [Software Engineer, Telemetry (Starlink)](https://spacejobs.now/jobs/spacex/software-engineer-telemetry-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA and 1 more | $125,000–$165,000/yr | Jul 29 |
 | **SpaceX** | [Software Engineer, Data (Starlink)](https://spacejobs.now/jobs/spacex/software-engineer-data-starlink?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Jul 29 |
 | **SpaceX** | [Full Stack Software Engineer, Data (Starlink)](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-data-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $125,000–$165,000/yr | Jul 29 |
+| **SpaceX** | [Full Stack Software Engineer, Application Software](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-application-software?utm_source=github&utm_medium=new-grad-list) | Memphis, TN and 1 more |  | Jul 24 |
 | **SpaceX** | [Starlink Production Technician - Entry Level](https://spacejobs.now/jobs/spacex/starlink-production-technician-entry-level?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $22.00–$26.50/hr | Jul 23 |
 | **SpaceX** | [Software Engineer (Starfall)](https://spacejobs.now/jobs/spacex/software-engineer-starfall?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$150,000/yr | Jul 21 |
-| **SpaceX** | [Full Stack Software Engineer (Application Software)](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-application-software?utm_source=github&utm_medium=new-grad-list) | Starbase, TX |  | Jul 18 |
 | **SpaceX** | [Software Engineer, Satellite Systems (Starshield)](https://spacejobs.now/jobs/spacex/software-engineer-satellite-systems-starshield?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$150,000/yr | Jul 13 |
 | **SpaceX** | [Jr. Sous Chef - Temporary](https://spacejobs.now/jobs/spacex/jr-sous-chef-temporary?utm_source=github&utm_medium=new-grad-list) | Starbase, TX and 2 more |  | Jul 13 |
 | **SpaceX** | [Application Software Engineer, Spaceport Experience](https://spacejobs.now/jobs/spacex/application-software-engineer-spaceport-experience?utm_source=github&utm_medium=new-grad-list) | Starbase, TX |  | Jul 13 |

@@ -1,8 +1,137 @@
 {
  "source": "SpaceJobs.Now (https://spacejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "jobs": [
+  {
+   "company": "Lockheed Martin",
+   "title": "Project Engineer Asc - Early Career",
+   "location": "Englewood, CO",
+   "in_us": true,
+   "states": [
+    "CO"
+   ],
+   "pay": "$65,500\u2013$121,700/yr",
+   "term": null,
+   "field": "other",
+   "posted": "2026-12-03",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/project-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Circuit Design Engineer Asc Early Career",
+   "location": "Littleton, CO",
+   "in_us": true,
+   "states": [
+    "CO"
+   ],
+   "pay": "$75,400\u2013$140,000/yr",
+   "term": null,
+   "field": "avionics-electrical",
+   "posted": "2026-12-03",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "US Space Force",
+   "title": "Heating Ventilation Air Conditioning Equipment Mechani",
+   "location": "Schriever AFB, CO",
+   "in_us": true,
+   "states": [
+    "CO"
+   ],
+   "pay": "$66,179\u2013$77,199/yr",
+   "term": null,
+   "field": "supply-chain-facilities",
+   "posted": "2026-12-03",
+   "url": "https://spacejobs.now/jobs/us-space-force/heating-ventilation-air-conditioning-equipment-mechani?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Relativity Space",
+   "title": "Launch Integration Technician I",
+   "location": "Cape Canaveral, Florida",
+   "in_us": true,
+   "states": [
+    "FL"
+   ],
+   "pay": "$22.80\u2013$34.20/hr",
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-12-02",
+   "url": "https://spacejobs.now/jobs/relativity-space/launch-integration-technician-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Colorado Advanced Manufacturing Technician Apprentice Program (AMTAP) - Cohort 42",
+   "location": "Littleton, CO",
+   "in_us": true,
+   "states": [
+    "CO"
+   ],
+   "pay": "$15.96\u2013$26.17/hr",
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-12-02",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/colorado-advanced-manufacturing-technician-apprentice-program-amtap-cohort-42?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Software Engineer - Early Career",
+   "location": "King of Prussia, PA and 5 more",
+   "in_us": true,
+   "states": [
+    "PA",
+    "CO",
+    "VA",
+    "MD"
+   ],
+   "pay": "$75,400\u2013$140,000/yr",
+   "term": null,
+   "field": "ground-software",
+   "posted": "2026-12-02",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/software-engineer-early-career?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Hardware Engineer Asc - Early Career",
+   "location": "MD",
+   "in_us": true,
+   "states": [
+    "MD"
+   ],
+   "pay": "$65,500\u2013$121,700/yr",
+   "term": null,
+   "field": "avionics-electrical",
+   "posted": "2026-12-02",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/hardware-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "US Space Force",
+   "title": "Maintenance Mechanic (Motor Vehicle Operator) Leader",
+   "location": "Patrick AFB, FL",
+   "in_us": true,
+   "states": [
+    "FL"
+   ],
+   "pay": "$71,167\u2013$83,083/yr",
+   "term": null,
+   "field": "supply-chain-facilities",
+   "posted": "2026-12-02",
+   "url": "https://spacejobs.now/jobs/us-space-force/maintenance-mechanic-motor-vehicle-operator-leader?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Rocket Lab",
+   "title": "Material Planner I",
+   "location": "Long Beach, CA",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$60,000\u2013$74,000/yr",
+   "term": null,
+   "field": "supply-chain-facilities",
+   "posted": "2026-12-02",
+   "url": "https://spacejobs.now/jobs/rocket-lab/material-planner-i?utm_source=github&utm_medium=new-grad-list"
+  },
   {
    "company": "United Launch Alliance",
    "title": "Systems Safety Engineer 1",
@@ -60,6 +189,20 @@
    "url": "https://spacejobs.now/jobs/us-space-force/utility-systems-repairer-operator?utm_source=github&utm_medium=new-grad-list"
   },
   {
+   "company": "NASA Jet Propulsion Laboratory (JPL)",
+   "title": "Embedded Software Engineer I",
+   "location": "Pasadena, CA",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$96,616\u2013$117,104/yr",
+   "term": null,
+   "field": "gnc-flight-software",
+   "posted": "2026-12-02",
+   "url": "https://spacejobs.now/jobs/jpl/embedded-software-engineer-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "CesiumAstro",
    "title": "Electrical Engineer I",
    "location": "Westminster, CO",
@@ -72,6 +215,20 @@
    "field": "avionics-electrical",
    "posted": "2026-12-01",
    "url": "https://spacejobs.now/jobs/cesiumastro/electrical-engineer-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Materials Engineer Asc -Entry Level",
+   "location": "Littleton, CO",
+   "in_us": true,
+   "states": [
+    "CO"
+   ],
+   "pay": "$65,500\u2013$121,700/yr",
+   "term": null,
+   "field": "mechanical-structures",
+   "posted": "2026-12-01",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/materials-engineer-asc-entry-level?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Rocket Lab",
@@ -197,20 +354,6 @@
    "field": "ground-software",
    "posted": "2026-11-30",
    "url": "https://spacejobs.now/jobs/spacex/infrastructure-engineer-starlink?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Frontgrade Technologies",
-   "title": "Temporary Assembler I (Aerospace & Defense)",
-   "location": "York, PA",
-   "in_us": true,
-   "states": [
-    "PA"
-   ],
-   "pay": "$21/hr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-11-30",
-   "url": "https://spacejobs.now/jobs/frontgrade/temporary-assembler-i-aerospace-defense?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Rocket Lab",
@@ -411,34 +554,6 @@
    "url": "https://spacejobs.now/jobs/united-launch-alliance/manufacturing-engineer-1?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Mechanical Engineer Asc - Early Career",
-   "location": "Sunnyvale, CA",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$72,800\u2013$135,200/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-11-25",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Project Engineer Asc - Early Career",
-   "location": "Englewood, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$65,500\u2013$121,700/yr",
-   "term": null,
-   "field": "other",
-   "posted": "2026-11-25",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/project-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Space Dynamics Laboratory",
    "title": "Entry-Level Electrical Engineer",
    "location": "North Logan, UT",
@@ -580,24 +695,6 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/software-engineer-associate-early-career?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Software Engineer - Early Career",
-   "location": "Littleton, CO and 6 more",
-   "in_us": true,
-   "states": [
-    "CO",
-    "PA",
-    "VA",
-    "MD",
-    "TX"
-   ],
-   "pay": "$75,400\u2013$140,000/yr",
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-11-24",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/software-engineer-early-career?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Eutelsat",
    "title": "Apprenti(e) Technicien(ne) Micro R\u00e9seau T\u00e9l\u00e9phonie",
    "location": "Issy-Les-Moulineaux, France",
@@ -666,23 +763,6 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/quality-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Systems Engineer Associate - Early Career",
-   "location": "Littleton, CO and 5 more",
-   "in_us": true,
-   "states": [
-    "CO",
-    "CA",
-    "PA",
-    "AL"
-   ],
-   "pay": "$58,200\u2013$121,700/yr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-11-23",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineer-associate-early-career?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Frontgrade Technologies",
    "title": "Inventory Control Clerk I",
    "location": "Carlsbad, CA",
@@ -710,20 +790,6 @@
    "field": "manufacturing",
    "posted": "2026-11-23",
    "url": "https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-team-member-asc-level-1?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Quality Engineer Associate Early Career",
-   "location": "Littleton, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$65,500\u2013$121,700/yr",
-   "term": null,
-   "field": "quality-safety",
-   "posted": "2026-11-23",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/quality-engineer-associate-early-career?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
@@ -852,20 +918,6 @@
    "url": "https://spacejobs.now/jobs/rocket-lab/rf-radar-design-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Electro Mechanical Engineer Asc - Early Career",
-   "location": "Huntsville, AL",
-   "in_us": true,
-   "states": [
-    "AL"
-   ],
-   "pay": "$58,200\u2013$108,200/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-11-20",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "United Launch Alliance",
    "title": "Electrical Engineer 1",
    "location": "Cape Canaveral, FL",
@@ -892,21 +944,6 @@
    "field": "supply-chain-facilities",
    "posted": "2026-11-20",
    "url": "https://spacejobs.now/jobs/us-space-force/fuel-distribution-systems-mechanic?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Financial Management Asc - Early Career",
-   "location": "Littleton, CO and 2 more",
-   "in_us": true,
-   "states": [
-    "CO",
-    "CA"
-   ],
-   "pay": "$55,700\u2013$103,400/yr",
-   "term": null,
-   "field": "business-programs",
-   "posted": "2026-11-19",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/financial-management-asc-early-career?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Lockheed Martin",
@@ -993,21 +1030,6 @@
    "url": "https://spacejobs.now/jobs/frontgrade/software-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Software Engineer Asc - Early Career",
-   "location": "Littleton, CO and 1 more",
-   "in_us": true,
-   "states": [
-    "CO",
-    "PA"
-   ],
-   "pay": "$75,400\u2013$140,000/yr",
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-11-19",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/software-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Millennium Space Systems",
    "title": "Optical Systems Engineer (Entry Level)",
    "location": "El Segundo, CA",
@@ -1049,20 +1071,6 @@
    "field": "other",
    "posted": "2026-11-18",
    "url": "https://spacejobs.now/jobs/lockheed-martin/project-engineer-associate-early-career?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Embedded Software Engineer - Early Career",
-   "location": "Littleton, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$75,400\u2013$140,000/yr",
-   "term": null,
-   "field": "gnc-flight-software",
-   "posted": "2026-11-18",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/embedded-software-engineer-early-career?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "US Space Force",
@@ -1306,20 +1314,6 @@
    "url": "https://spacejobs.now/jobs/united-launch-alliance/structural-engineer-1?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Circuit Design Engineer Asc-Early Career",
-   "location": "Littleton, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$75,400\u2013$140,000/yr",
-   "term": null,
-   "field": "avionics-electrical",
-   "posted": "2026-11-17",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Virgin Galactic",
    "title": "Engineer I, Materials & Processes (Composite Materials)",
    "location": "Tustin, CA",
@@ -1376,20 +1370,6 @@
    "field": "quality-safety",
    "posted": "2026-11-16",
    "url": "https://spacejobs.now/jobs/rocket-lab/quality-inspector-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Systems Integration/Test Engineer - Early Career",
-   "location": "Colorado Springs, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$58,200\u2013$108,200/yr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-11-16",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-early-career?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Rocket Lab",
@@ -1529,34 +1509,6 @@
    "url": "https://spacejobs.now/jobs/rocket-lab/iqc-inspector-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Satellite Mission Engr - Early Career",
-   "location": "White Sands, NM",
-   "in_us": true,
-   "states": [
-    "NM"
-   ],
-   "pay": "$70,500\u2013$130,900/yr",
-   "term": null,
-   "field": "other",
-   "posted": "2026-11-12",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/satellite-mission-engr-early-career?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Systems Engineer-IT Asc - Early Career",
-   "location": "King of Prussia, PA",
-   "in_us": true,
-   "states": [
-    "PA"
-   ],
-   "pay": "$65,500\u2013$121,700/yr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-11-12",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineer-it-asc-early-career?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "SpaceX",
    "title": "Aerospace Software Engineer (Starfall)",
    "location": "Hawthorne, CA",
@@ -1571,60 +1523,6 @@
    "url": "https://spacejobs.now/jobs/spacex/aerospace-software-engineer-starfall?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "SpaceX",
-   "title": "New Graduate Engineer, Aerospace Software (Starfall)",
-   "location": "Hawthorne, CA",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$125,000\u2013$160,000/yr",
-   "term": null,
-   "field": "gnc-flight-software",
-   "posted": "2026-11-12",
-   "url": "https://spacejobs.now/jobs/spacex/new-graduate-engineer-aerospace-software-starfall?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "FBM Early Career Rotation Program",
-   "location": "Cape Canaveral, FL",
-   "in_us": true,
-   "states": [
-    "FL"
-   ],
-   "pay": "$58,200\u2013$108,200/yr",
-   "term": null,
-   "field": "other",
-   "posted": "2026-11-12",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/fbm-early-career-rotation-program?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "FBM Early Career Rotation Program - Early Career",
-   "location": "Englewood, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$65,500\u2013$121,700/yr",
-   "term": null,
-   "field": "other",
-   "posted": "2026-11-12",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/fbm-early-career-rotation-program-early-career?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Electromechanical Field Engineer - Graduate / Entry Level",
-   "location": "Helensburgh, United Kingdom",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "other",
-   "posted": "2026-11-12",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/electromechanical-field-engineer-graduate-entry-level?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Iridium",
    "title": "Network Control Specialist I",
    "location": "Tempe, AZ",
@@ -1637,20 +1535,6 @@
    "field": "launch-mission-ops",
    "posted": "2026-11-12",
    "url": "https://spacejobs.now/jobs/iridium/network-control-specialist-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Rocket Lab",
-   "title": "Test and Launch Operations Engineer I - Avionics",
-   "location": "Wallops Island, VA",
-   "in_us": true,
-   "states": [
-    "VA"
-   ],
-   "pay": "$85,000\u2013$95,000/yr",
-   "term": null,
-   "field": "launch-mission-ops",
-   "posted": "2026-11-12",
-   "url": "https://spacejobs.now/jobs/rocket-lab/test-and-launch-operations-engineer-i-avionics?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "OHB",
@@ -1829,20 +1713,6 @@
    "field": "manufacturing",
    "posted": "2026-11-09",
    "url": "https://spacejobs.now/jobs/rocket-lab/manufacturing-engineer-i-propulsion?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Radio Frequency Engineer Asc - Entry Level",
-   "location": "Littleton, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$75,400\u2013$140,000/yr",
-   "term": null,
-   "field": "rf-communications",
-   "posted": "2026-11-09",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/radio-frequency-engineer-asc-entry-level?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Barrios Technology",
@@ -2183,20 +2053,6 @@
   },
   {
    "company": "SpaceX",
-   "title": "Starlink Aviation Production Technician (Entry Level, Temporary)",
-   "location": "Woodinville, WA",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$23.00\u2013$29.00/hr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-11-04",
-   "url": "https://spacejobs.now/jobs/spacex/starlink-aviation-production-technician-entry-level-temporary?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "SpaceX",
    "title": "Site Reliability Engineer",
    "location": "Bastrop, TX",
    "in_us": true,
@@ -2432,16 +2288,18 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/strategic-operations-research-analyst-associate-early-career?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Thales Alenia Space",
-   "title": "Ing\u00e9nieur Validation & Automatisation Sol Junior - F/H",
-   "location": "Toulouse, Haute-Garonne, France",
-   "in_us": false,
-   "states": [],
-   "pay": null,
+   "company": "Lockheed Martin",
+   "title": "Electronics Engineer Asc - Early Career",
+   "location": "Littleton, CO",
+   "in_us": true,
+   "states": [
+    "CO"
+   ],
+   "pay": "$65,500\u2013$121,700/yr",
    "term": null,
-   "field": "ground-software",
+   "field": "avionics-electrical",
    "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/thales-alenia-space/ingenieur-validation-automatisation-sol-junior-f-h?utm_source=github&utm_medium=new-grad-list"
+   "url": "https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
@@ -3469,20 +3327,6 @@
    "url": "https://spacejobs.now/jobs/spacex/application-software-engineer-flight-software?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Manufacturing Engineer I - Test & Launch Structures",
-   "location": "Cape Canaveral, Florida",
-   "in_us": true,
-   "states": [
-    "FL"
-   ],
-   "pay": "$90,000\u2013$136,000/yr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-10-16",
-   "url": "https://spacejobs.now/jobs/relativity-space/manufacturing-engineer-i-test-launch-structures?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Lockheed Martin",
    "title": "Sustainment Engineer Asc-Entry Level",
    "location": "Sunnyvale, CA",
@@ -3744,20 +3588,6 @@
    "url": "https://spacejobs.now/jobs/star-catcher/electrical-engineer?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Rocket Lab",
-   "title": "GNC Engineer I",
-   "location": "Littleton, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$81,000\u2013$102,000/yr",
-   "term": null,
-   "field": "gnc-flight-software",
-   "posted": "2026-10-09",
-   "url": "https://spacejobs.now/jobs/rocket-lab/gnc-engineer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "BAE Systems Space & Mission Systems",
    "title": "Engineer I \u2013 Ground Systems",
    "location": "Broomfield, Colorado",
@@ -3810,34 +3640,6 @@
    "field": "rf-communications",
    "posted": "2026-10-08",
    "url": "https://spacejobs.now/jobs/rocket-lab/junior-radio-frequency-engineer-test?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Orion Test Operations Engineer-Entry Level - Third Shift",
-   "location": "FL",
-   "in_us": true,
-   "states": [
-    "FL"
-   ],
-   "pay": "$58,200\u2013$108,200/yr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-10-08",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/orion-test-operations-engineer-entry-level-third-shift?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "Manufacturing Technician - Level 1",
-   "location": "San Diego, CA",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$43,400\u2013$72,300/yr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-10-08",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/manufacturing-technician-level-1?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Firefly Aerospace",
@@ -4076,20 +3878,6 @@
    "url": "https://spacejobs.now/jobs/rocket-lab/spacecraft-thermal-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "SpaceX",
-   "title": "New Graduate Engineer, Software (Starfall)",
-   "location": "Hawthorne, CA",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$125,000\u2013$160,000/yr",
-   "term": null,
-   "field": "gnc-flight-software",
-   "posted": "2026-09-29",
-   "url": "https://spacejobs.now/jobs/spacex/new-graduate-engineer-software-starfall?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Rocket Lab",
    "title": "Spacecraft Structural Engineer I",
    "location": "Long Beach, CA",
@@ -4116,20 +3904,6 @@
    "field": "ground-software",
    "posted": "2026-09-26",
    "url": "https://spacejobs.now/jobs/spacex/software-engineer-manufacturing-infrastructure?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "True Anomaly",
-   "title": "Apprentice Technician",
-   "location": "Long Beach, CA",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$24\u2013$33/hr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-09-26",
-   "url": "https://spacejobs.now/jobs/true-anomaly/apprentice-technician?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Amazon Leo",
@@ -4318,18 +4092,6 @@
    "field": "business-programs",
    "posted": "2026-09-14",
    "url": "https://spacejobs.now/jobs/cesiumastro/business-systems-analyst-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "ISISPACE",
-   "title": "Mechanical Engineer - Junior/Medior",
-   "location": "Delft, Netherlands",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-09-14",
-   "url": "https://spacejobs.now/jobs/isispace/mechanical-engineer-junior-medior?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
@@ -4586,20 +4348,6 @@
    "url": "https://spacejobs.now/jobs/spacex/full-stack-engineer-flight-software?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Engineering Aide(Electro-Mechanical) - Entry Level Hourly",
-   "location": "King of Prussia, PA",
-   "in_us": true,
-   "states": [
-    "PA"
-   ],
-   "pay": "$47,100\u2013$87,500/yr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-09-01",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/engineering-aide-electro-mechanical-entry-level-hourly?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "SpaceX",
    "title": "Software Engineer, HITL - Top Secret Clearance",
    "location": "Hawthorne, CA",
@@ -4629,17 +4377,18 @@
   },
   {
    "company": "SpaceX",
-   "title": "Software Engineer, Application Software - Memphis",
-   "location": "Memphis, TN",
+   "title": "Software Engineer, Application Software",
+   "location": "Memphis, TN and 1 more",
    "in_us": true,
    "states": [
-    "TN"
+    "TN",
+    "CA"
    ],
    "pay": null,
    "term": null,
    "field": "ground-software",
    "posted": "2026-08-30",
-   "url": "https://spacejobs.now/jobs/spacex/software-engineer-application-software-memphis?utm_source=github&utm_medium=new-grad-list"
+   "url": "https://spacejobs.now/jobs/spacex/software-engineer-application-software?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
@@ -4773,10 +4522,11 @@
   {
    "company": "SpaceX",
    "title": "Full Stack Software Engineer, Internal Systems",
-   "location": "Cape Canaveral, FL",
+   "location": "Cape Canaveral, FL and 1 more",
    "in_us": true,
    "states": [
-    "FL"
+    "FL",
+    "TN"
    ],
    "pay": null,
    "term": null,
@@ -4867,20 +4617,6 @@
    "field": "quality-safety",
    "posted": "2026-08-20",
    "url": "https://spacejobs.now/jobs/spacex/nde-inspector-trainee-starship-temporary?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "SpaceX",
-   "title": "Software Engineer (Application Software)",
-   "location": "Hawthorne, CA",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$125,000\u2013$160,000/yr",
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-08-19",
-   "url": "https://spacejobs.now/jobs/spacex/software-engineer-application-software?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
@@ -5169,12 +4905,13 @@
   {
    "company": "SpaceX",
    "title": "Application Software Engineer",
-   "location": "Redmond, WA and 4 more",
+   "location": "Redmond, WA and 5 more",
    "in_us": true,
    "states": [
     "WA",
     "CA",
     "FL",
+    "TN",
     "TX"
    ],
    "pay": null,
@@ -5391,6 +5128,21 @@
   },
   {
    "company": "SpaceX",
+   "title": "Full Stack Software Engineer, Application Software",
+   "location": "Memphis, TN and 1 more",
+   "in_us": true,
+   "states": [
+    "TN",
+    "TX"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "ground-software",
+   "posted": "2026-07-24",
+   "url": "https://spacejobs.now/jobs/spacex/full-stack-software-engineer-application-software?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "SpaceX",
    "title": "Starlink Production Technician - Entry Level",
    "location": "Redmond, WA",
    "in_us": true,
@@ -5458,20 +5210,6 @@
    "field": "quality-safety",
    "posted": "2026-07-20",
    "url": "https://spacejobs.now/jobs/relativity-space/quality-inspector-technical-specialist-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "SpaceX",
-   "title": "Full Stack Software Engineer (Application Software)",
-   "location": "Starbase, TX",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-07-18",
-   "url": "https://spacejobs.now/jobs/spacex/full-stack-software-engineer-application-software?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",

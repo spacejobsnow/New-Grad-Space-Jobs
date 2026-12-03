@@ -1,11 +1,11 @@
 ---
 title: "Entry-level space and aerospace jobs in California (new grad 2026 and 2027)"
-description: "179 open entry-level space jobs in California (SpaceX, Relativity Space, Rocket Lab, NASA Jet Propulsion Laboratory (JPL) and more), updated daily."
+description: "174 open entry-level space jobs in California (SpaceX, Relativity Space, Rocket Lab, NASA Jet Propulsion Laboratory (JPL) and more), updated daily."
 ---
 
 # Entry-level space and aerospace jobs in California (new grad 2026 and 2027)
 
-**179 open at 25 companies, most at SpaceX, Relativity Space, Rocket Lab, NASA Jet Propulsion Laboratory (JPL), True Anomaly. Updated 2 Dec 2026.**
+**174 open at 24 companies, most at SpaceX, Relativity Space, Rocket Lab, NASA Jet Propulsion Laboratory (JPL), True Anomaly. Updated 3 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/california?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,7 +13,9 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Rocket Lab** | [Material Planner I](https://spacejobs.now/jobs/rocket-lab/material-planner-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $60,000–$74,000/yr | Dec 2 |
 | **Rocket Lab** | [Quality Engineer I](https://spacejobs.now/jobs/rocket-lab/quality-engineer-i?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $68,000–$85,000/yr | Dec 2 |
+| **NASA Jet Propulsion Laboratory (JPL)** | [Embedded Software Engineer I](https://spacejobs.now/jobs/jpl/embedded-software-engineer-i?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $96,616–$117,104/yr | Dec 2 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer I (EDL)](https://spacejobs.now/jobs/jpl/systems-engineer-i-edl?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $99,112–$118,560/yr | Dec 1 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electronics Engineer I (Avionics Electronics)](https://spacejobs.now/jobs/jpl/electronics-engineer-i-avionics-electronics?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $97,656–$114,192/yr | Dec 1 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Robotics Systems Engineer I: Rover Planner](https://spacejobs.now/jobs/jpl/robotics-systems-engineer-i-rover-planner?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $102,232–$123,136/yr | Dec 1 |
@@ -24,7 +26,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Rocket Lab** | [Radar Phase Array Engineer I](https://spacejobs.now/jobs/rocket-lab/radar-phase-array-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $88,000–$121,000/yr | Nov 27 |
 | **SpaceX** | [Software Engineer, Flight Software (Starship)](https://spacejobs.now/jobs/spacex/software-engineer-flight-software-starship?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL and 2 more |  | Nov 25 |
 | **Rocket Lab** | [Spacecraft Propulsion Components Engineer I](https://spacejobs.now/jobs/rocket-lab/spacecraft-propulsion-components-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $82,000–$123,600/yr | Nov 25 |
-| **Lockheed Martin** | [Mechanical Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Sunnyvale, CA | $72,800–$135,200/yr | Nov 25 |
 | **Rocket Lab** | [RF Design Engineer I](https://spacejobs.now/jobs/rocket-lab/rf-design-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $88,000–$121,000/yr | Nov 24 |
 | **Relativity Space** | [New Grad 2027 - Mission Reliability Engineer I](https://spacejobs.now/jobs/relativity-space/new-grad-2027-mission-reliability-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $93,000–$139,000/yr | Nov 24 |
 | **Relativity Space** | [New Grad 2027 - Certification Engineer I](https://spacejobs.now/jobs/relativity-space/new-grad-2027-certification-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $93,000–$139,000/yr | Nov 24 |
@@ -33,7 +34,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Relativity Space** | [New Grad 2027 - Aerodynamics Engineer I](https://spacejobs.now/jobs/relativity-space/new-grad-2027-aerodynamics-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Nov 24 |
 | **Relativity Space** | [New Grad 2027 - GNC Mission Design Engineer I](https://spacejobs.now/jobs/relativity-space/new-grad-2027-gnc-mission-design-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $110,000–$164,000/yr | Nov 24 |
 | **Relativity Space** | [Vehicle Fluids Engineer I](https://spacejobs.now/jobs/relativity-space/vehicle-fluids-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Nov 24 |
-| **Lockheed Martin** | [Systems Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-associate-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO and 5 more | $58,200–$121,700/yr | Nov 23 |
 | **Frontgrade Technologies** | [Inventory Control Clerk I](https://spacejobs.now/jobs/frontgrade/inventory-control-clerk-i?utm_source=github&utm_medium=new-grad-list) | Carlsbad, CA | $18.45–$22.15/hr | Nov 23 |
 | **SpaceX** | [New Graduate Engineer, Electrical (Starfall)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-electrical-starfall?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $105,000–$140,000/yr | Nov 21 |
 | **SpaceX** | [Electrical Systems Engineer (Special Programs)](https://spacejobs.now/jobs/spacex/electrical-systems-engineer-special-programs?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $105,000–$140,000/yr | Nov 21 |
@@ -41,7 +41,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Viasat** | [Systems Test Engineer, Early Career](https://spacejobs.now/jobs/viasat/systems-test-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | Carlsbad, CA | $77,000–$122,000/yr | Nov 20 |
 | **SpaceX** | [Full Stack Software Engineer (Build Reliability)](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-build-reliability?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $135,000–$160,000/yr | Nov 20 |
 | **Rocket Lab** | [RF Radar Design Engineer I](https://spacejobs.now/jobs/rocket-lab/rf-radar-design-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $88,000–$132,000/yr | Nov 20 |
-| **Lockheed Martin** | [Financial Management Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/financial-management-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO and 2 more | $55,700–$103,400/yr | Nov 19 |
 | **Relativity Space** | [TPS Technician I, Second Shift](https://spacejobs.now/jobs/relativity-space/tps-technician-i-second-shift?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $22.80–$34.20/hr | Nov 19 |
 | **Millennium Space Systems** | [Optical Systems Engineer (Entry Level)](https://spacejobs.now/jobs/millennium-space-systems/optical-systems-engineer-entry-level?utm_source=github&utm_medium=new-grad-list) | El Segundo, CA | $70,550–$103,750/yr | Nov 19 |
 | **Relativity Space** | [New Grad 2027 - Materials & Processes Engineer I](https://spacejobs.now/jobs/relativity-space/new-grad-2027-materials-processes-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California |  | Nov 18 |
@@ -60,7 +59,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Frontgrade Technologies** | [Production Test Technician I, 2nd Shift](https://spacejobs.now/jobs/frontgrade/production-test-technician-i-2nd-shift?utm_source=github&utm_medium=new-grad-list) | Carlsbad, CA |  | Nov 13 |
 | **Vast** | [Compensation Analyst I](https://spacejobs.now/jobs/vast/compensation-analyst-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $32–$45/hr | Nov 13 |
 | **SpaceX** | [Aerospace Software Engineer (Starfall)](https://spacejobs.now/jobs/spacex/aerospace-software-engineer-starfall?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$150,000/yr | Nov 12 |
-| **SpaceX** | [New Graduate Engineer, Aerospace Software (Starfall)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-aerospace-software-starfall?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Nov 12 |
 | **Relativity Space** | [Vehicle Fluids Hardware Development Engineer I](https://spacejobs.now/jobs/relativity-space/vehicle-fluids-hardware-development-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Nov 11 |
 | **Anduril** | [2027 New Grad Information Security Engineer](https://spacejobs.now/jobs/anduril/2027-new-grad-information-security-engineer?utm_source=github&utm_medium=new-grad-list) | Costa Mesa, California | $88,000–$117,000/yr | Nov 10 |
 | **Astranis** | [Mechanical Engineer- Spaceflight Structures/ Mechanisms](https://spacejobs.now/jobs/astranis/mechanical-engineer-spaceflight-structures-mechanisms?utm_source=github&utm_medium=new-grad-list) | San Francisco, CA | $100,000–$130,000/yr | Nov 10 |
@@ -119,7 +117,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **RTX** | [Electro-Optics Systems Engineer I (Onsite)](https://spacejobs.now/jobs/rtx/electro-optics-systems-engineer-i-onsite?utm_source=github&utm_medium=new-grad-list) | El Segundo, CA | $62,900–$119,700/yr | Oct 14 |
 | **Relativity Space** | [CNC Machine Operator I](https://spacejobs.now/jobs/relativity-space/cnc-machine-operator-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $26.92–$40.38/hr | Oct 13 |
 | **SpaceX** | [Jr. Sous Chef](https://spacejobs.now/jobs/spacex/jr-sous-chef?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA |  | Oct 8 |
-| **Northrop Grumman** | [Manufacturing Technician - Level 1](https://spacejobs.now/jobs/northrop-grumman/manufacturing-technician-level-1?utm_source=github&utm_medium=new-grad-list) | San Diego, CA | $43,400–$72,300/yr | Oct 8 |
 | **SpaceX** | [Application Software Engineer, Employee Experience](https://spacejobs.now/jobs/spacex/application-software-engineer-employee-experience?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Oct 7 |
 | **Relativity Space** | [Propulsion Technician I, First Shift](https://spacejobs.now/jobs/relativity-space/propulsion-technician-i-first-shift?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $25.58–$38.37/hr | Oct 5 |
 | **Relativity Space** | [Manufacturing Engineer 1, Unpressurized Structures](https://spacejobs.now/jobs/relativity-space/manufacturing-engineer-1-unpressurized-structures?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Oct 2 |
@@ -128,9 +125,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Relativity Space** | [Manufacturing Engineer I, Structures](https://spacejobs.now/jobs/relativity-space/manufacturing-engineer-i-structures?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Oct 1 |
 | **SpaceX** | [Full Stack Software Engineer, Platform](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-platform?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Oct 1 |
 | **Rocket Lab** | [Spacecraft Thermal Engineer I](https://spacejobs.now/jobs/rocket-lab/spacecraft-thermal-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $82,400–$123,600/yr | Sep 29 |
-| **SpaceX** | [New Graduate Engineer, Software (Starfall)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-software-starfall?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Sep 29 |
 | **Rocket Lab** | [Spacecraft Structural Engineer I](https://spacejobs.now/jobs/rocket-lab/spacecraft-structural-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $82,400–$113,300/yr | Sep 28 |
-| **True Anomaly** | [Apprentice Technician](https://spacejobs.now/jobs/true-anomaly/apprentice-technician?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $24–$33/hr | Sep 26 |
 | **Amazon Leo** | [Junior ASIC Design Verification Engineer](https://spacejobs.now/jobs/amazon-leo/junior-asic-design-verification-engineer?utm_source=github&utm_medium=new-grad-list) | San Diego, California | $122,600–$170,000/yr | Sep 25 |
 | **SpaceX** | [Site Reliability Engineer (High Performance Computing)](https://spacejobs.now/jobs/spacex/site-reliability-engineer-high-performance-computing?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Sep 23 |
 | **SpaceX** | [Full Stack Software Engineer](https://spacejobs.now/jobs/spacex/full-stack-software-engineer?utm_source=github&utm_medium=new-grad-list) | Starbase, TX and 1 more |  | Sep 23 |
@@ -150,20 +145,20 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **SpaceX** | [Full Stack Engineer, Flight Software](https://spacejobs.now/jobs/spacex/full-stack-engineer-flight-software?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Sep 1 |
 | **SpaceX** | [Software Engineer, HITL - Top Secret Clearance](https://spacejobs.now/jobs/spacex/software-engineer-hitl-top-secret-clearance?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Aug 31 |
 | **SpaceX** | [Full Stack Engineer, Employee Experience](https://spacejobs.now/jobs/spacex/full-stack-engineer-employee-experience?utm_source=github&utm_medium=new-grad-list) | Palo Alto, CA | $135,000–$160,000/yr | Aug 30 |
+| **SpaceX** | [Software Engineer, Application Software](https://spacejobs.now/jobs/spacex/software-engineer-application-software?utm_source=github&utm_medium=new-grad-list) | Memphis, TN and 1 more |  | Aug 30 |
 | **SpaceX** | [Full Stack Software Engineer, Developer Systems](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-developer-systems?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Aug 30 |
 | **SpaceX** | [New Graduate Engineer, Manufacturing (Starshield)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-manufacturing-starshield?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $100,000–$130,000/yr | Aug 28 |
 | **True Anomaly** | [Software Engineer I, Spacecraft Simulation (New Grad)](https://spacejobs.now/jobs/true-anomaly/software-engineer-i-spacecraft-simulation-new-grad?utm_source=github&utm_medium=new-grad-list) | Denver, CO and 1 more |  | Aug 25 |
 | **True Anomaly** | [Flight Software Engineer I (Temp-to-hire)](https://spacejobs.now/jobs/true-anomaly/flight-software-engineer-i-temp-to-hire?utm_source=github&utm_medium=new-grad-list) | Denver, CO and 1 more |  | Aug 25 |
 | **SpaceX** | [Full Stack Software Engineer - Simulation & Flight Systems](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-simulation-flight-systems?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Aug 21 |
 | **SpaceX** | [Software Engineer - Simulation & Flight Systems](https://spacejobs.now/jobs/spacex/software-engineer-simulation-flight-systems?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Aug 21 |
-| **SpaceX** | [Software Engineer (Application Software)](https://spacejobs.now/jobs/spacex/software-engineer-application-software?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Aug 19 |
 | **SpaceX** | [New Graduate Engineer, Software (Application Software)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-software-application-software?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Aug 19 |
 | **SpaceX** | [Software Engineer, Inference (AI Data Engineering)](https://spacejobs.now/jobs/spacex/software-engineer-inference-ai-data-engineering?utm_source=github&utm_medium=new-grad-list) | Palo Alto, CA | $135,000–$175,000/yr | Aug 19 |
 | **SpaceX** | [New Graduate Engineer, Software Security - '26/'27 (Starlink)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-software-security-26-27-starlink?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA and 3 more |  | Aug 19 |
 | **Relativity Space** | [AI Software Engineer I](https://spacejobs.now/jobs/relativity-space/ai-software-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $115,000–$173,000/yr | Aug 18 |
 | **SpaceX** | [New Graduate Engineer, Software - '26/'27 (Starlink)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-software-26-27-starlink?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX and 2 more |  | Aug 14 |
 | **SpaceX** | [Full Stack Engineer (Application Software)](https://spacejobs.now/jobs/spacex/full-stack-engineer-application-software?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL and 3 more |  | Aug 14 |
-| **SpaceX** | [Application Software Engineer](https://spacejobs.now/jobs/spacex/application-software-engineer?utm_source=github&utm_medium=new-grad-list) | Redmond, WA and 4 more |  | Aug 11 |
+| **SpaceX** | [Application Software Engineer](https://spacejobs.now/jobs/spacex/application-software-engineer?utm_source=github&utm_medium=new-grad-list) | Redmond, WA and 5 more |  | Aug 11 |
 | **Muon Space** | [Software Engineer, Entry-Level](https://spacejobs.now/jobs/muon-space/software-engineer-entry-level?utm_source=github&utm_medium=new-grad-list) | San Jose, CA | $151,000–$172,000/yr | Aug 5 |
 | **Relativity Space** | [Manufacturing Engineer I, Paint and TPS](https://spacejobs.now/jobs/relativity-space/manufacturing-engineer-i-paint-and-tps?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Aug 3 |
 | **SpaceX** | [Application Software Engineer, Applied AI](https://spacejobs.now/jobs/spacex/application-software-engineer-applied-ai?utm_source=github&utm_medium=new-grad-list) | Redmond, WA and 6 more |  | Jul 30 |

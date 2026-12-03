@@ -1,11 +1,11 @@
 ---
 title: "Entry-level avionics and electrical jobs at space companies (new grad 2026 and 2027)"
-description: "30 open entry-level avionics and electrical roles at space companies in the US (SpaceX, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, True Anomaly and more), updated daily."
+description: "32 open entry-level avionics and electrical roles at space companies in the US (SpaceX, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, True Anomaly and more), updated daily."
 ---
 
 # Entry-level avionics and electrical jobs at space companies (new grad 2026 and 2027)
 
-**30 open in the United States at 15 companies, most at SpaceX, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, True Anomaly, Firefly Aerospace. Updated 2 Dec 2026.**
+**32 open in the United States at 15 companies, most at SpaceX, NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, True Anomaly, Firefly Aerospace. Updated 3 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/avionics-electrical?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Lockheed Martin** | [Circuit Design Engineer Asc Early Career](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $75,400–$140,000/yr | Dec 3 |
+| **Lockheed Martin** | [Hardware Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/hardware-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | MD | $65,500–$121,700/yr | Dec 2 |
 | **CesiumAstro** | [Electrical Engineer I](https://spacejobs.now/jobs/cesiumastro/electrical-engineer-i?utm_source=github&utm_medium=new-grad-list) | Westminster, CO | $96,000–$115,000/yr | Dec 1 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electronics Engineer I (Avionics Electronics)](https://spacejobs.now/jobs/jpl/electronics-engineer-i-avionics-electronics?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $97,656–$114,192/yr | Dec 1 |
 | **Space Dynamics Laboratory** | [Entry-Level Electrical Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/entry-level-electrical-engineer?utm_source=github&utm_medium=new-grad-list) | North Logan, UT | $66,500–$118,500/yr | Nov 25 |
@@ -20,7 +22,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **SpaceX** | [Electrical Systems Engineer (Special Programs)](https://spacejobs.now/jobs/spacex/electrical-systems-engineer-special-programs?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $105,000–$140,000/yr | Nov 21 |
 | **United Launch Alliance** | [Electrical Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/electrical-engineer-1?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL |  | Nov 20 |
 | **Lockheed Martin** | [Electronics Engineer - Orion EGSE - Early Career](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-orion-egse-early-career?utm_source=github&utm_medium=new-grad-list) | FL | $58,200–$108,200/yr | Nov 17 |
-| **Lockheed Martin** | [Circuit Design Engineer Asc-Early Career](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $75,400–$140,000/yr | Nov 17 |
 | **SpaceX** | [New Graduate Engineer, Electrical - Satellites (Starlink)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-electrical-satellites-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $105,000–$145,000/yr | Nov 5 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electronics Engineer I (Advanced Electronics Systems and Technologies / 345C)](https://spacejobs.now/jobs/jpl/electronics-engineer-i-advanced-electronics-systems-and-technologies-345c?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $97,656–$114,192/yr | Nov 5 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Power Systems Engineer I (345A)](https://spacejobs.now/jobs/jpl/power-systems-engineer-i-345a?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $99,112–$118,560/yr | Nov 5 |
@@ -29,6 +30,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **SpaceX** | [Avionics Systems Engineer (Special Programs)](https://spacejobs.now/jobs/spacex/avionics-systems-engineer-special-programs?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $105,000–$140,000/yr | Nov 3 |
 | **Northwood Space** | [Lifecycle Electrical Engineer (Prism) - New Grad](https://spacejobs.now/jobs/northwood-space/lifecycle-electrical-engineer-prism-new-grad?utm_source=github&utm_medium=new-grad-list) | Torrance, CA |  | Nov 3 |
 | **X-Bow Systems** | [Junior Controls Engineer](https://spacejobs.now/jobs/x-bow-systems/junior-controls-engineer?utm_source=github&utm_medium=new-grad-list) | Luling, TX |  | Nov 3 |
+| **Lockheed Martin** | [Electronics Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $65,500–$121,700/yr | Oct 30 |
 | **Voyager Technologies** | [Electrical Hardware Engineer I](https://spacejobs.now/jobs/voyager/electrical-hardware-engineer-i?utm_source=github&utm_medium=new-grad-list) | Pittsburgh, PA |  | Oct 29 |
 | **Rocket Lab** | [Harness Engineer I](https://spacejobs.now/jobs/rocket-lab/harness-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $88,000–$132,000/yr | Oct 28 |
 | **True Anomaly** | [Harness Engineer I](https://spacejobs.now/jobs/true-anomaly/harness-engineer-i?utm_source=github&utm_medium=new-grad-list) | Denver, CO and 1 more | $75,000–$110,000/yr | Oct 27 |

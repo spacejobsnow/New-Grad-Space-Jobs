@@ -5,7 +5,7 @@ description: "16 open entry-level United Launch Alliance roles in the US (Mechan
 
 # United Launch Alliance new grad and entry-level jobs
 
-**16 open in the United States. Updated 2 Dec 2026.**
+**16 open in the United States. Updated 3 Dec 2026.**
 
 Every United Launch Alliance role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from United Launch Alliance's own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/united-launch-alliance?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
