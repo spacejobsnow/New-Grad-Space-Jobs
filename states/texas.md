@@ -5,7 +5,7 @@ description: "75 open entry-level space jobs in Texas (SpaceX, Firefly Aerospace
 
 # Entry-level space and aerospace jobs in Texas (new grad 2026 and 2027)
 
-**75 open at 10 companies, most at SpaceX, Firefly Aerospace, AST SpaceMobile, X-Bow Systems, Amazon Leo. Updated 3 Dec 2026.**
+**75 open at 10 companies, most at SpaceX, Firefly Aerospace, AST SpaceMobile, X-Bow Systems, Intuitive Machines. Updated 4 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/texas?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **X-Bow Systems** | [SRM Assembly Engineer I](https://spacejobs.now/jobs/x-bow-systems/srm-assembly-engineer-i?utm_source=github&utm_medium=new-grad-list) | Luling, TX |  | Dec 3 |
 | **X-Bow Systems** | [Junior Technical Writer](https://spacejobs.now/jobs/x-bow-systems/junior-technical-writer?utm_source=github&utm_medium=new-grad-list) | Luling, TX |  | Dec 1 |
 | **SpaceX** | [Software Engineer, Flight Software (Starship)](https://spacejobs.now/jobs/spacex/software-engineer-flight-software-starship?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL and 2 more |  | Nov 25 |
 | **SpaceX** | [Data Engineer, Application Software](https://spacejobs.now/jobs/spacex/data-engineer-application-software?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX |  | Nov 25 |
@@ -56,7 +57,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **SpaceX** | [Full Stack Software Engineer, Launch Software](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-launch-software?utm_source=github&utm_medium=new-grad-list) | Starbase, TX and 1 more |  | Oct 15 |
 | **AST SpaceMobile** | [Environmental Test Technician I, 3rd Shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/environmental-test-technician-i-3rd-shift-site-2?utm_source=github&utm_medium=new-grad-list) | Midland, Texas |  | Oct 14 |
 | **AST SpaceMobile** | [Environmental Test Technician I, 2nd Shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/environmental-test-technician-i-2nd-shift-site-2?utm_source=github&utm_medium=new-grad-list) | Midland, Texas |  | Oct 14 |
-| **SpaceX** | [Apprentice Welder - 2nd Shift](https://spacejobs.now/jobs/spacex/apprentice-welder-2nd-shift?utm_source=github&utm_medium=new-grad-list) | McGregor, TX |  | Oct 14 |
 | **SpaceX** | [Site Reliability Engineer, Data Center Infrastructure](https://spacejobs.now/jobs/spacex/site-reliability-engineer-data-center-infrastructure?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX |  | Oct 8 |
 | **Firefly Aerospace** | [Propulsion Engineer I (Spacecraft Fluids)](https://spacejobs.now/jobs/firefly-aerospace/propulsion-engineer-i-spacecraft-fluids?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Oct 8 |
 | **SpaceX** | [Application Software Engineer, Manufacturing Systems](https://spacejobs.now/jobs/spacex/application-software-engineer-manufacturing-systems?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX |  | Oct 1 |

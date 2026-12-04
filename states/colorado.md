@@ -1,11 +1,11 @@
 ---
 title: "Entry-level space and aerospace jobs in Colorado (new grad 2026 and 2027)"
-description: "60 open entry-level space jobs in Colorado (Lockheed Martin, United Launch Alliance, True Anomaly, BAE Systems Space & Mission Systems and more), updated daily."
+description: "53 open entry-level space jobs in Colorado (Lockheed Martin, United Launch Alliance, True Anomaly, Rocket Lab and more), updated daily."
 ---
 
 # Entry-level space and aerospace jobs in Colorado (new grad 2026 and 2027)
 
-**60 open at 15 companies, most at Lockheed Martin, United Launch Alliance, True Anomaly, BAE Systems Space & Mission Systems, Rocket Lab. Updated 3 Dec 2026.**
+**53 open at 15 companies, most at Lockheed Martin, United Launch Alliance, True Anomaly, Rocket Lab, BAE Systems Space & Mission Systems. Updated 4 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/colorado?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,16 +13,15 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **United Launch Alliance** | [Human Spaceflight Integration Systems Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/human-spaceflight-integration-systems-engineer-1?utm_source=github&utm_medium=new-grad-list) | Centennial, CO | $67,895–$113,159/yr | Dec 4 |
+| **United Launch Alliance** | [Strength Analyst 1 - Vulcan Development](https://spacejobs.now/jobs/united-launch-alliance/strength-analyst-1-vulcan-development?utm_source=github&utm_medium=new-grad-list) | Decatur, AL and 1 more |  | Dec 4 |
 | **Lockheed Martin** | [Project Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/project-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Englewood, CO | $65,500–$121,700/yr | Dec 3 |
 | **Lockheed Martin** | [Circuit Design Engineer Asc Early Career](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $75,400–$140,000/yr | Dec 3 |
 | **US Space Force** | [Heating Ventilation Air Conditioning Equipment Mechani](https://spacejobs.now/jobs/us-space-force/heating-ventilation-air-conditioning-equipment-mechani?utm_source=github&utm_medium=new-grad-list) | Schriever AFB, CO | $66,179–$77,199/yr | Dec 3 |
-| **Lockheed Martin** | [Colorado Advanced Manufacturing Technician Apprentice Program (AMTAP) - Cohort 42](https://spacejobs.now/jobs/lockheed-martin/colorado-advanced-manufacturing-technician-apprentice-program-amtap-cohort-42?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $15.96–$26.17/hr | Dec 2 |
-| **Lockheed Martin** | [Software Engineer - Early Career](https://spacejobs.now/jobs/lockheed-martin/software-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | King of Prussia, PA and 5 more | $75,400–$140,000/yr | Dec 2 |
 | **United Launch Alliance** | [Systems Safety Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/systems-safety-engineer-1?utm_source=github&utm_medium=new-grad-list) | Centennial, CO | $67,895–$113,159/yr | Dec 2 |
 | **CesiumAstro** | [Electrical Engineer I](https://spacejobs.now/jobs/cesiumastro/electrical-engineer-i?utm_source=github&utm_medium=new-grad-list) | Westminster, CO | $96,000–$115,000/yr | Dec 1 |
 | **Lockheed Martin** | [Materials Engineer Asc -Entry Level](https://spacejobs.now/jobs/lockheed-martin/materials-engineer-asc-entry-level?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $65,500–$121,700/yr | Dec 1 |
 | **Northrop Grumman** | [Vehicle Engineer Level 1/2 - Spacecraft Operations - Colorado Springs](https://spacejobs.now/jobs/northrop-grumman/vehicle-engineer-level-1-2-spacecraft-operations-colorado-springs?utm_source=github&utm_medium=new-grad-list) | Colorado Springs, CO | $71,500–$107,000/yr | Dec 1 |
-| **Lockheed Martin** | [Satellite Mission Engr Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/satellite-mission-engr-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Aurora, CO | $65,500–$121,700/yr | Nov 25 |
 | **Lockheed Martin** | [Program Quality Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/program-quality-engineer-associate-early-career?utm_source=github&utm_medium=new-grad-list) | Englewood, CO | $65,500–$121,700/yr | Nov 25 |
 | **United Launch Alliance** | [Systems Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/systems-engineer-1?utm_source=github&utm_medium=new-grad-list) | Centennial, CO and 1 more | $67,895–$113,159/yr | Nov 25 |
 | **United Launch Alliance** | [Systems Test Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-1?utm_source=github&utm_medium=new-grad-list) | Pueblo, CO | $64,740–$107,900/yr | Nov 25 |
@@ -33,32 +32,26 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Lockheed Martin** | [Systems Integration/Test Engineer Associate - Entry Level](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-associate-entry-level?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $65,500–$121,700/yr | Nov 19 |
 | **Katalyst Space Technologies** | [Junior Technical Recruiter](https://spacejobs.now/jobs/katalyst-space/junior-technical-recruiter?utm_source=github&utm_medium=new-grad-list) | Broomfield, Colorado | $60,000–$90,000/yr | Nov 19 |
 | **Lockheed Martin** | [Systems Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Boulder, CO and 1 more | $65,500–$121,700/yr | Nov 19 |
-| **Frontgrade Technologies** | [Software Engineer I](https://spacejobs.now/jobs/frontgrade/software-engineer-i?utm_source=github&utm_medium=new-grad-list) | Colorado Springs, CO | $65,000–$80,000/yr | Nov 19 |
-| **Lockheed Martin** | [Project Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/project-engineer-associate-early-career?utm_source=github&utm_medium=new-grad-list) | Huntsville, AL and 1 more | $58,200–$121,700/yr | Nov 18 |
-| **US Space Force** | [Utility Systems Operator](https://spacejobs.now/jobs/us-space-force/utility-systems-operator?utm_source=github&utm_medium=new-grad-list) | Schriever AFB, CO | $66,179–$77,198/yr | Nov 18 |
-| **Lockheed Martin** | [Systems Integration/Test Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $65,500–$121,700/yr | Nov 17 |
-| **Lockheed Martin** | [Purchasing & Material Administration Analyst Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/purchasing-material-administration-analyst-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $55,700–$103,400/yr | Nov 17 |
 | **United Launch Alliance** | [Trajectory Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/trajectory-engineer-1?utm_source=github&utm_medium=new-grad-list) | Centennial, CO | $70,952–$118,253/yr | Nov 17 |
 | **United Launch Alliance** | [Mechanical Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/mechanical-engineer-1?utm_source=github&utm_medium=new-grad-list) | Centennial, CO | $67,895–$113,159/yr | Nov 17 |
 | **United Launch Alliance** | [Structural Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/structural-engineer-1?utm_source=github&utm_medium=new-grad-list) | Centennial, CO | $67,895–$113,159/yr | Nov 17 |
+| **Northrop Grumman** | [(Skillbridge) Flight Controller Level 1/2 - Spacecraft Operations - Colorado Springs](https://spacejobs.now/jobs/northrop-grumman/skillbridge-flight-controller-level-1-2-spacecraft-operations-colorado-springs?utm_source=github&utm_medium=new-grad-list) | Colorado Springs, CO | $65,000–$97,500/yr | Nov 17 |
 | **United Launch Alliance** | [Structural Dynamics Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/structural-dynamics-engineer-1?utm_source=github&utm_medium=new-grad-list) | Centennial, CO | $70,952–$118,253/yr | Nov 15 |
 | **True Anomaly** | [Content Producer, Social](https://spacejobs.now/jobs/true-anomaly/content-producer-social?utm_source=github&utm_medium=new-grad-list) | Denver, CO | $65,000–$120,000/yr | Nov 14 |
 | **BAE Systems Space & Mission Systems** | [Engineer I – Embedded Software](https://spacejobs.now/jobs/bae-systems-space/engineer-i-embedded-software?utm_source=github&utm_medium=new-grad-list) | Broomfield, CO | $64,926–$110,374/yr | Nov 11 |
 | **CACI** | [Junior Systems Engineer](https://spacejobs.now/jobs/caci/junior-systems-engineer?utm_source=github&utm_medium=new-grad-list) | Colorado Springs, CO | $69,100–$141,500/yr | Nov 9 |
 | **Voyager Technologies** | [Energetics Technician I](https://spacejobs.now/jobs/voyager/energetics-technician-i?utm_source=github&utm_medium=new-grad-list) | Pueblo, CO | $27/hr | Nov 6 |
-| **Rocket Lab** | [Business Development Engineer I](https://spacejobs.now/jobs/rocket-lab/business-development-engineer-i?utm_source=github&utm_medium=new-grad-list) | Littleton, CO and 1 more | $66,000–$100,000/yr | Nov 5 |
+| **Rocket Lab** | [Business Development Engineer I](https://spacejobs.now/jobs/rocket-lab/business-development-engineer-i?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $66,000–$90,000/yr | Nov 5 |
 | **Lockheed Martin** | [Integrated Program Planner Asc - Level 1](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-asc-level-1?utm_source=github&utm_medium=new-grad-list) | Littleton, CO and 1 more | $55,700–$103,400/yr | Oct 30 |
 | **CACI** | [Radio frequency/Electrical Engineer I](https://spacejobs.now/jobs/caci/radio-frequency-electrical-engineer-i?utm_source=github&utm_medium=new-grad-list) | Colorado Springs, CO | $63,300–$129,700/yr | Oct 30 |
 | **Lockheed Martin** | [Electronics Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $65,500–$121,700/yr | Oct 30 |
 | **BAE Systems Space & Mission Systems** | [Systems Engineer I – Core Systems Engineering - $5,000 Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/systems-engineer-i-core-systems-engineering-5-000-sign-on-bonus?utm_source=github&utm_medium=new-grad-list) | Broomfield, Colorado and 1 more | $64,926–$110,374/yr | Oct 30 |
-| **United Launch Alliance** | [Strength Analyst 1 - Vulcan Development](https://spacejobs.now/jobs/united-launch-alliance/strength-analyst-1-vulcan-development?utm_source=github&utm_medium=new-grad-list) | Centennial, CO | $67,895–$113,159/yr | Oct 30 |
 | **United Launch Alliance** | [Contamination Control Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/contamination-control-engineer-1?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL and 1 more |  | Oct 30 |
 | **BAE Systems Space & Mission Systems** | [Technical Specialist I – CMM Programmer - 2nd Shift](https://spacejobs.now/jobs/bae-systems-space/technical-specialist-i-cmm-programmer-2nd-shift?utm_source=github&utm_medium=new-grad-list) | Westminster, Colorado | $66,017–$105,628/yr | Oct 30 |
 | **True Anomaly** | [Harness Engineer I](https://spacejobs.now/jobs/true-anomaly/harness-engineer-i?utm_source=github&utm_medium=new-grad-list) | Denver, CO and 1 more | $75,000–$110,000/yr | Oct 27 |
 | **Rendezvous Robotics** | [Flight Software Engineer (Early Career)](https://spacejobs.now/jobs/rendezvous-robotics/flight-software-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | Golden, CO |  | Oct 22 |
 | **True Anomaly** | [Propulsion Engineer I (New Grad)](https://spacejobs.now/jobs/true-anomaly/propulsion-engineer-i-new-grad?utm_source=github&utm_medium=new-grad-list) | Denver, CO | $90,000/yr | Oct 21 |
 | **True Anomaly** | [Mission Security Administrator II](https://spacejobs.now/jobs/true-anomaly/mission-security-administrator-ii?utm_source=github&utm_medium=new-grad-list) | Denver, CO and 1 more | $85,000–$120,000/yr | Oct 20 |
-| **BAE Systems Space & Mission Systems** | [Engineer I – Ground Systems](https://spacejobs.now/jobs/bae-systems-space/engineer-i-ground-systems?utm_source=github&utm_medium=new-grad-list) | Broomfield, Colorado | $64,926–$110,374/yr | Oct 9 |
 | **Lockheed Martin** | [Systems Engineer Junior - MBSE Top Secret](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-junior-mbse-top-secret?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $79,300–$147,300/yr | Oct 6 |
 | **Lockheed Martin** | [Manufacturing Support Team Member / Buy Part Planner - Level 1](https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-team-member-buy-part-planner-level-1?utm_source=github&utm_medium=new-grad-list) | Highlands Ranch, CO | $55,700–$103,400/yr | Oct 1 |
 | **Lockheed Martin** | [System Integration & Test Engineer 1](https://spacejobs.now/jobs/lockheed-martin/system-integration-test-engineer-1?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $65,500–$121,700/yr | Oct 1 |

@@ -1,6 +1,6 @@
 # New grad space jobs in Europe, Canada and Asia-Pacific
 
-30 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 3 Dec 2026.
+29 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 4 Dec 2026.
 
 [Back to the United States list](README.md)
 
@@ -8,7 +8,6 @@
 |---|---|---|---|---|
 | **Rocket Lab** | [Composite Apprentice](https://spacejobs.now/jobs/rocket-lab/composite-apprentice?utm_source=github&utm_medium=new-grad-list) | Auckland, New Zealand |  | Dec 1 |
 | **Eutelsat** | [Apprenti(e) Technicien(ne) Micro Réseau Téléphonie](https://spacejobs.now/jobs/eutelsat/apprenti-e-technicien-ne-micro-reseau-telephonie?utm_source=github&utm_medium=new-grad-list) | Issy-Les-Moulineaux, France |  | Nov 24 |
-| **Open Cosmos** | [Junior Electronics Engineer (6 month FTC)](https://spacejobs.now/jobs/open-cosmos/junior-electronics-engineer-6-month-ftc?utm_source=github&utm_medium=new-grad-list) | Didcot, United Kingdom |  | Nov 16 |
 | **Amazon Leo** | [Quality Assurance Engineer I](https://spacejobs.now/jobs/amazon-leo/quality-assurance-engineer-i?utm_source=github&utm_medium=new-grad-list) | Bengaluru, IND, India |  | Nov 16 |
 | **OHB** | [Junior Plant Operator AFP (m/f/d)](https://spacejobs.now/jobs/ohb/junior-plant-operator-afp-m-f-d?utm_source=github&utm_medium=new-grad-list) | Augsburg, Germany |  | Nov 12 |
 | **SES** | [Junior Financial Controller, MeoSphere](https://spacejobs.now/jobs/ses/junior-financial-controller-meosphere?utm_source=github&utm_medium=new-grad-list) | Betzdorf, Luxembourg |  | Nov 10 |

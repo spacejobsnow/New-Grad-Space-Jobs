@@ -1,11 +1,11 @@
 ---
 title: "Amazon Leo new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "5 open entry-level Amazon Leo roles in the US (Software and IT; Manufacturing; Avionics and electrical), updated daily."
+description: "5 open entry-level Amazon Leo roles in the US (Avionics and electrical; Systems, integration and test; Software and IT), updated daily."
 ---
 
 # Amazon Leo new grad and entry-level jobs
 
-**5 open in the United States. Updated 3 Dec 2026.**
+**5 open in the United States. Updated 4 Dec 2026.**
 
 Every Amazon Leo role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from Amazon Leo's own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/amazon-leo?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

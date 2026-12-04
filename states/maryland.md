@@ -1,11 +1,11 @@
 ---
 title: "Entry-level space and aerospace jobs in Maryland (new grad 2026 and 2027)"
-description: "9 open entry-level space jobs in Maryland (Rocket Lab, Quantum Space, Lockheed Martin, Intuitive Machines and more), updated daily."
+description: "8 open entry-level space jobs in Maryland (Rocket Lab, Quantum Space, Lockheed Martin, Intuitive Machines and more), updated daily."
 ---
 
 # Entry-level space and aerospace jobs in Maryland (new grad 2026 and 2027)
 
-**9 open at 4 companies, most at Rocket Lab, Quantum Space, Lockheed Martin, Intuitive Machines. Updated 3 Dec 2026.**
+**8 open at 4 companies, most at Rocket Lab, Quantum Space, Lockheed Martin, Intuitive Machines. Updated 4 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/maryland?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,7 +13,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **Lockheed Martin** | [Software Engineer - Early Career](https://spacejobs.now/jobs/lockheed-martin/software-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | King of Prussia, PA and 5 more | $75,400–$140,000/yr | Dec 2 |
 | **Lockheed Martin** | [Hardware Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/hardware-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | MD | $65,500–$121,700/yr | Dec 2 |
 | **Rocket Lab** | [Receiving Inspector I](https://spacejobs.now/jobs/rocket-lab/receiving-inspector-i?utm_source=github&utm_medium=new-grad-list) | Silver Spring, MD | $18–$23/hr | Nov 25 |
 | **Quantum Space** | [Mechanical Engineer I](https://spacejobs.now/jobs/quantum-space/mechanical-engineer-i?utm_source=github&utm_medium=new-grad-list) | Rockville, MD and 1 more | $85,000–$110,000/yr | Nov 17 |
