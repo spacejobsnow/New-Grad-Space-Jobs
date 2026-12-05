@@ -1,11 +1,11 @@
 ---
 title: "Relativity Space new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "54 open entry-level Relativity Space roles in the US (Manufacturing; Mechanical, structures and thermal; Quality and mission assurance), updated daily."
+description: "55 open entry-level Relativity Space roles in the US (Manufacturing; Mechanical, structures and thermal; Quality and mission assurance), updated daily."
 ---
 
 # Relativity Space new grad and entry-level jobs
 
-**54 open in the United States. Updated 4 Dec 2026.**
+**55 open in the United States. Updated 5 Dec 2026.**
 
 Every Relativity Space role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from Relativity Space's own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/relativity-space?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,8 @@ Every Relativity Space role whose posting asks for no prior experience, names ne
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Relativity Space** | [NDE Trainee](https://spacejobs.now/jobs/relativity-space/nde-trainee?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $20.21–$30.31/hr | Dec 5 |
+| **Relativity Space** | [Vehicle Structures Engineer I (Thrust Structure)](https://spacejobs.now/jobs/relativity-space/vehicle-structures-engineer-i-thrust-structure?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Dec 4 |
 | **Relativity Space** | [Software Engineer I](https://spacejobs.now/jobs/relativity-space/software-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $115,000–$173,000/yr | Dec 3 |
 | **Relativity Space** | [Launch Integration Technician I](https://spacejobs.now/jobs/relativity-space/launch-integration-technician-i?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, Florida | $22.80–$34.20/hr | Dec 2 |
 | **Relativity Space** | [New Grad 2027 - Mission Reliability Engineer I](https://spacejobs.now/jobs/relativity-space/new-grad-2027-mission-reliability-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $93,000–$139,000/yr | Nov 24 |
@@ -55,7 +57,6 @@ Every Relativity Space role whose posting asks for no prior experience, names ne
 | **Relativity Space** | [Software Engineer II (Factory Platform)](https://spacejobs.now/jobs/relativity-space/software-engineer-ii-factory-platform?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $130,000–$196,000/yr | Sep 22 |
 | **Relativity Space** | [Materials & Processes Engineer I](https://spacejobs.now/jobs/relativity-space/materials-processes-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Sep 22 |
 | **Relativity Space** | [Vehicle Mechanisms Engineer I - 2026 Graduate](https://spacejobs.now/jobs/relativity-space/vehicle-mechanisms-engineer-i-2026-graduate?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Sep 11 |
-| **Relativity Space** | [Vehicle Structures Design Engineer I](https://spacejobs.now/jobs/relativity-space/vehicle-structures-design-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Sep 10 |
 | **Relativity Space** | [TPS Technician I, First Shift](https://spacejobs.now/jobs/relativity-space/tps-technician-i-first-shift?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $22.80–$34.20/hr | Sep 3 |
 | **Relativity Space** | [Launch Operations Engineer I - Launch Operations](https://spacejobs.now/jobs/relativity-space/launch-operations-engineer-i-launch-operations?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, Florida | $90,000–$136,000/yr | Aug 20 |
 | **Relativity Space** | [AI Software Engineer I](https://spacejobs.now/jobs/relativity-space/ai-software-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $115,000–$173,000/yr | Aug 18 |

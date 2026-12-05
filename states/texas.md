@@ -5,7 +5,7 @@ description: "75 open entry-level space jobs in Texas (SpaceX, Firefly Aerospace
 
 # Entry-level space and aerospace jobs in Texas (new grad 2026 and 2027)
 
-**75 open at 10 companies, most at SpaceX, Firefly Aerospace, AST SpaceMobile, X-Bow Systems, Intuitive Machines. Updated 4 Dec 2026.**
+**75 open at 10 companies, most at SpaceX, Firefly Aerospace, AST SpaceMobile, X-Bow Systems, CACI. Updated 5 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/texas?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **CACI** | [Early Career NASA Spacecraft Flight Software Development Engineer](https://spacejobs.now/jobs/caci/early-career-nasa-spacecraft-flight-software-development-engineer?utm_source=github&utm_medium=new-grad-list) | Houston, TX | $63,800–$127,500/yr | Dec 4 |
 | **X-Bow Systems** | [SRM Assembly Engineer I](https://spacejobs.now/jobs/x-bow-systems/srm-assembly-engineer-i?utm_source=github&utm_medium=new-grad-list) | Luling, TX |  | Dec 3 |
 | **X-Bow Systems** | [Junior Technical Writer](https://spacejobs.now/jobs/x-bow-systems/junior-technical-writer?utm_source=github&utm_medium=new-grad-list) | Luling, TX |  | Dec 1 |
 | **SpaceX** | [Software Engineer, Flight Software (Starship)](https://spacejobs.now/jobs/spacex/software-engineer-flight-software-starship?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL and 2 more |  | Nov 25 |
@@ -35,7 +36,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **SpaceX** | [Software Engineer, Manufacturing](https://spacejobs.now/jobs/spacex/software-engineer-manufacturing?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX |  | Nov 3 |
 | **E-Space** | [Junior Facilities Maintenance Technician](https://spacejobs.now/jobs/e-space/junior-facilities-maintenance-technician?utm_source=github&utm_medium=new-grad-list) | Arlington, TX |  | Nov 3 |
 | **AST SpaceMobile** | [Quality Inspector I, 1st Shift, Site 1](https://spacejobs.now/jobs/ast-spacemobile/quality-inspector-i-1st-shift-site-1?utm_source=github&utm_medium=new-grad-list) | Midland, Texas |  | Nov 3 |
-| **X-Bow Systems** | [Junior Controls Engineer](https://spacejobs.now/jobs/x-bow-systems/junior-controls-engineer?utm_source=github&utm_medium=new-grad-list) | Luling, TX |  | Nov 3 |
 | **SpaceX** | [Apprentice Weld Support Technician](https://spacejobs.now/jobs/spacex/apprentice-weld-support-technician?utm_source=github&utm_medium=new-grad-list) | McGregor, TX |  | Nov 2 |
 | **AST SpaceMobile** | [NDT Technician I, 1st Shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/ndt-technician-i-1st-shift-site-2?utm_source=github&utm_medium=new-grad-list) | Midland, Texas |  | Nov 2 |
 | **CACI** | [NASA Moon Base Flight Software Systems Engineer](https://spacejobs.now/jobs/caci/nasa-moon-base-flight-software-systems-engineer?utm_source=github&utm_medium=new-grad-list) | Houston, TX | $76,000–$155,700/yr | Oct 30 |

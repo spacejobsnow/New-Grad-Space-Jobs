@@ -1,8 +1,160 @@
 {
  "source": "SpaceJobs.Now (https://spacejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "jobs": [
+  {
+   "company": "United Launch Alliance",
+   "title": "Mechanical Engineer 1",
+   "location": "Decatur, AL and 1 more",
+   "in_us": true,
+   "states": [
+    "AL",
+    "CO"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "mechanical-structures",
+   "posted": "2026-12-05",
+   "url": "https://spacejobs.now/jobs/united-launch-alliance/mechanical-engineer-1?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "United Launch Alliance",
+   "title": "Launch Vehicle Electrical Engineer 1",
+   "location": "Decatur, AL",
+   "in_us": true,
+   "states": [
+    "AL"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "avionics-electrical",
+   "posted": "2026-12-05",
+   "url": "https://spacejobs.now/jobs/united-launch-alliance/launch-vehicle-electrical-engineer-1?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Iridium",
+   "title": "Operations Engineer I",
+   "location": "Leesburg, VA",
+   "in_us": true,
+   "states": [
+    "VA"
+   ],
+   "pay": "$68,000\u2013$85,000/yr",
+   "term": null,
+   "field": "launch-mission-ops",
+   "posted": "2026-12-05",
+   "url": "https://spacejobs.now/jobs/iridium/operations-engineer-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Relativity Space",
+   "title": "NDE Trainee",
+   "location": "Long Beach, California",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$20.21\u2013$30.31/hr",
+   "term": null,
+   "field": "quality-safety",
+   "posted": "2026-12-05",
+   "url": "https://spacejobs.now/jobs/relativity-space/nde-trainee?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Viasat",
+   "title": "Software Engineer- CDN Platform, Early Career",
+   "location": "Remote (Brazil)",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "term": null,
+   "field": "ground-software",
+   "posted": "2026-12-04",
+   "url": "https://spacejobs.now/jobs/viasat/software-engineer-cdn-platform-early-career?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Relativity Space",
+   "title": "Vehicle Structures Engineer I (Thrust Structure)",
+   "location": "Long Beach, California",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$90,000\u2013$136,000/yr",
+   "term": null,
+   "field": "mechanical-structures",
+   "posted": "2026-12-04",
+   "url": "https://spacejobs.now/jobs/relativity-space/vehicle-structures-engineer-i-thrust-structure?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Xona Space Systems",
+   "title": "Junior GNSS Specialist",
+   "location": "Montreal, Canada",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "term": null,
+   "field": "systems-test",
+   "posted": "2026-12-04",
+   "url": "https://spacejobs.now/jobs/xona-space/junior-gnss-specialist?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Voyager Technologies",
+   "title": "Energetics Technician I - 1st Shift",
+   "location": "Pueblo, CO",
+   "in_us": true,
+   "states": [
+    "CO"
+   ],
+   "pay": "$27/hr",
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-12-04",
+   "url": "https://spacejobs.now/jobs/voyager/energetics-technician-i-1st-shift?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "US Space Force",
+   "title": "Heavy Mobile Equipment Mechanic",
+   "location": "Vandenberg AFB, CA",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$70,812\u2013$82,499/yr",
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-12-04",
+   "url": "https://spacejobs.now/jobs/us-space-force/heavy-mobile-equipment-mechanic?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "US Space Force",
+   "title": "Utility Systems Repairer-Operator",
+   "location": "Aurora, CO and 1 more",
+   "in_us": true,
+   "states": [
+    "CO",
+    "AK"
+   ],
+   "pay": "$70,979\u2013$105,269/yr",
+   "term": null,
+   "field": "supply-chain-facilities",
+   "posted": "2026-12-04",
+   "url": "https://spacejobs.now/jobs/us-space-force/utility-systems-repairer-operator?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "National Radio Astronomy Observatory",
+   "title": "Technician I-IV, Cryogenics",
+   "location": "NM",
+   "in_us": true,
+   "states": [
+    "NM"
+   ],
+   "pay": "$18.94\u2013$29.00/hr",
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-12-04",
+   "url": "https://spacejobs.now/jobs/national-radio-astronomy-observatory/technician-i-iv-cryogenics?utm_source=github&utm_medium=new-grad-list"
+  },
   {
    "company": "United Launch Alliance",
    "title": "Human Spaceflight Integration Systems Engineer 1",
@@ -31,6 +183,34 @@
    "field": "mechanical-structures",
    "posted": "2026-12-04",
    "url": "https://spacejobs.now/jobs/united-launch-alliance/strength-analyst-1-vulcan-development?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "National Radio Astronomy Observatory",
+   "title": "Helpdesk Technician I",
+   "location": "Green Bank, WV",
+   "in_us": true,
+   "states": [
+    "WV"
+   ],
+   "pay": "$22.76\u2013$26.55/hr",
+   "term": null,
+   "field": "ground-software",
+   "posted": "2026-12-04",
+   "url": "https://spacejobs.now/jobs/national-radio-astronomy-observatory/helpdesk-technician-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "CACI",
+   "title": "Early Career NASA Spacecraft Flight Software Development Engineer",
+   "location": "Houston, TX",
+   "in_us": true,
+   "states": [
+    "TX"
+   ],
+   "pay": "$63,800\u2013$127,500/yr",
+   "term": null,
+   "field": "gnc-flight-software",
+   "posted": "2026-12-04",
+   "url": "https://spacejobs.now/jobs/caci/early-career-nasa-spacecraft-flight-software-development-engineer?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Relativity Space",
@@ -199,20 +379,6 @@
    "field": "quality-safety",
    "posted": "2026-12-02",
    "url": "https://spacejobs.now/jobs/rocket-lab/quality-engineer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "US Space Force",
-   "title": "Utility Systems Repairer-Operator",
-   "location": "Clear AFB, AK",
-   "in_us": true,
-   "states": [
-    "AK"
-   ],
-   "pay": "$90,242\u2013$105,269/yr",
-   "term": null,
-   "field": "supply-chain-facilities",
-   "posted": "2026-12-02",
-   "url": "https://spacejobs.now/jobs/us-space-force/utility-systems-repairer-operator?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
@@ -930,20 +1096,6 @@
    "url": "https://spacejobs.now/jobs/united-launch-alliance/electrical-engineer-1?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "US Space Force",
-   "title": "FUEL Distribution Systems Mechanic",
-   "location": "Patrick AFB, FL",
-   "in_us": true,
-   "states": [
-    "FL"
-   ],
-   "pay": "$64,802\u2013$75,508/yr",
-   "term": null,
-   "field": "supply-chain-facilities",
-   "posted": "2026-11-20",
-   "url": "https://spacejobs.now/jobs/us-space-force/fuel-distribution-systems-mechanic?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Lockheed Martin",
    "title": "Systems Integration/Test Engineer Associate - Entry Level",
    "location": "Littleton, CO",
@@ -956,20 +1108,6 @@
    "field": "systems-test",
    "posted": "2026-11-19",
    "url": "https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-associate-entry-level?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Mechanical Engineer Associate - Early Career",
-   "location": "Kings Bay Base, GA",
-   "in_us": true,
-   "states": [
-    "GA"
-   ],
-   "pay": "$58,200\u2013$108,200/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-11-19",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-associate-early-career?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Relativity Space",
@@ -1012,20 +1150,6 @@
    "field": "systems-test",
    "posted": "2026-11-19",
    "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Millennium Space Systems",
-   "title": "Optical Systems Engineer (Entry Level)",
-   "location": "El Segundo, CA",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$70,550\u2013$103,750/yr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-11-19",
-   "url": "https://spacejobs.now/jobs/millennium-space-systems/optical-systems-engineer-entry-level?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Relativity Space",
@@ -1106,7 +1230,7 @@
    "states": [
     "CA"
    ],
-   "pay": "$150,000\u2013$175,000/yr",
+   "pay": "$155,000\u2013$175,000/yr",
    "term": null,
    "field": "ground-software",
    "posted": "2026-11-17",
@@ -1120,7 +1244,7 @@
    "states": [
     "CA"
    ],
-   "pay": "$140,000\u2013$165,000/yr",
+   "pay": "$145,000\u2013$171,000/yr",
    "term": null,
    "field": "science-imaging",
    "posted": "2026-11-17",
@@ -1197,20 +1321,6 @@
    "field": "systems-test",
    "posted": "2026-11-17",
    "url": "https://spacejobs.now/jobs/united-launch-alliance/trajectory-engineer-1?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "United Launch Alliance",
-   "title": "Mechanical Engineer 1",
-   "location": "Centennial, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$67,895\u2013$113,159/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-11-17",
-   "url": "https://spacejobs.now/jobs/united-launch-alliance/mechanical-engineer-1?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "United Launch Alliance",
@@ -1744,20 +1854,6 @@
    "url": "https://spacejobs.now/jobs/relativity-space/vehicle-structures-engineer-i-heat-shield?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Voyager Technologies",
-   "title": "Energetics Technician I",
-   "location": "Pueblo, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$27/hr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-11-06",
-   "url": "https://spacejobs.now/jobs/voyager/energetics-technician-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "German Aerospace Center (DLR)",
    "title": "Duales Studium Embedded Systems - Fachrichtung Aerospace Engineering (w/m/d)",
    "location": "Braunschweig, Germany",
@@ -1780,6 +1876,20 @@
    "field": "ground-software",
    "posted": "2026-11-06",
    "url": "https://spacejobs.now/jobs/ses/junior-analyst-security-operations?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "National Radio Astronomy Observatory",
+   "title": "Servo-Fiber, Technician I-III",
+   "location": "NM",
+   "in_us": true,
+   "states": [
+    "NM"
+   ],
+   "pay": "$27.00/hr",
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-11-06",
+   "url": "https://spacejobs.now/jobs/national-radio-astronomy-observatory/servo-fiber-technician-i-iii?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Firefly Aerospace",
@@ -1823,20 +1933,6 @@
    "field": "ground-software",
    "posted": "2026-11-05",
    "url": "https://spacejobs.now/jobs/spacex/site-reliability-engineer-starlink?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Revolution Space",
-   "title": "Assembly Technician I/II",
-   "location": "Boston, MA",
-   "in_us": true,
-   "states": [
-    "MA"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-11-05",
-   "url": "https://spacejobs.now/jobs/revolution-space/assembly-technician-i-ii?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
@@ -2092,20 +2188,6 @@
    "url": "https://spacejobs.now/jobs/ast-spacemobile/quality-inspector-i-1st-shift-site-1?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "X-Bow Systems",
-   "title": "Junior Controls Engineer",
-   "location": "Luling, TX",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "avionics-electrical",
-   "posted": "2026-11-03",
-   "url": "https://spacejobs.now/jobs/x-bow-systems/junior-controls-engineer?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "SpaceX",
    "title": "Apprentice Weld Support Technician",
    "location": "McGregor, TX",
@@ -2268,18 +2350,6 @@
    "field": "business-programs",
    "posted": "2026-10-30",
    "url": "https://spacejobs.now/jobs/eutelsat/apprenti-e-financial-planning-analysis?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Eutelsat",
-   "title": "Junior Legal Counsel (IRIS2)",
-   "location": "Issy-Les-Moulineaux, France",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "business-programs",
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/eutelsat/junior-legal-counsel-iris2?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Eutelsat",
@@ -3981,20 +4051,6 @@
    "url": "https://spacejobs.now/jobs/spacex/new-graduate-engineer-mechanical-design-starshield?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Vehicle Structures Design Engineer I",
-   "location": "Long Beach, California",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$90,000\u2013$136,000/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-09-10",
-   "url": "https://spacejobs.now/jobs/relativity-space/vehicle-structures-design-engineer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "True Anomaly",
    "title": "Machine Learning Engineer (II-III), Space Edge Deployment",
    "location": "Denver, CO and 2 more",
@@ -5267,20 +5323,6 @@
    "url": "https://spacejobs.now/jobs/spacex/software-engineer-devops-starlink?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Rocket Lab",
-   "title": "Test and Launch Operations Engineer I",
-   "location": "Wallops Island, VA",
-   "in_us": true,
-   "states": [
-    "VA"
-   ],
-   "pay": "$76,000\u2013$95,000/yr",
-   "term": null,
-   "field": "launch-mission-ops",
-   "posted": "2026-06-02",
-   "url": "https://spacejobs.now/jobs/rocket-lab/test-and-launch-operations-engineer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "SpaceX",
    "title": "Software Engineer, Hardware Test & Automation (Starshield)",
    "location": "Hawthorne, CA",
@@ -5434,20 +5476,6 @@
    "field": "avionics-electrical",
    "posted": "2026-01-21",
    "url": "https://spacejobs.now/jobs/true-anomaly/electrical-engineer-i-iii-egse?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Rocket Lab",
-   "title": "Operator I/II, Production",
-   "location": "Albuquerque, NM",
-   "in_us": true,
-   "states": [
-    "NM"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-01-06",
-   "url": "https://spacejobs.now/jobs/rocket-lab/operator-i-ii-production?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Rocket Lab",
