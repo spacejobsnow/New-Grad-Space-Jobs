@@ -1,11 +1,11 @@
 ---
 title: "Entry-level space and aerospace jobs in Pennsylvania (new grad 2026 and 2027)"
-description: "4 open entry-level space jobs in Pennsylvania (Lockheed Martin, Frontgrade Technologies, Voyager Technologies and more), updated daily."
+description: "3 open entry-level space jobs in Pennsylvania (Voyager Technologies, Frontgrade Technologies, Lockheed Martin and more), updated daily."
 ---
 
 # Entry-level space and aerospace jobs in Pennsylvania (new grad 2026 and 2027)
 
-**4 open at 3 companies, most at Lockheed Martin, Frontgrade Technologies, Voyager Technologies. Updated 5 Dec 2026.**
+**3 open at 3 companies, most at Voyager Technologies, Frontgrade Technologies, Lockheed Martin. Updated 6 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/pennsylvania?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -14,6 +14,5 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
 | **Lockheed Martin** | [Software Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/software-engineer-associate-early-career?utm_source=github&utm_medium=new-grad-list) | King of Prussia, PA and 1 more | $75,400–$140,000/yr | Nov 24 |
-| **Lockheed Martin** | [Systems Integration/Test Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-associate-early-career?utm_source=github&utm_medium=new-grad-list) | Herndon, VA and 1 more | $65,500–$121,700/yr | Nov 17 |
 | **Voyager Technologies** | [Electrical Hardware Engineer I](https://spacejobs.now/jobs/voyager/electrical-hardware-engineer-i?utm_source=github&utm_medium=new-grad-list) | Pittsburgh, PA |  | Oct 29 |
 | **Frontgrade Technologies** | [Assembler I (Aerospace & Defense)](https://spacejobs.now/jobs/frontgrade/assembler-i-aerospace-defense?utm_source=github&utm_medium=new-grad-list) | York, PA | $17–$20/hr | Oct 14 |
