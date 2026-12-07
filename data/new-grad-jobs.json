@@ -1,7 +1,7 @@
 {
  "source": "SpaceJobs.Now (https://spacejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "jobs": [
   {
    "company": "United Launch Alliance",
@@ -1485,7 +1485,7 @@
    "states": [],
    "pay": null,
    "term": null,
-   "field": "quality-safety",
+   "field": "ground-software",
    "posted": "2026-11-16",
    "url": "https://spacejobs.now/jobs/amazon-leo/quality-assurance-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
@@ -3240,18 +3240,6 @@
    "field": "avionics-electrical",
    "posted": "2026-10-20",
    "url": "https://spacejobs.now/jobs/firefly-aerospace/electrical-engineer-ii?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Astroscale",
-   "title": "IT2_\u30b8\u30e5\u30cb\u30a2\u30af\u30e9\u30a6\u30c9\u30a2\u30fc\u30ad\u30c6\u30af\u30c8/Junior Cloud Architect",
-   "location": "Tokyo, Sumida-ku, Japan",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-10-20",
-   "url": "https://spacejobs.now/jobs/astroscale/it2-junior-cloud-architect?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
