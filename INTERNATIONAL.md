@@ -1,12 +1,11 @@
 # New grad space jobs in Europe, Canada and Asia-Pacific
 
-29 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 7 Dec 2026.
+28 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 8 Dec 2026.
 
 [Back to the United States list](README.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **Viasat** | [Software Engineer- CDN Platform, Early Career](https://spacejobs.now/jobs/viasat/software-engineer-cdn-platform-early-career?utm_source=github&utm_medium=new-grad-list) | Remote (Brazil) |  | Dec 4 |
 | **Xona Space Systems** | [Junior GNSS Specialist](https://spacejobs.now/jobs/xona-space/junior-gnss-specialist?utm_source=github&utm_medium=new-grad-list) | Montreal, Canada |  | Dec 4 |
 | **Rocket Lab** | [Composite Apprentice](https://spacejobs.now/jobs/rocket-lab/composite-apprentice?utm_source=github&utm_medium=new-grad-list) | Auckland, New Zealand |  | Dec 1 |
 | **Eutelsat** | [Apprenti(e) Technicien(ne) Micro Réseau Téléphonie](https://spacejobs.now/jobs/eutelsat/apprenti-e-technicien-ne-micro-reseau-telephonie?utm_source=github&utm_medium=new-grad-list) | Issy-Les-Moulineaux, France |  | Nov 24 |
