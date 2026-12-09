@@ -1,6 +1,6 @@
 # New grad space jobs in Europe, Canada and Asia-Pacific
 
-28 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 8 Dec 2026.
+28 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 9 Dec 2026.
 
 [Back to the United States list](README.md)
 
@@ -10,6 +10,7 @@
 | **Rocket Lab** | [Composite Apprentice](https://spacejobs.now/jobs/rocket-lab/composite-apprentice?utm_source=github&utm_medium=new-grad-list) | Auckland, New Zealand |  | Dec 1 |
 | **Eutelsat** | [Apprenti(e) Technicien(ne) Micro Réseau Téléphonie](https://spacejobs.now/jobs/eutelsat/apprenti-e-technicien-ne-micro-reseau-telephonie?utm_source=github&utm_medium=new-grad-list) | Issy-Les-Moulineaux, France |  | Nov 24 |
 | **Amazon Leo** | [Quality Assurance Engineer I](https://spacejobs.now/jobs/amazon-leo/quality-assurance-engineer-i?utm_source=github&utm_medium=new-grad-list) | Bengaluru, IND, India |  | Nov 16 |
+| **Isar Aerospace** | [(Junior) People Operations Specialist (m/f/d)](https://spacejobs.now/jobs/isar-aerospace/junior-people-operations-specialist-m-f-d?utm_source=github&utm_medium=new-grad-list) | Parsdorf, Bavaria, Germany |  | Nov 13 |
 | **OHB** | [Junior Plant Operator AFP (m/f/d)](https://spacejobs.now/jobs/ohb/junior-plant-operator-afp-m-f-d?utm_source=github&utm_medium=new-grad-list) | Augsburg, Germany |  | Nov 12 |
 | **SES** | [Junior Financial Controller, MeoSphere](https://spacejobs.now/jobs/ses/junior-financial-controller-meosphere?utm_source=github&utm_medium=new-grad-list) | Betzdorf, Luxembourg |  | Nov 10 |
 | **German Aerospace Center (DLR)** | [Duales Studium Embedded Systems - Fachrichtung Aerospace Engineering (w/m/d)](https://spacejobs.now/jobs/dlr/duales-studium-embedded-systems-fachrichtung-aerospace-engineering-w-m-d?utm_source=github&utm_medium=new-grad-list) | Braunschweig, Germany |  | Nov 6 |
@@ -17,7 +18,6 @@
 | **Thales Alenia Space** | [Junior Navigation System and Solution Architect](https://spacejobs.now/jobs/thales-alenia-space/junior-navigation-system-and-solution-architect?utm_source=github&utm_medium=new-grad-list) | Roma, Italy |  | Oct 30 |
 | **Eutelsat** | [Apprenti(e) Financial Planning & Analysis](https://spacejobs.now/jobs/eutelsat/apprenti-e-financial-planning-analysis?utm_source=github&utm_medium=new-grad-list) | Issy-Les-Moulineaux, France |  | Oct 30 |
 | **Eutelsat** | [Service Assurance Engineer](https://spacejobs.now/jobs/eutelsat/service-assurance-engineer?utm_source=github&utm_medium=new-grad-list) | London, United Kingdom |  | Oct 30 |
-| **Open Cosmos** | [Procurement Specialist (Entry level)](https://spacejobs.now/jobs/open-cosmos/procurement-specialist-entry-level?utm_source=github&utm_medium=new-grad-list) | Didcot, United Kingdom |  | Oct 28 |
 | **Thales Alenia Space** | [Concepteur Electronique RF Junior - F/H](https://spacejobs.now/jobs/thales-alenia-space/concepteur-electronique-rf-junior-f-h?utm_source=github&utm_medium=new-grad-list) | Toulouse, Haute-Garonne, France |  | Oct 24 |
 | **Thales Alenia Space** | [Concepteur Electronique Numérique Junior - F/H](https://spacejobs.now/jobs/thales-alenia-space/concepteur-electronique-numerique-junior-f-h?utm_source=github&utm_medium=new-grad-list) | Toulouse, Haute-Garonne, France |  | Oct 22 |
 | **OHB** | [Ausbildung Industriemechaniker*in (m/w/d) ab 2027 in unserer Technologiewerkstatt](https://spacejobs.now/jobs/ohb/ausbildung-industriemechaniker-in-m-w-d-ab-2027-in-unserer-technologiewerkstatt?utm_source=github&utm_medium=new-grad-list) | Augsburg, Germany |  | Oct 15 |

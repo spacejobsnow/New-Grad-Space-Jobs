@@ -2,7 +2,7 @@
 
 Every open entry-level job at space companies, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list), a free job board for the space industry. A role is listed when its posting asks for no prior experience, names new or recent graduates, or is an early-career level.
 
-**390 open in the United States, 28 in Europe, Canada and Asia-Pacific, at 58 companies. Updated 8 Dec 2026.**
+**388 open in the United States, 28 in Europe, Canada and Asia-Pacific, at 58 companies. Updated 9 Dec 2026.**
 
 A role is added when the company posts it and taken off when the company takes it down. Pay is shown only where the posting states it. Each role opens its page on SpaceJobs.Now with the full posting, who may apply and how.
 
@@ -16,26 +16,26 @@ Many US roles require US citizenship or US person status (export rules); each ro
 ## By field
 
 - [Software and IT](fields/ground-software.md) (78 in the US)
-- [Flight software and GNC](fields/gnc-flight-software.md) (35 in the US)
-- [Mechanical, structures and thermal](fields/mechanical-structures.md) (45 in the US)
-- [Avionics and electrical](fields/avionics-electrical.md) (34 in the US)
-- [RF, communications and payloads](fields/rf-communications.md) (7 in the US)
-- [Propulsion](fields/propulsion.md) (9 in the US)
-- [Systems, integration and test](fields/systems-test.md) (44 in the US)
-- [Launch and mission operations](fields/launch-mission-ops.md) (18 in the US)
-- [Manufacturing](fields/manufacturing.md) (66 in the US)
-- [Quality and mission assurance](fields/quality-safety.md) (22 in the US)
+- [Flight software and GNC](fields/gnc-flight-software.md) (37 in the US)
+- [Mechanical, structures and thermal](fields/mechanical-structures.md) (47 in the US)
+- [Avionics and electrical](fields/avionics-electrical.md) (33 in the US)
+- [RF, communications and payloads](fields/rf-communications.md) (6 in the US)
+- [Propulsion](fields/propulsion.md) (10 in the US)
+- [Systems, integration and test](fields/systems-test.md) (43 in the US)
+- [Launch and mission operations](fields/launch-mission-ops.md) (19 in the US)
+- [Manufacturing](fields/manufacturing.md) (64 in the US)
+- [Quality and mission assurance](fields/quality-safety.md) (21 in the US)
 - [Science, imaging and Earth data](fields/science-imaging.md) (4 in the US)
-- [Business and programs](fields/business-programs.md) (9 in the US)
-- [Supply chain and facilities](fields/supply-chain-facilities.md) (13 in the US)
+- [Business and programs](fields/business-programs.md) (12 in the US)
+- [Supply chain and facilities](fields/supply-chain-facilities.md) (11 in the US)
 
 ## By state
 
-[California](states/california.md) (176), [Texas](states/texas.md) (77), [Colorado](states/colorado.md) (66), [Washington](states/washington.md) (33), [Florida](states/florida.md) (26), [Alabama](states/alabama.md) (14), [Maryland](states/maryland.md) (8), [Arizona](states/arizona.md) (7), [New Mexico](states/new-mexico.md) (7), [Pennsylvania](states/pennsylvania.md) (7), [Virginia](states/virginia.md) (7), [Mississippi](states/mississippi.md) (7), [District of Columbia](states/district-of-columbia.md) (4), [Tennessee](states/tennessee.md) (4), [Utah](states/utah.md) (3), [New York](states/new-york.md) (3), [Ohio](states/ohio.md) (1)
+[California](states/california.md) (171), [Texas](states/texas.md) (80), [Colorado](states/colorado.md) (64), [Washington](states/washington.md) (33), [Florida](states/florida.md) (25), [Alabama](states/alabama.md) (12), [Maryland](states/maryland.md) (9), [Pennsylvania](states/pennsylvania.md) (8), [Virginia](states/virginia.md) (8), [Mississippi](states/mississippi.md) (8), [New Mexico](states/new-mexico.md) (7), [Arizona](states/arizona.md) (6), [District of Columbia](states/district-of-columbia.md) (4), [Tennessee](states/tennessee.md) (4), [New York](states/new-york.md) (3), [Utah](states/utah.md) (2), [Ohio](states/ohio.md) (1)
 
 ## By company
 
-[SpaceX](companies/spacex.md) (119), [Relativity Space](companies/relativity-space.md) (55), [Lockheed Martin](companies/lockheed-martin.md) (34), [Rocket Lab](companies/rocket-lab.md) (28), [United Launch Alliance](companies/united-launch-alliance.md) (19), [Firefly Aerospace](companies/firefly-aerospace.md) (16), [Frontgrade Technologies](companies/frontgrade.md) (9), [NASA Jet Propulsion Laboratory (JPL)](companies/jpl.md) (9), [True Anomaly](companies/true-anomaly.md) (9), [AST SpaceMobile](companies/ast-spacemobile.md) (8), [BAE Systems Space & Mission Systems](companies/bae-systems-space.md) (7), [Iridium](companies/iridium.md) (6), [Northrop Grumman](companies/northrop-grumman.md) (5), [Amazon Leo](companies/amazon-leo.md) (5)
+[SpaceX](companies/spacex.md) (119), [Relativity Space](companies/relativity-space.md) (56), [Rocket Lab](companies/rocket-lab.md) (29), [Lockheed Martin](companies/lockheed-martin.md) (26), [United Launch Alliance](companies/united-launch-alliance.md) (19), [Firefly Aerospace](companies/firefly-aerospace.md) (19), [BAE Systems Space & Mission Systems](companies/bae-systems-space.md) (9), [True Anomaly](companies/true-anomaly.md) (9), [AST SpaceMobile](companies/ast-spacemobile.md) (9), [Frontgrade Technologies](companies/frontgrade.md) (8), [NASA Jet Propulsion Laboratory (JPL)](companies/jpl.md) (7), [Iridium](companies/iridium.md) (6), [Amazon Leo](companies/amazon-leo.md) (5)
 
 ## Also useful
 
@@ -44,12 +44,25 @@ Many US roles require US citizenship or US person status (export rules); each ro
 - [Entry-level space jobs that need a security clearance](https://spacejobs.now/space-jobs-with-security-clearance/entry-level?utm_source=github&utm_medium=new-grad-list) (ROTC, veterans, clearance-eligible graduates)
 - [What space employers pay, by employer and kind of work](https://spacejobs.now/salaries?utm_source=github&utm_medium=new-grad-list)
 
-## United States (390)
+## United States (388)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Peraton** | [Jr./Entry-Level Integration & Test Systems Engineer - Space Programs](https://spacejobs.now/jobs/peraton/jr-entry-level-integration-test-systems-engineer-space-programs?utm_source=github&utm_medium=new-grad-list) | Wallops Island, VA | $51,000–$82,000/yr | Dec 9 |
+| **SpaceX** | [Falcon Operations Specialist - Multiple Shifts](https://spacejobs.now/jobs/spacex/falcon-operations-specialist-multiple-shifts?utm_source=github&utm_medium=new-grad-list) | Vandenberg AFB, CA | $33.00–$41.75/hr | Dec 9 |
+| **Voyager Technologies** | [GNC Engineer Entry Level](https://spacejobs.now/jobs/voyager/gnc-engineer-entry-level?utm_source=github&utm_medium=new-grad-list) | Pittsburgh, PA |  | Dec 8 |
+| **BAE Systems Space & Mission Systems** | [Engineer I - Software Quality Assurance](https://spacejobs.now/jobs/bae-systems-space/engineer-i-software-quality-assurance?utm_source=github&utm_medium=new-grad-list) | Broomfield, CO | $64,926–$110,374/yr | Dec 8 |
+| **Quantum Space** | [Flight Software Engineer I](https://spacejobs.now/jobs/quantum-space/flight-software-engineer-i?utm_source=github&utm_medium=new-grad-list) | Rockville, MD and 2 more |  | Dec 8 |
+| **Viasat** | [Systems Integration Engineer - Antenna Systems, Early Career](https://spacejobs.now/jobs/viasat/systems-integration-engineer-antenna-systems-early-career?utm_source=github&utm_medium=new-grad-list) | Duluth, GA | $77,000–$122,000/yr | Dec 8 |
+| **Rocket Lab** | [Flight Software Engineer I](https://spacejobs.now/jobs/rocket-lab/flight-software-engineer-i?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $81,000–$112,000/yr | Dec 8 |
+| **SpaceX** | [Operations Engineer (Starship)](https://spacejobs.now/jobs/spacex/operations-engineer-starship?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX and 2 more |  | Dec 8 |
+| **BAE Systems Space & Mission Systems** | [Engineer I - Mission Systems Integration](https://spacejobs.now/jobs/bae-systems-space/engineer-i-mission-systems-integration?utm_source=github&utm_medium=new-grad-list) | Broomfield, CO | $64,926–$110,374/yr | Dec 8 |
+| **Relativity Space** | [Infrastructure Engineer I](https://spacejobs.now/jobs/relativity-space/infrastructure-engineer-i?utm_source=github&utm_medium=new-grad-list) | Mississippi | $90,000–$136,000/yr | Dec 8 |
+| **BAE Systems Space & Mission Systems** | [Systems Engineer I](https://spacejobs.now/jobs/bae-systems-space/systems-engineer-i?utm_source=github&utm_medium=new-grad-list) | Broomfield, CO | $64,926–$110,374/yr | Dec 8 |
 | **United Launch Alliance** | [Electronics Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/electronics-engineer-1?utm_source=github&utm_medium=new-grad-list) | Centennial, CO | $67,895–$113,159/yr | Dec 8 |
 | **Rocket Lab** | [Quality Inspector I](https://spacejobs.now/jobs/rocket-lab/quality-inspector-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $22–$27/hr | Dec 8 |
+| **Firefly Aerospace** | [Composites Manufacturing Engineer I](https://spacejobs.now/jobs/firefly-aerospace/composites-manufacturing-engineer-i?utm_source=github&utm_medium=new-grad-list) | Briggs, TX |  | Dec 8 |
+| **CACI** | [Junior Systems Engineer](https://spacejobs.now/jobs/caci/junior-systems-engineer?utm_source=github&utm_medium=new-grad-list) | Sarasota, FL and 1 more | $55,100–$141,500/yr | Dec 8 |
 | **Lockheed Martin** | [Missile Mechanic Apprentice](https://spacejobs.now/jobs/lockheed-martin/missile-mechanic-apprentice?utm_source=github&utm_medium=new-grad-list) | Silverdale, WA | $27.07–$43/hr | Dec 7 |
 | **Relativity Space** | [Logistics Specialist I](https://spacejobs.now/jobs/relativity-space/logistics-specialist-i?utm_source=github&utm_medium=new-grad-list) | Mississippi | $19.18–$28.76/hr | Dec 7 |
 | **Lockheed Martin** | [Systems Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Colorado Springs, CO | $58,200–$108,200/yr | Dec 7 |
@@ -71,65 +84,56 @@ Many US roles require US citizenship or US person status (export rules); each ro
 | **United Launch Alliance** | [Human Spaceflight Integration Systems Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/human-spaceflight-integration-systems-engineer-1?utm_source=github&utm_medium=new-grad-list) | Centennial, CO | $67,895–$113,159/yr | Dec 4 |
 | **United Launch Alliance** | [Strength Analyst 1 - Vulcan Development](https://spacejobs.now/jobs/united-launch-alliance/strength-analyst-1-vulcan-development?utm_source=github&utm_medium=new-grad-list) | Decatur, AL and 1 more |  | Dec 4 |
 | **National Radio Astronomy Observatory** | [Helpdesk Technician I](https://spacejobs.now/jobs/national-radio-astronomy-observatory/helpdesk-technician-i?utm_source=github&utm_medium=new-grad-list) | Green Bank, WV | $22.76–$26.55/hr | Dec 4 |
+| **Firefly Aerospace** | [Fluid Systems Engineer I/II (Spacecraft)](https://spacejobs.now/jobs/firefly-aerospace/fluid-systems-engineer-i-ii-spacecraft?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Dec 4 |
 | **CACI** | [Early Career NASA Spacecraft Flight Software Development Engineer](https://spacejobs.now/jobs/caci/early-career-nasa-spacecraft-flight-software-development-engineer?utm_source=github&utm_medium=new-grad-list) | Houston, TX | $63,800–$127,500/yr | Dec 4 |
 | **Relativity Space** | [Software Engineer I](https://spacejobs.now/jobs/relativity-space/software-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $115,000–$173,000/yr | Dec 3 |
 | **Lockheed Martin** | [Early Career Model Based Test Engineer](https://spacejobs.now/jobs/lockheed-martin/early-career-model-based-test-engineer?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $79,300–$147,300/yr | Dec 3 |
 | **Lockheed Martin** | [Integrated Program Planner Associate - Entry Level](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-associate-entry-level?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $55,700–$103,400/yr | Dec 3 |
-| **BAE Systems Space & Mission Systems** | [Engineer I – Ground/Application Software](https://spacejobs.now/jobs/bae-systems-space/engineer-i-ground-application-software?utm_source=github&utm_medium=new-grad-list) | Broomfield, CO | $64,926–$110,374/yr | Dec 3 |
 | **Lockheed Martin** | [Software Engineer - Early Career](https://spacejobs.now/jobs/lockheed-martin/software-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | Herndon, VA and 4 more | $67,000–$140,000/yr | Dec 3 |
 | **Lockheed Martin** | [Strategic Operations Research Analyst Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/strategic-operations-research-analyst-associate-early-career?utm_source=github&utm_medium=new-grad-list) | Huntsville, AL | $58,200–$108,200/yr | Dec 3 |
 | **Lockheed Martin** | [Integrated Program Planner Level 1](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-level-1?utm_source=github&utm_medium=new-grad-list) | Sunnyvale, CA and 1 more | $61,900–$114,900/yr | Dec 3 |
-| **Lockheed Martin** | [Electro Mechanical Engineer Asc Early Career](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO and 1 more | $65,500–$135,200/yr | Dec 3 |
 | **Lockheed Martin** | [Project Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/project-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Englewood, CO | $65,500–$121,700/yr | Dec 3 |
 | **Lockheed Martin** | [Circuit Design Engineer Asc Early Career](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $75,400–$140,000/yr | Dec 3 |
 | **X-Bow Systems** | [SRM Assembly Engineer I](https://spacejobs.now/jobs/x-bow-systems/srm-assembly-engineer-i?utm_source=github&utm_medium=new-grad-list) | Luling, TX |  | Dec 3 |
 | **US Space Force** | [Heating Ventilation Air Conditioning Equipment Mechani](https://spacejobs.now/jobs/us-space-force/heating-ventilation-air-conditioning-equipment-mechani?utm_source=github&utm_medium=new-grad-list) | Schriever AFB, CO | $66,179–$77,199/yr | Dec 3 |
+| **Firefly Aerospace** | [Fluid Systems Engineer I / II (Alpha)](https://spacejobs.now/jobs/firefly-aerospace/fluid-systems-engineer-i-ii-alpha?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Dec 3 |
+| **Firefly Aerospace** | [Fluid Systems Engineer I/II (Eclipse)](https://spacejobs.now/jobs/firefly-aerospace/fluid-systems-engineer-i-ii-eclipse?utm_source=github&utm_medium=new-grad-list) | Briggs, TX |  | Dec 3 |
+| **Firefly Aerospace** | [Avionics Manufacturing Engineer I](https://spacejobs.now/jobs/firefly-aerospace/avionics-manufacturing-engineer-i?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Dec 3 |
 | **Relativity Space** | [Launch Integration Technician I](https://spacejobs.now/jobs/relativity-space/launch-integration-technician-i?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, Florida | $22.80–$34.20/hr | Dec 2 |
 | **Frontgrade Technologies** | [Test Engineer II](https://spacejobs.now/jobs/frontgrade/test-engineer-ii?utm_source=github&utm_medium=new-grad-list) | Hauppauge, NY | $91,093–$113,866/yr | Dec 2 |
 | **Lockheed Martin** | [Hardware Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/hardware-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | MD | $65,500–$121,700/yr | Dec 2 |
-| **US Space Force** | [Maintenance Mechanic (Motor Vehicle Operator) Leader](https://spacejobs.now/jobs/us-space-force/maintenance-mechanic-motor-vehicle-operator-leader?utm_source=github&utm_medium=new-grad-list) | Patrick AFB, FL | $71,167–$83,083/yr | Dec 2 |
 | **Rocket Lab** | [Material Planner I](https://spacejobs.now/jobs/rocket-lab/material-planner-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $60,000–$74,000/yr | Dec 2 |
-| **Frontgrade Technologies** | [Inventory Control Clerk I, 2nd Shift](https://spacejobs.now/jobs/frontgrade/inventory-control-clerk-i-2nd-shift?utm_source=github&utm_medium=new-grad-list) | Carlsbad, CA | $18.45–$22.15/hr | Dec 2 |
 | **BAE Systems Space & Mission Systems** | [Technical Specialist I - Mechanical & Machining](https://spacejobs.now/jobs/bae-systems-space/technical-specialist-i-mechanical-machining?utm_source=github&utm_medium=new-grad-list) | Boulder, CO | $66,017–$105,628/yr | Dec 2 |
 | **United Launch Alliance** | [Systems Safety Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/systems-safety-engineer-1?utm_source=github&utm_medium=new-grad-list) | Centennial, CO | $67,895–$113,159/yr | Dec 2 |
 | **United Launch Alliance** | [Launch Vehicle Propulsion Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/launch-vehicle-propulsion-engineer-1?utm_source=github&utm_medium=new-grad-list) | Decatur, AL |  | Dec 2 |
 | **Rocket Lab** | [Quality Engineer I](https://spacejobs.now/jobs/rocket-lab/quality-engineer-i?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $68,000–$85,000/yr | Dec 2 |
+| **US Space Force** | [Maintenance Mechanic (Motor Vehicle Operator) Leader](https://spacejobs.now/jobs/us-space-force/maintenance-mechanic-motor-vehicle-operator-leader?utm_source=github&utm_medium=new-grad-list) | Patrick AFB, FL | $71,167–$83,083/yr | Dec 2 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Embedded Software Engineer I](https://spacejobs.now/jobs/jpl/embedded-software-engineer-i?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $96,616–$117,104/yr | Dec 2 |
 | **L3Harris** | [Associate, Integration / Test Engineer 1](https://spacejobs.now/jobs/l3harris/associate-integration-test-engineer-1?utm_source=github&utm_medium=new-grad-list) | Colorado Springs, CO |  | Dec 2 |
 | **CesiumAstro** | [Electrical Engineer I](https://spacejobs.now/jobs/cesiumastro/electrical-engineer-i?utm_source=github&utm_medium=new-grad-list) | Westminster, CO | $96,000–$115,000/yr | Dec 1 |
 | **Lockheed Martin** | [Materials Engineer Asc -Entry Level](https://spacejobs.now/jobs/lockheed-martin/materials-engineer-asc-entry-level?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $65,500–$121,700/yr | Dec 1 |
 | **Lockheed Martin** | [Integrated Program Planner Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-associate-early-career?utm_source=github&utm_medium=new-grad-list) | Englewood, CO | $55,700–$103,400/yr | Dec 1 |
 | **Lockheed Martin** | [Software Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/software-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | King of Prussia, PA and 2 more | $75,400–$140,000/yr | Dec 1 |
-| **Lockheed Martin** | [Systems Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-associate-early-career?utm_source=github&utm_medium=new-grad-list) | Sunnyvale, CA and 2 more | $65,500–$135,200/yr | Dec 1 |
-| **Lockheed Martin** | [Manufacturing Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $65,500–$121,700/yr | Dec 1 |
 | **Lockheed Martin** | [Systems Engineer-IT Asc - Level 1](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-it-asc-level-1?utm_source=github&utm_medium=new-grad-list) | King of Prussia, PA | $65,500–$121,700/yr | Dec 1 |
-| **Lockheed Martin** | [Quality Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/quality-engineer-associate-early-career?utm_source=github&utm_medium=new-grad-list) | Courtland, AL | $58,200–$108,200/yr | Dec 1 |
 | **Frontgrade Technologies** | [Quality Engineer II](https://spacejobs.now/jobs/frontgrade/quality-engineer-ii?utm_source=github&utm_medium=new-grad-list) | Carlsbad, CA | $87,449–$109,311/yr | Dec 1 |
 | **X-Bow Systems** | [Junior Technical Writer](https://spacejobs.now/jobs/x-bow-systems/junior-technical-writer?utm_source=github&utm_medium=new-grad-list) | Luling, TX |  | Dec 1 |
 | **Northrop Grumman** | [Vehicle Engineer Level 1/2 - Spacecraft Operations - Colorado Springs](https://spacejobs.now/jobs/northrop-grumman/vehicle-engineer-level-1-2-spacecraft-operations-colorado-springs?utm_source=github&utm_medium=new-grad-list) | Colorado Springs, CO | $71,500–$107,000/yr | Dec 1 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer I (EDL)](https://spacejobs.now/jobs/jpl/systems-engineer-i-edl?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $99,112–$118,560/yr | Dec 1 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Electronics Engineer I (Avionics Electronics)](https://spacejobs.now/jobs/jpl/electronics-engineer-i-avionics-electronics?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $97,656–$114,192/yr | Dec 1 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Robotics Systems Engineer I: Rover Planner](https://spacejobs.now/jobs/jpl/robotics-systems-engineer-i-rover-planner?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $102,232–$123,136/yr | Dec 1 |
-| **CACI** | [Junior Systems Engineer](https://spacejobs.now/jobs/caci/junior-systems-engineer?utm_source=github&utm_medium=new-grad-list) | Sarasota, FL and 1 more | $55,100–$141,500/yr | Dec 1 |
 | **Viasat** | [Programmable Logic Engineer, Early Career](https://spacejobs.now/jobs/viasat/programmable-logic-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | Carlsbad, CA | $95,000–$150,000/yr | Nov 30 |
 | **SpaceX** | [Production Technician - Entry Level](https://spacejobs.now/jobs/spacex/production-technician-entry-level?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $22.00–$26.50/hr | Nov 30 |
-| **Lockheed Martin** | [Guidance/Navigation/Control Engineering Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $75,400–$140,000/yr | Nov 30 |
 | **SpaceX** | [Infrastructure Engineer (Starlink)](https://spacejobs.now/jobs/spacex/infrastructure-engineer-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA and 2 more | $135,000–$175,000/yr | Nov 30 |
 | **Rocket Lab** | [HITL Engineer I](https://spacejobs.now/jobs/rocket-lab/hitl-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $82,400–$113,300/yr | Nov 30 |
-| **Lockheed Martin** | [Radio Frequency Engineer - Early Career](https://spacejobs.now/jobs/lockheed-martin/radio-frequency-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $91,200–$169,400/yr | Nov 30 |
 | **Space Dynamics Laboratory** | [Entry-Level R&D Scientist](https://spacejobs.now/jobs/space-dynamics-laboratory/entry-level-r-d-scientist?utm_source=github&utm_medium=new-grad-list) | Albuquerque, NM | $73,000–$98,000/yr | Nov 30 |
 | **Millennium Space Systems** | [Spacecraft Thermal Engineer (Early Career)](https://spacejobs.now/jobs/millennium-space-systems/spacecraft-thermal-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | El Segundo, CA | $63,000–$113,000/yr | Nov 30 |
 | **Rocket Lab** | [Radar Phased Array Engineer I](https://spacejobs.now/jobs/rocket-lab/radar-phased-array-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $88,000–$121,000/yr | Nov 27 |
 | **SpaceX** | [Software Engineer, Flight Software (Starship)](https://spacejobs.now/jobs/spacex/software-engineer-flight-software-starship?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL and 2 more |  | Nov 25 |
 | **Rocket Lab** | [Spacecraft Propulsion Components Engineer I](https://spacejobs.now/jobs/rocket-lab/spacecraft-propulsion-components-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $82,400–$123,600/yr | Nov 25 |
-| **SpaceX** | [Data Engineer, Application Software](https://spacejobs.now/jobs/spacex/data-engineer-application-software?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX |  | Nov 25 |
 | **Rocket Lab** | [Receiving Inspector I](https://spacejobs.now/jobs/rocket-lab/receiving-inspector-i?utm_source=github&utm_medium=new-grad-list) | Silver Spring, MD | $18–$23/hr | Nov 25 |
 | **Rocket Lab** | [Test and Launch Operations Engineer I - Vehicle](https://spacejobs.now/jobs/rocket-lab/test-and-launch-operations-engineer-i-vehicle?utm_source=github&utm_medium=new-grad-list) | Wallops Island, VA | $100,000–$113,000/yr | Nov 25 |
 | **Lockheed Martin** | [Program Quality Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/program-quality-engineer-associate-early-career?utm_source=github&utm_medium=new-grad-list) | Englewood, CO | $65,500–$121,700/yr | Nov 25 |
 | **United Launch Alliance** | [Systems Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/systems-engineer-1?utm_source=github&utm_medium=new-grad-list) | Centennial, CO and 1 more | $67,895–$113,159/yr | Nov 25 |
 | **United Launch Alliance** | [Systems Test Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-1?utm_source=github&utm_medium=new-grad-list) | Pueblo, CO | $64,740–$107,900/yr | Nov 25 |
 | **United Launch Alliance** | [Manufacturing Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/manufacturing-engineer-1?utm_source=github&utm_medium=new-grad-list) | Pueblo, CO | $61,658–$102,764/yr | Nov 25 |
-| **Lockheed Martin** | [Mechanical Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Sunnyvale, CA | $72,800–$135,200/yr | Nov 25 |
 | **Space Dynamics Laboratory** | [Entry-Level Electrical Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/entry-level-electrical-engineer?utm_source=github&utm_medium=new-grad-list) | North Logan, UT | $66,500–$118,500/yr | Nov 25 |
 | **Omitron** | [Junior Software Engineer (C++/Python)](https://spacejobs.now/jobs/omitron/junior-software-engineer-c-python?utm_source=github&utm_medium=new-grad-list) | Albuquerque, NM |  | Nov 25 |
 | **Rocket Lab** | [RF Design Engineer I](https://spacejobs.now/jobs/rocket-lab/rf-design-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $88,000–$121,000/yr | Nov 24 |
@@ -143,9 +147,8 @@ Many US roles require US citizenship or US person status (export rules); each ro
 | **Iridium** | [Software Test Engineer I](https://spacejobs.now/jobs/iridium/software-test-engineer-i?utm_source=github&utm_medium=new-grad-list) | Chandler, AZ | $65,000–$81,000/yr | Nov 24 |
 | **Relativity Space** | [Vehicle Fluids Engineer I](https://spacejobs.now/jobs/relativity-space/vehicle-fluids-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Nov 24 |
 | **Rocket Lab** | [Spacecraft GNC Engineer I](https://spacejobs.now/jobs/rocket-lab/spacecraft-gnc-engineer-i?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $81,000–$112,000/yr | Nov 24 |
-| **Lockheed Martin** | [Quality Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/quality-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Courtland, AL | $58,200–$108,200/yr | Nov 23 |
 | **Frontgrade Technologies** | [Inventory Control Clerk I](https://spacejobs.now/jobs/frontgrade/inventory-control-clerk-i?utm_source=github&utm_medium=new-grad-list) | Carlsbad, CA | $18.45–$22.15/hr | Nov 23 |
-| **Lockheed Martin** | [Manufacturing Support Team Member Asc - Level 1](https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-team-member-asc-level-1?utm_source=github&utm_medium=new-grad-list) | Courtland, AL and 1 more | $49,500–$91,900/yr | Nov 23 |
+| **Lockheed Martin** | [Manufacturing Support Team Member Asc - Level 1](https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-team-member-asc-level-1?utm_source=github&utm_medium=new-grad-list) | Courtland, AL | $49,500–$91,900/yr | Nov 23 |
 | **SpaceX** | [New Graduate Engineer, Electrical (Starfall)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-electrical-starfall?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $105,000–$140,000/yr | Nov 21 |
 | **SpaceX** | [Electrical Systems Engineer (Special Programs)](https://spacejobs.now/jobs/spacex/electrical-systems-engineer-special-programs?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $105,000–$140,000/yr | Nov 21 |
 | **United Launch Alliance** | [Electrical Test Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/electrical-test-engineer-1?utm_source=github&utm_medium=new-grad-list) | Decatur, AL | $61,657–$102,762/yr | Nov 21 |
@@ -157,16 +160,15 @@ Many US roles require US citizenship or US person status (export rules); each ro
 | **United Launch Alliance** | [Electrical Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/electrical-engineer-1?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL |  | Nov 20 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Associate - Entry Level](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-associate-entry-level?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $65,500–$121,700/yr | Nov 19 |
 | **Katalyst Space Technologies** | [Junior Technical Recruiter](https://spacejobs.now/jobs/katalyst-space/junior-technical-recruiter?utm_source=github&utm_medium=new-grad-list) | Broomfield, Colorado | $60,000–$90,000/yr | Nov 19 |
-| **Millennium Space Systems** | [Optical Systems Engineer (Entry Level)](https://spacejobs.now/jobs/millennium-space-systems/optical-systems-engineer-entry-level?utm_source=github&utm_medium=new-grad-list) | El Segundo, CA | $70,550–$103,750/yr | Nov 19 |
 | **Relativity Space** | [New Grad 2027 - Materials & Processes Engineer I](https://spacejobs.now/jobs/relativity-space/new-grad-2027-materials-processes-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Nov 18 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electromagnetic Engineer I](https://spacejobs.now/jobs/jpl/electromagnetic-engineer-i?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $97,656–$114,192/yr | Nov 18 |
+| **Firefly Aerospace** | [Mechanical Engineer I](https://spacejobs.now/jobs/firefly-aerospace/mechanical-engineer-i?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Nov 18 |
 | **SpaceX** | [Software Engineer (Starship)](https://spacejobs.now/jobs/spacex/software-engineer-starship?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX and 2 more |  | Nov 17 |
 | **Relativity Space** | [Software Engineer I (Factory Platform)](https://spacejobs.now/jobs/relativity-space/software-engineer-i-factory-platform?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $115,000–$173,000/yr | Nov 17 |
 | **AstroForge** | [Data Engineer](https://spacejobs.now/jobs/astroforge/data-engineer?utm_source=github&utm_medium=new-grad-list) | San Francisco, CA | $155,000–$175,000/yr | Nov 17 |
 | **AstroForge** | [Data Scientist](https://spacejobs.now/jobs/astroforge/data-scientist?utm_source=github&utm_medium=new-grad-list) | San Francisco, CA | $145,000–$171,000/yr | Nov 17 |
 | **SpaceX** | [Hardware Test Automation Engineer, Satellites (Starlink)](https://spacejobs.now/jobs/spacex/hardware-test-automation-engineer-satellites-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $105,000–$145,000/yr | Nov 17 |
 | **BAE Systems Space & Mission Systems** | [Entry Level SPY Radar Technician](https://spacejobs.now/jobs/bae-systems-space/entry-level-spy-radar-technician?utm_source=github&utm_medium=new-grad-list) | Wallops Island, VA |  | Nov 17 |
-| **SpaceX** | [Operations Engineer (Starship)](https://spacejobs.now/jobs/spacex/operations-engineer-starship?utm_source=github&utm_medium=new-grad-list) | Starbase, TX and 1 more |  | Nov 17 |
 | **United Launch Alliance** | [Trajectory Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/trajectory-engineer-1?utm_source=github&utm_medium=new-grad-list) | Centennial, CO | $70,952–$118,253/yr | Nov 17 |
 | **United Launch Alliance** | [Structural Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/structural-engineer-1?utm_source=github&utm_medium=new-grad-list) | Centennial, CO | $67,895–$113,159/yr | Nov 17 |
 | **Virgin Galactic** | [Engineer I, Materials & Processes (Composite Materials)](https://spacejobs.now/jobs/virgin-galactic/engineer-i-materials-processes-composite-materials?utm_source=github&utm_medium=new-grad-list) | Tustin, CA | $93,387–$135,508/yr | Nov 17 |
@@ -202,7 +204,6 @@ Many US roles require US citizenship or US person status (export rules); each ro
 | **SpaceX** | [New Graduate Engineer, Mechanical](https://spacejobs.now/jobs/spacex/new-graduate-engineer-mechanical?utm_source=github&utm_medium=new-grad-list) | McGregor, TX |  | Nov 6 |
 | **Relativity Space** | [Vehicle Structures Engineer I (Heat Shield)](https://spacejobs.now/jobs/relativity-space/vehicle-structures-engineer-i-heat-shield?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Nov 6 |
 | **National Radio Astronomy Observatory** | [Servo-Fiber, Technician I-III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/servo-fiber-technician-i-iii?utm_source=github&utm_medium=new-grad-list) | NM | $27.00/hr | Nov 6 |
-| **Firefly Aerospace** | [Composites Manufacturing Engineer I](https://spacejobs.now/jobs/firefly-aerospace/composites-manufacturing-engineer-i?utm_source=github&utm_medium=new-grad-list) | Briggs, TX |  | Nov 6 |
 | **BAE Systems Space & Mission Systems** | [Space Operations Specialist I – Space Systems Ops & Sustainment](https://spacejobs.now/jobs/bae-systems-space/space-operations-specialist-i-space-systems-ops-sustainment?utm_source=github&utm_medium=new-grad-list) | Las Cruces, New Mexico | $53,122–$90,306/yr | Nov 6 |
 | **SpaceX** | [Site Reliability Engineer (Starlink)](https://spacejobs.now/jobs/spacex/site-reliability-engineer-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA and 2 more | $135,000–$175,000/yr | Nov 5 |
 | **SpaceX** | [New Graduate Engineer, Mechanical - Satellites (Starlink)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-mechanical-satellites-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $100,000–$135,000/yr | Nov 5 |
@@ -240,7 +241,6 @@ Many US roles require US citizenship or US person status (export rules); each ro
 | **United Launch Alliance** | [Systems Test Engineer 1 (3x12 Fri-Sun Day Shift)](https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-1-3x12-fri-sun-day-shift?utm_source=github&utm_medium=new-grad-list) | Decatur, AL |  | Oct 30 |
 | **United Launch Alliance** | [Weld Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/weld-engineer-1?utm_source=github&utm_medium=new-grad-list) | Decatur, AL |  | Oct 30 |
 | **United Launch Alliance** | [Contamination Control Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/contamination-control-engineer-1?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL and 1 more |  | Oct 30 |
-| **Boeing** | [Entry-Level Fabrication Specialist (Preparing and Painting)](https://spacejobs.now/jobs/boeing/entry-level-fabrication-specialist-preparing-and-painting?utm_source=github&utm_medium=new-grad-list) | Mesa, AZ | $41,650–$56,350/yr | Oct 30 |
 | **Northrop Grumman** | [Systems Engineer – Space Superiority Missions](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-space-superiority-missions?utm_source=github&utm_medium=new-grad-list) | Dulles, VA | $91,800–$137,600/yr | Oct 30 |
 | **Relativity Space** | [Thermal Engineer I](https://spacejobs.now/jobs/relativity-space/thermal-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Oct 29 |
 | **Voyager Technologies** | [Electrical Hardware Engineer I](https://spacejobs.now/jobs/voyager/electrical-hardware-engineer-i?utm_source=github&utm_medium=new-grad-list) | Pittsburgh, PA |  | Oct 29 |
@@ -258,7 +258,6 @@ Many US roles require US citizenship or US person status (export rules); each ro
 | **Anduril** | [2027 New Grad GNC Engineer](https://spacejobs.now/jobs/anduril/2027-new-grad-gnc-engineer?utm_source=github&utm_medium=new-grad-list) | Costa Mesa, California | $117,000–$154,000/yr | Oct 28 |
 | **Quantum Space** | [Mission Operations Engineer I](https://spacejobs.now/jobs/quantum-space/mission-operations-engineer-i?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $90,000–$125,000/yr | Oct 28 |
 | **Relativity Space** | [GNC Performance Engineer I](https://spacejobs.now/jobs/relativity-space/gnc-performance-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $106,000–$160,000/yr | Oct 28 |
-| **Firefly Aerospace** | [Composite M&P Engineer I](https://spacejobs.now/jobs/firefly-aerospace/composite-m-p-engineer-i?utm_source=github&utm_medium=new-grad-list) | Briggs, TX |  | Oct 28 |
 | **Firefly Aerospace** | [Fluids GSE Design Engineer I](https://spacejobs.now/jobs/firefly-aerospace/fluids-gse-design-engineer-i?utm_source=github&utm_medium=new-grad-list) | Briggs, TX |  | Oct 28 |
 | **Viasat** | [Embedded Software Engineer, Early Career](https://spacejobs.now/jobs/viasat/embedded-software-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | Marlborough, MA | $95,000–$150,000/yr | Oct 27 |
 | **Relativity Space** | [Build Reliability Engineer I](https://spacejobs.now/jobs/relativity-space/build-reliability-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Oct 27 |
@@ -271,7 +270,6 @@ Many US roles require US citizenship or US person status (export rules); each ro
 | **Relativity Space** | [IT Associate I](https://spacejobs.now/jobs/relativity-space/it-associate-i?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, Florida | $26.80–$40.20/hr | Oct 23 |
 | **Relativity Space** | [Vehicle Technician I](https://spacejobs.now/jobs/relativity-space/vehicle-technician-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $25.58–$38.37/hr | Oct 23 |
 | **SpaceX** | [AI Software Engineer (Vehicle Engineering)](https://spacejobs.now/jobs/spacex/ai-software-engineer-vehicle-engineering?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Oct 23 |
-| **Firefly Aerospace** | [Test Engineer I, Component](https://spacejobs.now/jobs/firefly-aerospace/test-engineer-i-component?utm_source=github&utm_medium=new-grad-list) | Briggs, TX |  | Oct 23 |
 | **Firefly Aerospace** | [Structures Engineer I (Spacecraft)](https://spacejobs.now/jobs/firefly-aerospace/structures-engineer-i-spacecraft?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Oct 23 |
 | **Relativity Space** | [Environmental Test Technician I, First Shift](https://spacejobs.now/jobs/relativity-space/environmental-test-technician-i-first-shift?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $24.37–$36.55/hr | Oct 22 |
 | **Rendezvous Robotics** | [Flight Software Engineer (Early Career)](https://spacejobs.now/jobs/rendezvous-robotics/flight-software-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | Golden, CO |  | Oct 22 |
@@ -304,7 +302,6 @@ Many US roles require US citizenship or US person status (export rules); each ro
 | **Frontgrade Technologies** | [Assembler I (Aerospace & Defense)](https://spacejobs.now/jobs/frontgrade/assembler-i-aerospace-defense?utm_source=github&utm_medium=new-grad-list) | York, PA | $17–$20/hr | Oct 14 |
 | **Rocket Lab** | [Integration & Test Engineer I](https://spacejobs.now/jobs/rocket-lab/integration-test-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $83,000–$114,000/yr | Oct 14 |
 | **RTX** | [Electro-Optics Systems Engineer I (Onsite)](https://spacejobs.now/jobs/rtx/electro-optics-systems-engineer-i-onsite?utm_source=github&utm_medium=new-grad-list) | El Segundo, CA | $62,900–$119,700/yr | Oct 14 |
-| **Relativity Space** | [CNC Machine Operator I](https://spacejobs.now/jobs/relativity-space/cnc-machine-operator-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $26.92–$40.38/hr | Oct 13 |
 | **Star Catcher** | [Electrical Engineer](https://spacejobs.now/jobs/star-catcher/electrical-engineer?utm_source=github&utm_medium=new-grad-list) | Jacksonville, Florida |  | Oct 12 |
 | **SpaceX** | [Site Reliability Engineer, Data Center Infrastructure](https://spacejobs.now/jobs/spacex/site-reliability-engineer-data-center-infrastructure?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX |  | Oct 8 |
 | **SpaceX** | [Jr. Sous Chef](https://spacejobs.now/jobs/spacex/jr-sous-chef?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA |  | Oct 8 |
@@ -322,6 +319,7 @@ Many US roles require US citizenship or US person status (export rules); each ro
 | **CesiumAstro** | [Assembly Technician I](https://spacejobs.now/jobs/cesiumastro/assembly-technician-i?utm_source=github&utm_medium=new-grad-list) | Austin, TX |  | Oct 1 |
 | **SpaceX** | [Full Stack Software Engineer, Platform](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-platform?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Oct 1 |
 | **L3Harris** | [Specialist, Integration and Test Engineer 1](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-1?utm_source=github&utm_medium=new-grad-list) | Palm Bay, FL |  | Oct 1 |
+| **Relativity Space** | [Propulsion Engineer I, Integrated Design](https://spacejobs.now/jobs/relativity-space/propulsion-engineer-i-integrated-design?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Sep 30 |
 | **Rocket Lab** | [Flight Analysis Engineer I/II](https://spacejobs.now/jobs/rocket-lab/flight-analysis-engineer-i-ii?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $100,000–$125,000/yr | Sep 30 |
 | **Rocket Lab** | [Spacecraft Thermal Engineer I](https://spacejobs.now/jobs/rocket-lab/spacecraft-thermal-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $82,400–$123,600/yr | Sep 29 |
 | **Rocket Lab** | [Spacecraft Structural Engineer I](https://spacejobs.now/jobs/rocket-lab/spacecraft-structural-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $82,400–$113,300/yr | Sep 28 |
@@ -428,10 +426,10 @@ Many US roles require US citizenship or US person status (export rules); each ro
 | **SpaceX** | [Software Engineer (Special Projects) - Top Secret Clearance](https://spacejobs.now/jobs/spacex/software-engineer-special-projects-top-secret-clearance?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$150,000/yr | May 28 |
 | **SpaceX** | [Software Engineer, Hardware Test & Automation (Starlink)](https://spacejobs.now/jobs/spacex/software-engineer-hardware-test-automation-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $125,000–$145,000/yr | May 27 |
 | **True Anomaly** | [Machine Learning Engineer (II-III), Space Agentic AI](https://spacejobs.now/jobs/true-anomaly/machine-learning-engineer-ii-iii-space-agentic-ai?utm_source=github&utm_medium=new-grad-list) | Denver, CO and 2 more | $125,000–$220,000/yr | May 15 |
+| **AST SpaceMobile** | [Technician I, MLI 1st Shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/technician-i-mli-1st-shift-site-2?utm_source=github&utm_medium=new-grad-list) | Midland, Texas |  | May 7 |
 | **Relativity Space** | [Propulsion Test Engineer I](https://spacejobs.now/jobs/relativity-space/propulsion-test-engineer-i?utm_source=github&utm_medium=new-grad-list) | Mississippi | $90,000–$136,000/yr | Apr 23 |
 | **Relativity Space** | [Propulsion Test Technician I](https://spacejobs.now/jobs/relativity-space/propulsion-test-technician-i?utm_source=github&utm_medium=new-grad-list) | Mississippi | $28.27–$42.40/hr | Apr 14 |
 | **True Anomaly** | [Software Engineer I, Full Stack (New Grad)](https://spacejobs.now/jobs/true-anomaly/software-engineer-i-full-stack-new-grad?utm_source=github&utm_medium=new-grad-list) | Denver, CO and 1 more |  | Mar 27 |
-| **Northrop Grumman** | [Manufacturing Technician 1/2](https://spacejobs.now/jobs/northrop-grumman/manufacturing-technician-1-2?utm_source=github&utm_medium=new-grad-list) | Corinne, UT | $37,400–$62,400/yr | Jan 28 |
 | **True Anomaly** | [Electrical Engineer I- III (eGSE)](https://spacejobs.now/jobs/true-anomaly/electrical-engineer-i-iii-egse?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $90,000–$110,000/yr | Jan 21 |
 | **Rocket Lab** | [Vehicle Integration Engineer I](https://spacejobs.now/jobs/rocket-lab/vehicle-integration-engineer-i?utm_source=github&utm_medium=new-grad-list) | Middle River, MD | $103,950–$109,000/yr | Dec 12 |
 | **Stoke Space** | [Engine Test Engineer (Level 1 - Early Career)](https://spacejobs.now/jobs/stoke-space/engine-test-engineer-level-1-early-career?utm_source=github&utm_medium=new-grad-list) | Moses Lake, Washington |  | Nov 13 |

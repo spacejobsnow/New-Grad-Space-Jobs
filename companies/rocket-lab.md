@@ -1,11 +1,11 @@
 ---
 title: "Rocket Lab new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "28 open entry-level Rocket Lab roles in the US (RF, communications and payloads; Systems, integration and test; Quality and mission assurance), updated daily."
+description: "29 open entry-level Rocket Lab roles in the US (Systems, integration and test; RF, communications and payloads; Quality and mission assurance), updated daily."
 ---
 
 # Rocket Lab new grad and entry-level jobs
 
-**28 open in the United States. Updated 8 Dec 2026.**
+**29 open in the United States. Updated 9 Dec 2026.**
 
 Every Rocket Lab role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from Rocket Lab's own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/rocket-lab?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Every Rocket Lab role whose posting asks for no prior experience, names new or r
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Rocket Lab** | [Flight Software Engineer I](https://spacejobs.now/jobs/rocket-lab/flight-software-engineer-i?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $81,000–$112,000/yr | Dec 8 |
 | **Rocket Lab** | [Quality Inspector I](https://spacejobs.now/jobs/rocket-lab/quality-inspector-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $22–$27/hr | Dec 8 |
 | **Rocket Lab** | [Avionics Test Engineer I](https://spacejobs.now/jobs/rocket-lab/avionics-test-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $68,000–$93,500/yr | Dec 7 |
 | **Rocket Lab** | [Material Planner I](https://spacejobs.now/jobs/rocket-lab/material-planner-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $60,000–$74,000/yr | Dec 2 |

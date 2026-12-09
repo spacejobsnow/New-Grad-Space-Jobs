@@ -1,11 +1,11 @@
 ---
 title: "Entry-level space and aerospace jobs in Mississippi (new grad 2026 and 2027)"
-description: "7 open entry-level space jobs in Mississippi (Relativity Space, Lockheed Martin and more), updated daily."
+description: "8 open entry-level space jobs in Mississippi (Relativity Space, Lockheed Martin and more), updated daily."
 ---
 
 # Entry-level space and aerospace jobs in Mississippi (new grad 2026 and 2027)
 
-**7 open at 2 companies, most at Relativity Space, Lockheed Martin. Updated 8 Dec 2026.**
+**8 open at 2 companies, most at Relativity Space, Lockheed Martin. Updated 9 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/mississippi?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Relativity Space** | [Infrastructure Engineer I](https://spacejobs.now/jobs/relativity-space/infrastructure-engineer-i?utm_source=github&utm_medium=new-grad-list) | Mississippi | $90,000–$136,000/yr | Dec 8 |
 | **Relativity Space** | [Logistics Specialist I](https://spacejobs.now/jobs/relativity-space/logistics-specialist-i?utm_source=github&utm_medium=new-grad-list) | Mississippi | $19.18–$28.76/hr | Dec 7 |
 | **Lockheed Martin** | [Production Planner/Scheduler - Level 1](https://spacejobs.now/jobs/lockheed-martin/production-planner-scheduler-level-1?utm_source=github&utm_medium=new-grad-list) | MS and 1 more | $49,500–$91,900/yr | Nov 14 |
 | **Relativity Space** | [Apprentice Propulsion Test Technician](https://spacejobs.now/jobs/relativity-space/apprentice-propulsion-test-technician?utm_source=github&utm_medium=new-grad-list) | Mississippi | $23.27–$34.90/hr | Sep 23 |
