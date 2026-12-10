@@ -1,11 +1,11 @@
 ---
 title: "NASA Jet Propulsion Laboratory (JPL) new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "7 open entry-level NASA Jet Propulsion Laboratory (JPL) roles in the US (Avionics and electrical; Flight software and GNC; Systems, integration and test), updated daily."
+description: "6 open entry-level NASA Jet Propulsion Laboratory (JPL) roles in the US (Avionics and electrical; Launch and mission operations; RF, communications and payloads), updated daily."
 ---
 
 # NASA Jet Propulsion Laboratory (JPL) new grad and entry-level jobs
 
-**7 open in the United States. Updated 9 Dec 2026.**
+**6 open in the United States. Updated 10 Dec 2026.**
 
 Every NASA Jet Propulsion Laboratory (JPL) role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from NASA Jet Propulsion Laboratory (JPL)'s own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/jpl?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,7 +13,6 @@ Every NASA Jet Propulsion Laboratory (JPL) role whose posting asks for no prior 
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **NASA Jet Propulsion Laboratory (JPL)** | [Embedded Software Engineer I](https://spacejobs.now/jobs/jpl/embedded-software-engineer-i?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $96,616–$117,104/yr | Dec 2 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Robotics Systems Engineer I: Rover Planner](https://spacejobs.now/jobs/jpl/robotics-systems-engineer-i-rover-planner?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $102,232–$123,136/yr | Dec 1 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electromagnetic Engineer I](https://spacejobs.now/jobs/jpl/electromagnetic-engineer-i?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $97,656–$114,192/yr | Nov 18 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electronics Engineer I (Advanced Electronics Systems and Technologies / 345C)](https://spacejobs.now/jobs/jpl/electronics-engineer-i-advanced-electronics-systems-and-technologies-345c?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $97,656–$114,192/yr | Nov 5 |

@@ -1,11 +1,11 @@
 ---
 title: "Entry-level software and it jobs at space companies (new grad 2026 and 2027)"
-description: "78 open entry-level software and it roles at space companies in the US (SpaceX, Relativity Space, Lockheed Martin, True Anomaly and more), updated daily."
+description: "78 open entry-level software and it roles at space companies in the US (SpaceX, Relativity Space, True Anomaly, Lockheed Martin and more), updated daily."
 ---
 
 # Entry-level software and it jobs at space companies (new grad 2026 and 2027)
 
-**78 open in the United States at 15 companies, most at SpaceX, Relativity Space, Lockheed Martin, True Anomaly, Iridium. Updated 9 Dec 2026.**
+**78 open in the United States at 15 companies, most at SpaceX, Relativity Space, True Anomaly, Lockheed Martin, Iridium. Updated 10 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/ground-software?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,13 +13,13 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **SpaceX** | [AI Software Engineer (Starship Launch Engineering)](https://spacejobs.now/jobs/spacex/ai-software-engineer-starship-launch-engineering?utm_source=github&utm_medium=new-grad-list) | Starbase, TX |  | Dec 9 |
 | **SpaceX** | [Operations Engineer (Starship)](https://spacejobs.now/jobs/spacex/operations-engineer-starship?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX and 2 more |  | Dec 8 |
 | **CACI** | [Early Career NASA Spacecraft Data Services Web Software Developer](https://spacejobs.now/jobs/caci/early-career-nasa-spacecraft-data-services-web-software-developer?utm_source=github&utm_medium=new-grad-list) | Houston, TX | $63,800–$127,500/yr | Dec 7 |
 | **National Radio Astronomy Observatory** | [Helpdesk Technician I](https://spacejobs.now/jobs/national-radio-astronomy-observatory/helpdesk-technician-i?utm_source=github&utm_medium=new-grad-list) | Green Bank, WV | $22.76–$26.55/hr | Dec 4 |
 | **Relativity Space** | [Software Engineer I](https://spacejobs.now/jobs/relativity-space/software-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $115,000–$173,000/yr | Dec 3 |
-| **Lockheed Martin** | [Software Engineer - Early Career](https://spacejobs.now/jobs/lockheed-martin/software-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | Herndon, VA and 4 more | $67,000–$140,000/yr | Dec 3 |
-| **Lockheed Martin** | [Software Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/software-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | King of Prussia, PA and 2 more | $75,400–$140,000/yr | Dec 1 |
-| **Lockheed Martin** | [Systems Engineer-IT Asc - Level 1](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-it-asc-level-1?utm_source=github&utm_medium=new-grad-list) | King of Prussia, PA | $65,500–$121,700/yr | Dec 1 |
+| **Lockheed Martin** | [Software Engineer - Early Career](https://spacejobs.now/jobs/lockheed-martin/software-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | Huntsville, AL and 1 more | $67,000–$140,000/yr | Dec 3 |
+| **Lockheed Martin** | [Software Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/software-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Highlands Ranch, CO and 1 more | $75,400–$140,000/yr | Dec 1 |
 | **SpaceX** | [Infrastructure Engineer (Starlink)](https://spacejobs.now/jobs/spacex/infrastructure-engineer-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA and 2 more | $135,000–$175,000/yr | Nov 30 |
 | **United Launch Alliance** | [Systems Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/systems-engineer-1?utm_source=github&utm_medium=new-grad-list) | Centennial, CO and 1 more | $67,895–$113,159/yr | Nov 25 |
 | **Omitron** | [Junior Software Engineer (C++/Python)](https://spacejobs.now/jobs/omitron/junior-software-engineer-c-python?utm_source=github&utm_medium=new-grad-list) | Albuquerque, NM |  | Nov 25 |

@@ -1,8 +1,51 @@
 {
  "source": "SpaceJobs.Now (https://spacejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "jobs": [
+  {
+   "company": "SpaceX",
+   "title": "AI Software Engineer (Starship Launch Engineering)",
+   "location": "Starbase, TX",
+   "in_us": true,
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "ground-software",
+   "posted": "2026-12-09",
+   "url": "https://spacejobs.now/jobs/spacex/ai-software-engineer-starship-launch-engineering?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Relativity Space",
+   "title": "Manufacturing Engineer I, Integrated Components",
+   "location": "Long Beach, California",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$90,000\u2013$136,000/yr",
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-12-09",
+   "url": "https://spacejobs.now/jobs/relativity-space/manufacturing-engineer-i-integrated-components?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Quantum Space",
+   "title": "Propulsion Engineer I",
+   "location": "Rockville, MD and 1 more",
+   "in_us": true,
+   "states": [
+    "MD",
+    "CA"
+   ],
+   "pay": "$80,000\u2013$120,000/yr",
+   "term": null,
+   "field": "propulsion",
+   "posted": "2026-12-09",
+   "url": "https://spacejobs.now/jobs/quantum-space/propulsion-engineer-i?utm_source=github&utm_medium=new-grad-list"
+  },
   {
    "company": "Peraton",
    "title": "Jr./Entry-Level Integration & Test Systems Engineer - Space Programs",
@@ -30,6 +73,62 @@
    "field": "systems-test",
    "posted": "2026-12-09",
    "url": "https://spacejobs.now/jobs/spacex/falcon-operations-specialist-multiple-shifts?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Engineer Electrical Level 2/3 - Avionics Hardware Test - Northern Virginia",
+   "location": "Dulles, VA",
+   "in_us": true,
+   "states": [
+    "VA"
+   ],
+   "pay": "$91,800\u2013$137,600/yr",
+   "term": null,
+   "field": "avionics-electrical",
+   "posted": "2026-12-09",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/engineer-electrical-level-2-3-avionics-hardware-test-northern-virginia?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Firefly Aerospace",
+   "title": "Mechanical Engineer I",
+   "location": "Cedar Park, TX",
+   "in_us": true,
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "mechanical-structures",
+   "posted": "2026-12-09",
+   "url": "https://spacejobs.now/jobs/firefly-aerospace/mechanical-engineer-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Amazon Leo",
+   "title": "Integration Specialist Lab Engineer I, Final Integration",
+   "location": "Kirkland, Washington",
+   "in_us": true,
+   "states": [
+    "WA"
+   ],
+   "pay": "$39.47\u2013$69.09/hr",
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-12-09",
+   "url": "https://spacejobs.now/jobs/amazon-leo/integration-specialist-lab-engineer-i-final-integration?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Amazon Leo",
+   "title": "Junior ASIC Design Verification Engineer",
+   "location": "San Diego, California",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$122,600\u2013$170,000/yr",
+   "term": null,
+   "field": "avionics-electrical",
+   "posted": "2026-12-09",
+   "url": "https://spacejobs.now/jobs/amazon-leo/junior-asic-design-verification-engineer?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Voyager Technologies",
@@ -187,6 +286,20 @@
    "field": "quality-safety",
    "posted": "2026-12-08",
    "url": "https://spacejobs.now/jobs/rocket-lab/quality-inspector-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "2027 Non-Destructive Testing Engineer \u2013 Level 1 or Level 2 - Magna UT",
+   "location": "Magna, UT",
+   "in_us": true,
+   "states": [
+    "UT"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "quality-safety",
+   "posted": "2026-12-08",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/2027-non-destructive-testing-engineer-level-1-or-level-2-magna-ut?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Firefly Aerospace",
@@ -601,13 +714,11 @@
   {
    "company": "Lockheed Martin",
    "title": "Software Engineer - Early Career",
-   "location": "Herndon, VA and 4 more",
+   "location": "Huntsville, AL and 1 more",
    "in_us": true,
    "states": [
-    "VA",
     "AL",
-    "CO",
-    "PA"
+    "CO"
    ],
    "pay": "$67,000\u2013$140,000/yr",
    "term": null,
@@ -869,20 +980,6 @@
    "url": "https://spacejobs.now/jobs/us-space-force/maintenance-mechanic-motor-vehicle-operator-leader?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "NASA Jet Propulsion Laboratory (JPL)",
-   "title": "Embedded Software Engineer I",
-   "location": "Pasadena, CA",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$96,616\u2013$117,104/yr",
-   "term": null,
-   "field": "gnc-flight-software",
-   "posted": "2026-12-02",
-   "url": "https://spacejobs.now/jobs/jpl/embedded-software-engineer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "L3Harris",
    "title": "Associate, Integration / Test Engineer 1",
    "location": "Colorado Springs, CO",
@@ -939,36 +1036,6 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-associate-early-career?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Software Engineer Asc - Early Career",
-   "location": "King of Prussia, PA and 2 more",
-   "in_us": true,
-   "states": [
-    "PA",
-    "VA",
-    "CO"
-   ],
-   "pay": "$75,400\u2013$140,000/yr",
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-12-01",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/software-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Systems Engineer-IT Asc - Level 1",
-   "location": "King of Prussia, PA",
-   "in_us": true,
-   "states": [
-    "PA"
-   ],
-   "pay": "$65,500\u2013$121,700/yr",
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-12-01",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineer-it-asc-level-1?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Frontgrade Technologies",
    "title": "Quality Engineer II",
    "location": "Carlsbad, CA",
@@ -981,6 +1048,21 @@
    "field": "quality-safety",
    "posted": "2026-12-01",
    "url": "https://spacejobs.now/jobs/frontgrade/quality-engineer-ii?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Software Engineer Asc - Early Career",
+   "location": "Highlands Ranch, CO and 1 more",
+   "in_us": true,
+   "states": [
+    "CO",
+    "PA"
+   ],
+   "pay": "$75,400\u2013$140,000/yr",
+   "term": null,
+   "field": "ground-software",
+   "posted": "2026-12-01",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/software-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Rocket Lab",
@@ -1655,20 +1737,6 @@
    "url": "https://spacejobs.now/jobs/jpl/electromagnetic-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Firefly Aerospace",
-   "title": "Mechanical Engineer I",
-   "location": "Cedar Park, TX",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-11-18",
-   "url": "https://spacejobs.now/jobs/firefly-aerospace/mechanical-engineer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "SpaceX",
    "title": "Software Engineer (Starship)",
    "location": "Bastrop, TX and 2 more",
@@ -2143,18 +2211,6 @@
    "url": "https://spacejobs.now/jobs/ast-spacemobile/technician-i-3rd-shift-20703-mli?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "SES",
-   "title": "Junior Financial Controller, MeoSphere",
-   "location": "Betzdorf, Luxembourg",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "business-programs",
-   "posted": "2026-11-10",
-   "url": "https://spacejobs.now/jobs/ses/junior-financial-controller-meosphere?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Amazon Leo",
    "title": "IT Application Engineer I, Amazon Leo, ALM365",
    "location": "Bellevue, Washington",
@@ -2475,20 +2531,6 @@
    "field": "ground-software",
    "posted": "2026-11-04",
    "url": "https://spacejobs.now/jobs/spacex/site-reliability-engineer-application-software?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "BAE Systems Space & Mission Systems",
-   "title": "Engineer I \u2013 ESTE Systems Engineer",
-   "location": "Boulder, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$64,926\u2013$110,374/yr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-11-04",
-   "url": "https://spacejobs.now/jobs/bae-systems-space/engineer-i-este-systems-engineer?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
@@ -2876,6 +2918,34 @@
    "field": "quality-safety",
    "posted": "2026-10-30",
    "url": "https://spacejobs.now/jobs/united-launch-alliance/contamination-control-engineer-1?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Cowboy Space",
+   "title": "Fluids Engineer - Early Career",
+   "location": "Kent, Washington",
+   "in_us": true,
+   "states": [
+    "WA"
+   ],
+   "pay": "$116,000\u2013$148,500/yr",
+   "term": null,
+   "field": "mechanical-structures",
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/cowboy-space/fluids-engineer-early-career?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Cowboy Space",
+   "title": "TCA Mechanical Design Engineer Level 1",
+   "location": "Kent, Washington",
+   "in_us": true,
+   "states": [
+    "WA"
+   ],
+   "pay": "$116,000\u2013$148,500/yr",
+   "term": null,
+   "field": "mechanical-structures",
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/cowboy-space/tca-mechanical-design-engineer-level-1?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Northrop Grumman",
@@ -3729,20 +3799,6 @@
    "url": "https://spacejobs.now/jobs/spacex/fpga-engineer-starshield?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Frontgrade Technologies",
-   "title": "Assembler I (Aerospace & Defense)",
-   "location": "York, PA",
-   "in_us": true,
-   "states": [
-    "PA"
-   ],
-   "pay": "$17\u2013$20/hr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-10-14",
-   "url": "https://spacejobs.now/jobs/frontgrade/assembler-i-aerospace-defense?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Rocket Lab",
    "title": "Integration & Test Engineer I",
    "location": "Long Beach, CA",
@@ -4045,20 +4101,6 @@
    "url": "https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-1?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Relativity Space",
-   "title": "Propulsion Engineer I, Integrated Design",
-   "location": "Long Beach, California",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$90,000\u2013$136,000/yr",
-   "term": null,
-   "field": "propulsion",
-   "posted": "2026-09-30",
-   "url": "https://spacejobs.now/jobs/relativity-space/propulsion-engineer-i-integrated-design?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Foundational",
    "title": "Apprentice Technician",
    "location": "London, United Kingdom",
@@ -4125,20 +4167,6 @@
    "field": "ground-software",
    "posted": "2026-09-26",
    "url": "https://spacejobs.now/jobs/spacex/software-engineer-manufacturing-infrastructure?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Amazon Leo",
-   "title": "Junior ASIC Design Verification Engineer",
-   "location": "San Diego, California",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$122,600\u2013$170,000/yr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-09-25",
-   "url": "https://spacejobs.now/jobs/amazon-leo/junior-asic-design-verification-engineer?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
@@ -4233,20 +4261,6 @@
    "url": "https://spacejobs.now/jobs/relativity-space/materials-processes-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Cowboy Space",
-   "title": "TCA Mechanical Design Engineer Level 1",
-   "location": "Kent, Washington",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$116,000\u2013$148,500/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-09-21",
-   "url": "https://spacejobs.now/jobs/cowboy-space/tca-mechanical-design-engineer-level-1?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "SpaceX",
    "title": "Software Engineer (Controls Software)",
    "location": "Starbase, TX",
@@ -4273,20 +4287,6 @@
    "field": "ground-software",
    "posted": "2026-09-15",
    "url": "https://spacejobs.now/jobs/spacex/software-engineer-internal-applications?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Cowboy Space",
-   "title": "Fluids Engineer - Early Career",
-   "location": "Kent, Washington",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$116,000\u2013$148,500/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-09-15",
-   "url": "https://spacejobs.now/jobs/cowboy-space/fluids-engineer-early-career?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Rocket Lab",
@@ -4400,20 +4400,6 @@
    "field": "quality-safety",
    "posted": "2026-09-09",
    "url": "https://spacejobs.now/jobs/frontgrade/supervisor-quality-assurance?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Katalyst Space Technologies",
-   "title": "Robotics Software Engineer",
-   "location": "Broomfield, Colorado",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$105,000\u2013$150,000/yr",
-   "term": null,
-   "field": "gnc-flight-software",
-   "posted": "2026-09-08",
-   "url": "https://spacejobs.now/jobs/katalyst-space/robotics-software-engineer?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
@@ -5140,6 +5126,20 @@
    "field": "manufacturing",
    "posted": "2026-08-03",
    "url": "https://spacejobs.now/jobs/relativity-space/manufacturing-engineer-i-paint-and-tps?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Relativity Space",
+   "title": "Propulsion Engineer I, Combustion Devices",
+   "location": "Long Beach, California",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$90,000\u2013$136,000/yr",
+   "term": null,
+   "field": "propulsion",
+   "posted": "2026-08-03",
+   "url": "https://spacejobs.now/jobs/relativity-space/propulsion-engineer-i-combustion-devices?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",

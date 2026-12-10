@@ -1,6 +1,6 @@
 # New grad space jobs in Europe, Canada and Asia-Pacific
 
-28 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 9 Dec 2026.
+27 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 10 Dec 2026.
 
 [Back to the United States list](README.md)
 
@@ -12,7 +12,6 @@
 | **Amazon Leo** | [Quality Assurance Engineer I](https://spacejobs.now/jobs/amazon-leo/quality-assurance-engineer-i?utm_source=github&utm_medium=new-grad-list) | Bengaluru, IND, India |  | Nov 16 |
 | **Isar Aerospace** | [(Junior) People Operations Specialist (m/f/d)](https://spacejobs.now/jobs/isar-aerospace/junior-people-operations-specialist-m-f-d?utm_source=github&utm_medium=new-grad-list) | Parsdorf, Bavaria, Germany |  | Nov 13 |
 | **OHB** | [Junior Plant Operator AFP (m/f/d)](https://spacejobs.now/jobs/ohb/junior-plant-operator-afp-m-f-d?utm_source=github&utm_medium=new-grad-list) | Augsburg, Germany |  | Nov 12 |
-| **SES** | [Junior Financial Controller, MeoSphere](https://spacejobs.now/jobs/ses/junior-financial-controller-meosphere?utm_source=github&utm_medium=new-grad-list) | Betzdorf, Luxembourg |  | Nov 10 |
 | **German Aerospace Center (DLR)** | [Duales Studium Embedded Systems - Fachrichtung Aerospace Engineering (w/m/d)](https://spacejobs.now/jobs/dlr/duales-studium-embedded-systems-fachrichtung-aerospace-engineering-w-m-d?utm_source=github&utm_medium=new-grad-list) | Braunschweig, Germany |  | Nov 6 |
 | **SES** | [Junior Analyst, Security Operations](https://spacejobs.now/jobs/ses/junior-analyst-security-operations?utm_source=github&utm_medium=new-grad-list) | Bucharest, Romania |  | Nov 6 |
 | **Thales Alenia Space** | [Junior Navigation System and Solution Architect](https://spacejobs.now/jobs/thales-alenia-space/junior-navigation-system-and-solution-architect?utm_source=github&utm_medium=new-grad-list) | Roma, Italy |  | Oct 30 |
