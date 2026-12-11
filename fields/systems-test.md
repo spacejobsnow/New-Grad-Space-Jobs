@@ -1,11 +1,11 @@
 ---
 title: "Entry-level systems, integration and test jobs at space companies (new grad 2026 and 2027)"
-description: "41 open entry-level systems, integration and test roles at space companies in the US (SpaceX, Lockheed Martin, Rocket Lab, United Launch Alliance and more), updated daily."
+description: "44 open entry-level systems, integration and test roles at space companies in the US (SpaceX, Lockheed Martin, United Launch Alliance, Rocket Lab and more), updated daily."
 ---
 
 # Entry-level systems, integration and test jobs at space companies (new grad 2026 and 2027)
 
-**41 open in the United States at 17 companies, most at SpaceX, Lockheed Martin, Rocket Lab, United Launch Alliance, Frontgrade Technologies. Updated 10 Dec 2026.**
+**44 open in the United States at 17 companies, most at SpaceX, Lockheed Martin, United Launch Alliance, Rocket Lab, L3Harris. Updated 11 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/systems-test?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **United Launch Alliance** | [Dynamic Environments Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/dynamic-environments-engineer-1?utm_source=github&utm_medium=new-grad-list) | Centennial, CO | $70,952–$118,253/yr | Dec 11 |
+| **L3Harris** | [Scientist, Systems Engineer 1](https://spacejobs.now/jobs/l3harris/scientist-systems-engineer-1?utm_source=github&utm_medium=new-grad-list) | Colorado Springs, CO | $133,000–$247,000/yr | Dec 10 |
 | **Peraton** | [Jr./Entry-Level Integration & Test Systems Engineer - Space Programs](https://spacejobs.now/jobs/peraton/jr-entry-level-integration-test-systems-engineer-space-programs?utm_source=github&utm_medium=new-grad-list) | Wallops Island, VA | $51,000–$82,000/yr | Dec 9 |
 | **SpaceX** | [Falcon Operations Specialist - Multiple Shifts](https://spacejobs.now/jobs/spacex/falcon-operations-specialist-multiple-shifts?utm_source=github&utm_medium=new-grad-list) | Vandenberg AFB, CA | $33.00–$41.75/hr | Dec 9 |
 | **Viasat** | [Systems Integration Engineer - Antenna Systems, Early Career](https://spacejobs.now/jobs/viasat/systems-integration-engineer-antenna-systems-early-career?utm_source=github&utm_medium=new-grad-list) | Duluth, GA | $77,000–$122,000/yr | Dec 8 |
@@ -24,6 +26,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Lockheed Martin** | [Strategic Operations Research Analyst Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/strategic-operations-research-analyst-associate-early-career?utm_source=github&utm_medium=new-grad-list) | Huntsville, AL | $58,200–$108,200/yr | Dec 3 |
 | **Frontgrade Technologies** | [Test Engineer II](https://spacejobs.now/jobs/frontgrade/test-engineer-ii?utm_source=github&utm_medium=new-grad-list) | Hauppauge, NY | $91,093–$113,866/yr | Dec 2 |
 | **L3Harris** | [Associate, Integration / Test Engineer 1](https://spacejobs.now/jobs/l3harris/associate-integration-test-engineer-1?utm_source=github&utm_medium=new-grad-list) | Colorado Springs, CO |  | Dec 2 |
+| **Lockheed Martin** | [Systems Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-associate-early-career?utm_source=github&utm_medium=new-grad-list) | Sunnyvale, CA | $72,800–$135,200/yr | Dec 1 |
 | **Rocket Lab** | [HITL Engineer I](https://spacejobs.now/jobs/rocket-lab/hitl-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $82,400–$113,300/yr | Nov 30 |
 | **United Launch Alliance** | [Systems Test Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-1?utm_source=github&utm_medium=new-grad-list) | Pueblo, CO | $64,740–$107,900/yr | Nov 25 |
 | **United Launch Alliance** | [Electrical Test Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/electrical-test-engineer-1?utm_source=github&utm_medium=new-grad-list) | Decatur, AL | $61,657–$102,762/yr | Nov 21 |

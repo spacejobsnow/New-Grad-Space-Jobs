@@ -1,11 +1,11 @@
 ---
 title: "United Launch Alliance new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "19 open entry-level United Launch Alliance roles in the US (Systems, integration and test; Mechanical, structures and thermal; Avionics and electrical), updated daily."
+description: "20 open entry-level United Launch Alliance roles in the US (Systems, integration and test; Mechanical, structures and thermal; Avionics and electrical), updated daily."
 ---
 
 # United Launch Alliance new grad and entry-level jobs
 
-**19 open in the United States. Updated 10 Dec 2026.**
+**20 open in the United States. Updated 11 Dec 2026.**
 
 Every United Launch Alliance role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from United Launch Alliance's own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/united-launch-alliance?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Every United Launch Alliance role whose posting asks for no prior experience, na
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **United Launch Alliance** | [Dynamic Environments Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/dynamic-environments-engineer-1?utm_source=github&utm_medium=new-grad-list) | Centennial, CO | $70,952–$118,253/yr | Dec 11 |
 | **United Launch Alliance** | [Electronics Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/electronics-engineer-1?utm_source=github&utm_medium=new-grad-list) | Centennial, CO | $67,895–$113,159/yr | Dec 8 |
 | **United Launch Alliance** | [Mechanical Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/mechanical-engineer-1?utm_source=github&utm_medium=new-grad-list) | Decatur, AL and 1 more |  | Dec 5 |
 | **United Launch Alliance** | [Launch Vehicle Electrical Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/launch-vehicle-electrical-engineer-1?utm_source=github&utm_medium=new-grad-list) | Decatur, AL |  | Dec 5 |

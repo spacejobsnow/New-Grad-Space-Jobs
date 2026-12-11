@@ -1,6 +1,6 @@
 # New grad space jobs in Europe, Canada and Asia-Pacific
 
-27 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 10 Dec 2026.
+26 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 11 Dec 2026.
 
 [Back to the United States list](README.md)
 
@@ -20,7 +20,6 @@
 | **Thales Alenia Space** | [Concepteur Electronique RF Junior - F/H](https://spacejobs.now/jobs/thales-alenia-space/concepteur-electronique-rf-junior-f-h?utm_source=github&utm_medium=new-grad-list) | Toulouse, Haute-Garonne, France |  | Oct 24 |
 | **Thales Alenia Space** | [Concepteur Electronique Numérique Junior - F/H](https://spacejobs.now/jobs/thales-alenia-space/concepteur-electronique-numerique-junior-f-h?utm_source=github&utm_medium=new-grad-list) | Toulouse, Haute-Garonne, France |  | Oct 22 |
 | **OHB** | [Ausbildung Industriemechaniker*in (m/w/d) ab 2027 in unserer Technologiewerkstatt](https://spacejobs.now/jobs/ohb/ausbildung-industriemechaniker-in-m-w-d-ab-2027-in-unserer-technologiewerkstatt?utm_source=github&utm_medium=new-grad-list) | Augsburg, Germany |  | Oct 15 |
-| **ISISPACE** | [RF Engineer - Junior/Medior](https://spacejobs.now/jobs/isispace/rf-engineer-junior-medior?utm_source=github&utm_medium=new-grad-list) | Delft, Netherlands |  | Oct 14 |
 | **Rocket Lab** | [Junior Manufacturing Engineer](https://spacejobs.now/jobs/rocket-lab/junior-manufacturing-engineer?utm_source=github&utm_medium=new-grad-list) | Auckland, New Zealand |  | Oct 14 |
 | **Rocket Lab** | [Junior Radio Frequency Engineer - Test](https://spacejobs.now/jobs/rocket-lab/junior-radio-frequency-engineer-test?utm_source=github&utm_medium=new-grad-list) | Auckland, New Zealand |  | Oct 8 |
 | **Foundational** | [Apprentice Technician](https://spacejobs.now/jobs/foundational/apprentice-technician?utm_source=github&utm_medium=new-grad-list) | London, United Kingdom |  | Sep 30 |
