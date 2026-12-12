@@ -5,7 +5,7 @@ description: "47 open entry-level mechanical, structures and thermal roles at sp
 
 # Entry-level mechanical, structures and thermal jobs at space companies (new grad 2026 and 2027)
 
-**47 open in the United States at 11 companies, most at Relativity Space, SpaceX, Firefly Aerospace, United Launch Alliance, Cowboy Space. Updated 11 Dec 2026.**
+**47 open in the United States at 11 companies, most at Relativity Space, SpaceX, Firefly Aerospace, United Launch Alliance, Quantum Space. Updated 12 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/mechanical-structures?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

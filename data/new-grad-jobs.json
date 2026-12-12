@@ -1,8 +1,92 @@
 {
  "source": "SpaceJobs.Now (https://spacejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "jobs": [
+  {
+   "company": "Rocket Lab",
+   "title": "Production Operator I-III, Night Shift (D)",
+   "location": "Albuquerque, NM",
+   "in_us": true,
+   "states": [
+    "NM"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-12-12",
+   "url": "https://spacejobs.now/jobs/rocket-lab/production-operator-i-iii-night-shift-d?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Rocket Lab",
+   "title": "Production Operator I-III, Night Shift (C)",
+   "location": "Albuquerque, NM",
+   "in_us": true,
+   "states": [
+    "NM"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-12-12",
+   "url": "https://spacejobs.now/jobs/rocket-lab/production-operator-i-iii-night-shift-c?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "SpaceX",
+   "title": "New Graduate Software Engineer (Starshield)",
+   "location": "Hawthorne, CA",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$125,000\u2013$160,000/yr",
+   "term": null,
+   "field": "gnc-flight-software",
+   "posted": "2026-12-11",
+   "url": "https://spacejobs.now/jobs/spacex/new-graduate-software-engineer-starshield?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Rocket Lab",
+   "title": "Production Technician I-III",
+   "location": "Albuquerque, NM",
+   "in_us": true,
+   "states": [
+    "NM"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-12-11",
+   "url": "https://spacejobs.now/jobs/rocket-lab/production-technician-i-iii?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Rocket Lab",
+   "title": "Composite Technician I-III",
+   "location": "Albuquerque, NM",
+   "in_us": true,
+   "states": [
+    "NM"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-12-11",
+   "url": "https://spacejobs.now/jobs/rocket-lab/composite-technician-i-iii?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Relativity Space",
+   "title": "Welder I",
+   "location": "Cape Canaveral, Florida",
+   "in_us": true,
+   "states": [
+    "FL"
+   ],
+   "pay": "$25.58\u2013$38.37/hr",
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-12-11",
+   "url": "https://spacejobs.now/jobs/relativity-space/welder-i?utm_source=github&utm_medium=new-grad-list"
+  },
   {
    "company": "United Launch Alliance",
    "title": "Dynamic Environments Engineer 1",
@@ -286,20 +370,6 @@
    "field": "ground-software",
    "posted": "2026-12-08",
    "url": "https://spacejobs.now/jobs/spacex/operations-engineer-starship?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "BAE Systems Space & Mission Systems",
-   "title": "Engineer I - Mission Systems Integration",
-   "location": "Broomfield, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$64,926\u2013$110,374/yr",
-   "term": null,
-   "field": "launch-mission-ops",
-   "posted": "2026-12-08",
-   "url": "https://spacejobs.now/jobs/bae-systems-space/engineer-i-mission-systems-integration?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Relativity Space",
@@ -610,35 +680,6 @@
    "url": "https://spacejobs.now/jobs/voyager/energetics-technician-i-1st-shift?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "US Space Force",
-   "title": "Heavy Mobile Equipment Mechanic",
-   "location": "Vandenberg AFB, CA",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$70,812\u2013$82,499/yr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-12-04",
-   "url": "https://spacejobs.now/jobs/us-space-force/heavy-mobile-equipment-mechanic?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "US Space Force",
-   "title": "Utility Systems Repairer-Operator",
-   "location": "Aurora, CO and 1 more",
-   "in_us": true,
-   "states": [
-    "CO",
-    "AK"
-   ],
-   "pay": "$70,979\u2013$105,269/yr",
-   "term": null,
-   "field": "supply-chain-facilities",
-   "posted": "2026-12-04",
-   "url": "https://spacejobs.now/jobs/us-space-force/utility-systems-repairer-operator?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "National Radio Astronomy Observatory",
    "title": "Technician I-IV, Cryogenics",
    "location": "NM",
@@ -694,6 +735,35 @@
    "field": "ground-software",
    "posted": "2026-12-04",
    "url": "https://spacejobs.now/jobs/national-radio-astronomy-observatory/helpdesk-technician-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "US Space Force",
+   "title": "Heavy Mobile Equipment Mechanic",
+   "location": "Vandenberg AFB, CA",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$70,812\u2013$82,499/yr",
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-12-04",
+   "url": "https://spacejobs.now/jobs/us-space-force/heavy-mobile-equipment-mechanic?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "US Space Force",
+   "title": "Utility Systems Repairer-Operator",
+   "location": "Aurora, CO and 1 more",
+   "in_us": true,
+   "states": [
+    "CO",
+    "AK"
+   ],
+   "pay": "$70,979\u2013$105,269/yr",
+   "term": null,
+   "field": "supply-chain-facilities",
+   "posted": "2026-12-04",
+   "url": "https://spacejobs.now/jobs/us-space-force/utility-systems-repairer-operator?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Firefly Aerospace",
@@ -2571,20 +2641,6 @@
    "url": "https://spacejobs.now/jobs/jpl/power-systems-engineer-i-345a?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Amazon Leo",
-   "title": "Junior Design Verification Engineer",
-   "location": "Austin, Texas",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": "$131,800\u2013$185,000/yr",
-   "term": null,
-   "field": "avionics-electrical",
-   "posted": "2026-11-05",
-   "url": "https://spacejobs.now/jobs/amazon-leo/junior-design-verification-engineer?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "SpaceX",
    "title": "Site Reliability Engineer (Application Software)",
    "location": "Hawthorne, CA",
@@ -3054,34 +3110,6 @@
    "field": "ground-software",
    "posted": "2026-10-29",
    "url": "https://spacejobs.now/jobs/northwood-space/software-engineer-early-career-platform?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Logistics Specialist I - Transportation",
-   "location": "Cape Canaveral, Florida",
-   "in_us": true,
-   "states": [
-    "FL"
-   ],
-   "pay": "$19.18\u2013$28.76/hr",
-   "term": null,
-   "field": "supply-chain-facilities",
-   "posted": "2026-10-29",
-   "url": "https://spacejobs.now/jobs/relativity-space/logistics-specialist-i-transportation?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Logistics Specialist I - Inventory",
-   "location": "Cape Canaveral, Florida",
-   "in_us": true,
-   "states": [
-    "FL"
-   ],
-   "pay": "$19.18\u2013$28.76/hr",
-   "term": null,
-   "field": "supply-chain-facilities",
-   "posted": "2026-10-29",
-   "url": "https://spacejobs.now/jobs/relativity-space/logistics-specialist-i-inventory?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Firefly Aerospace",
@@ -5553,20 +5581,6 @@
    "field": "gnc-flight-software",
    "posted": "2026-06-26",
    "url": "https://spacejobs.now/jobs/spacex/software-engineer-starshield?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "MMA Design",
-   "title": "Electro-Mechanical Technician I",
-   "location": "Broomfield, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$43,000\u2013$75,000/yr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-06-25",
-   "url": "https://spacejobs.now/jobs/mma-design/electro-mechanical-technician-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Relativity Space",

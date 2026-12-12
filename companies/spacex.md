@@ -1,11 +1,11 @@
 ---
 title: "SpaceX new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "121 open entry-level SpaceX roles in the US (Software and IT; Flight software and GNC; Mechanical, structures and thermal), updated daily."
+description: "122 open entry-level SpaceX roles in the US (Software and IT; Flight software and GNC; Mechanical, structures and thermal), updated daily."
 ---
 
 # SpaceX new grad and entry-level jobs
 
-**121 open in the United States. Updated 11 Dec 2026.**
+**122 open in the United States. Updated 12 Dec 2026.**
 
 Every SpaceX role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from SpaceX's own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/spacex?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Every SpaceX role whose posting asks for no prior experience, names new or recen
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **SpaceX** | [New Graduate Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/new-graduate-software-engineer-starshield?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Dec 11 |
 | **SpaceX** | [Software Engineer, C++ - Top Secret Clearance](https://spacejobs.now/jobs/spacex/software-engineer-c-top-secret-clearance?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Dec 10 |
 | **SpaceX** | [AI Software Engineer (Starship Launch Engineering)](https://spacejobs.now/jobs/spacex/ai-software-engineer-starship-launch-engineering?utm_source=github&utm_medium=new-grad-list) | Starbase, TX |  | Dec 9 |
 | **SpaceX** | [Falcon Operations Specialist - Multiple Shifts](https://spacejobs.now/jobs/spacex/falcon-operations-specialist-multiple-shifts?utm_source=github&utm_medium=new-grad-list) | Vandenberg AFB, CA | $33.00–$41.75/hr | Dec 9 |

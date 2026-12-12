@@ -1,11 +1,11 @@
 ---
 title: "BAE Systems Space & Mission Systems new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "8 open entry-level BAE Systems Space & Mission Systems roles in the US (Launch and mission operations; Systems, integration and test; Manufacturing), updated daily."
+description: "7 open entry-level BAE Systems Space & Mission Systems roles in the US (Manufacturing; Systems, integration and test; Launch and mission operations), updated daily."
 ---
 
 # BAE Systems Space & Mission Systems new grad and entry-level jobs
 
-**8 open in the United States. Updated 11 Dec 2026.**
+**7 open in the United States. Updated 12 Dec 2026.**
 
 Every BAE Systems Space & Mission Systems role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from BAE Systems Space & Mission Systems's own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/bae-systems-space?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -14,7 +14,6 @@ Every BAE Systems Space & Mission Systems role whose posting asks for no prior e
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
 | **BAE Systems Space & Mission Systems** | [Engineer I - Software Quality Assurance](https://spacejobs.now/jobs/bae-systems-space/engineer-i-software-quality-assurance?utm_source=github&utm_medium=new-grad-list) | Broomfield, CO | $64,926–$110,374/yr | Dec 8 |
-| **BAE Systems Space & Mission Systems** | [Engineer I - Mission Systems Integration](https://spacejobs.now/jobs/bae-systems-space/engineer-i-mission-systems-integration?utm_source=github&utm_medium=new-grad-list) | Broomfield, CO | $64,926–$110,374/yr | Dec 8 |
 | **BAE Systems Space & Mission Systems** | [Systems Engineer I](https://spacejobs.now/jobs/bae-systems-space/systems-engineer-i?utm_source=github&utm_medium=new-grad-list) | Broomfield, CO | $64,926–$110,374/yr | Dec 8 |
 | **BAE Systems Space & Mission Systems** | [Technical Specialist I - Mechanical & Machining](https://spacejobs.now/jobs/bae-systems-space/technical-specialist-i-mechanical-machining?utm_source=github&utm_medium=new-grad-list) | Boulder, CO | $66,017–$105,628/yr | Dec 2 |
 | **BAE Systems Space & Mission Systems** | [Entry Level SPY Radar Technician](https://spacejobs.now/jobs/bae-systems-space/entry-level-spy-radar-technician?utm_source=github&utm_medium=new-grad-list) | Wallops Island, VA |  | Nov 17 |

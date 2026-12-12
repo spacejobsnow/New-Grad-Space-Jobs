@@ -1,11 +1,11 @@
 ---
 title: "Entry-level manufacturing jobs at space companies (new grad 2026 and 2027)"
-description: "66 open entry-level manufacturing roles at space companies in the US (Relativity Space, SpaceX, AST SpaceMobile, Firefly Aerospace and more), updated daily."
+description: "70 open entry-level manufacturing roles at space companies in the US (Relativity Space, SpaceX, Rocket Lab, AST SpaceMobile and more), updated daily."
 ---
 
 # Entry-level manufacturing jobs at space companies (new grad 2026 and 2027)
 
-**66 open in the United States at 19 companies, most at Relativity Space, SpaceX, AST SpaceMobile, Firefly Aerospace, Rocket Lab. Updated 11 Dec 2026.**
+**70 open in the United States at 18 companies, most at Relativity Space, SpaceX, Rocket Lab, AST SpaceMobile, Firefly Aerospace. Updated 12 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/manufacturing?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,14 +13,19 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Rocket Lab** | [Production Operator I-III, Night Shift (D)](https://spacejobs.now/jobs/rocket-lab/production-operator-i-iii-night-shift-d?utm_source=github&utm_medium=new-grad-list) | Albuquerque, NM |  | Dec 12 |
+| **Rocket Lab** | [Production Operator I-III, Night Shift (C)](https://spacejobs.now/jobs/rocket-lab/production-operator-i-iii-night-shift-c?utm_source=github&utm_medium=new-grad-list) | Albuquerque, NM |  | Dec 12 |
+| **Rocket Lab** | [Production Technician I-III](https://spacejobs.now/jobs/rocket-lab/production-technician-i-iii?utm_source=github&utm_medium=new-grad-list) | Albuquerque, NM |  | Dec 11 |
+| **Rocket Lab** | [Composite Technician I-III](https://spacejobs.now/jobs/rocket-lab/composite-technician-i-iii?utm_source=github&utm_medium=new-grad-list) | Albuquerque, NM |  | Dec 11 |
+| **Relativity Space** | [Welder I](https://spacejobs.now/jobs/relativity-space/welder-i?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, Florida | $25.58–$38.37/hr | Dec 11 |
 | **Relativity Space** | [Fluids Subassemblies Manufacturing Engineer I](https://spacejobs.now/jobs/relativity-space/fluids-subassemblies-manufacturing-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Dec 10 |
 | **Relativity Space** | [Manufacturing Engineer I, Integrated Components](https://spacejobs.now/jobs/relativity-space/manufacturing-engineer-i-integrated-components?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Dec 9 |
 | **Amazon Leo** | [Integration Specialist Lab Engineer I, Final Integration](https://spacejobs.now/jobs/amazon-leo/integration-specialist-lab-engineer-i-final-integration?utm_source=github&utm_medium=new-grad-list) | Kirkland, Washington | $39.47–$69.09/hr | Dec 9 |
 | **Lockheed Martin** | [Missile Mechanic Apprentice](https://spacejobs.now/jobs/lockheed-martin/missile-mechanic-apprentice?utm_source=github&utm_medium=new-grad-list) | Silverdale, WA | $27.07–$43/hr | Dec 7 |
 | **Relativity Space** | [Launch Integration Technician I, Second Shift](https://spacejobs.now/jobs/relativity-space/launch-integration-technician-i-second-shift?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, Florida | $22.80–$34.20/hr | Dec 7 |
 | **Voyager Technologies** | [Energetics Technician I - 1st Shift](https://spacejobs.now/jobs/voyager/energetics-technician-i-1st-shift?utm_source=github&utm_medium=new-grad-list) | Pueblo, CO | $27/hr | Dec 4 |
-| **US Space Force** | [Heavy Mobile Equipment Mechanic](https://spacejobs.now/jobs/us-space-force/heavy-mobile-equipment-mechanic?utm_source=github&utm_medium=new-grad-list) | Vandenberg AFB, CA | $70,812–$82,499/yr | Dec 4 |
 | **National Radio Astronomy Observatory** | [Technician I-IV, Cryogenics](https://spacejobs.now/jobs/national-radio-astronomy-observatory/technician-i-iv-cryogenics?utm_source=github&utm_medium=new-grad-list) | NM | $18.94–$29.00/hr | Dec 4 |
+| **US Space Force** | [Heavy Mobile Equipment Mechanic](https://spacejobs.now/jobs/us-space-force/heavy-mobile-equipment-mechanic?utm_source=github&utm_medium=new-grad-list) | Vandenberg AFB, CA | $70,812–$82,499/yr | Dec 4 |
 | **X-Bow Systems** | [SRM Assembly Engineer I](https://spacejobs.now/jobs/x-bow-systems/srm-assembly-engineer-i?utm_source=github&utm_medium=new-grad-list) | Luling, TX |  | Dec 3 |
 | **Firefly Aerospace** | [Avionics Manufacturing Engineer I](https://spacejobs.now/jobs/firefly-aerospace/avionics-manufacturing-engineer-i?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Dec 3 |
 | **Relativity Space** | [Launch Integration Technician I](https://spacejobs.now/jobs/relativity-space/launch-integration-technician-i?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, Florida | $22.80–$34.20/hr | Dec 2 |
@@ -75,7 +80,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **SpaceX** | [Starlink Production Technician - Entry Level](https://spacejobs.now/jobs/spacex/starlink-production-technician-entry-level?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $22.00–$26.50/hr | Jul 23 |
 | **Vast** | [Tooling Engineer I](https://spacejobs.now/jobs/vast/tooling-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $86,000–$122,000/yr | Jul 22 |
 | **Relativity Space** | [Weld Engineer I](https://spacejobs.now/jobs/relativity-space/weld-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Jul 21 |
-| **MMA Design** | [Electro-Mechanical Technician I](https://spacejobs.now/jobs/mma-design/electro-mechanical-technician-i?utm_source=github&utm_medium=new-grad-list) | Broomfield, CO | $43,000–$75,000/yr | Jun 25 |
 | **AST SpaceMobile** | [Technician I, MLI 1st Shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/technician-i-mli-1st-shift-site-2?utm_source=github&utm_medium=new-grad-list) | Midland, Texas |  | May 7 |
 | **Relativity Space** | [Propulsion Test Technician I](https://spacejobs.now/jobs/relativity-space/propulsion-test-technician-i?utm_source=github&utm_medium=new-grad-list) | Mississippi | $28.27–$42.40/hr | Apr 14 |
 | **Rocket Lab** | [Manufacturing Engineer I](https://spacejobs.now/jobs/rocket-lab/manufacturing-engineer-i?utm_source=github&utm_medium=new-grad-list) | Middle River, MD | $84,550–$108,000/yr | Nov 10 |

@@ -1,11 +1,11 @@
 ---
 title: "Quantum Space new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "5 open entry-level Quantum Space roles in the US (Mechanical, structures and thermal; Launch and mission operations; Propulsion), updated daily."
+description: "5 open entry-level Quantum Space roles in the US (Mechanical, structures and thermal; Launch and mission operations; Flight software and GNC), updated daily."
 ---
 
 # Quantum Space new grad and entry-level jobs
 
-**5 open in the United States. Updated 11 Dec 2026.**
+**5 open in the United States. Updated 12 Dec 2026.**
 
 Every Quantum Space role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from Quantum Space's own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/quantum-space?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

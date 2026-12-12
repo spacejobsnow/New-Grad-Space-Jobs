@@ -1,11 +1,11 @@
 ---
 title: "Northrop Grumman new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "9 open entry-level Northrop Grumman roles in the US (Launch and mission operations; Quality and mission assurance; Systems, integration and test), updated daily."
+description: "9 open entry-level Northrop Grumman roles in the US (Launch and mission operations; Quality and mission assurance; Supply chain and facilities), updated daily."
 ---
 
 # Northrop Grumman new grad and entry-level jobs
 
-**9 open in the United States. Updated 11 Dec 2026.**
+**9 open in the United States. Updated 12 Dec 2026.**
 
 Every Northrop Grumman role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from Northrop Grumman's own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/northrop-grumman?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
