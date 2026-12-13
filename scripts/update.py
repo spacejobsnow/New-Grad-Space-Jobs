@@ -182,6 +182,8 @@ def main():
         "- United States: the table below",
         f"- [Europe, Canada and Asia-Pacific](INTERNATIONAL.md) ({len(abroad)} roles)",
         "- Internships and co-ops have their own list: [Summer2027-Space-Internships](https://github.com/spacejobsnow/Summer2027-Space-Internships)",
+        "- International students and graduates: roles whose posting states no US citizenship requirement, in [Space-Jobs-for-International-Students](https://github.com/spacejobsnow/Space-Jobs-for-International-Students)",
+        "- Roles that name a security clearance, entry-level first: [Cleared-Space-Jobs](https://github.com/spacejobsnow/Cleared-Space-Jobs)",
         "- The same list as data: [data/new-grad-jobs.json](data/new-grad-jobs.json) (CC BY 4.0)",
         "",
         "Many US roles require US citizenship or US person status (export rules); each role's page says so.",
