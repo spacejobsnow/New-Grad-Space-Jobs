@@ -1,6 +1,6 @@
 ---
 title: "Northrop Grumman new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "9 open entry-level Northrop Grumman roles in the US (Launch and mission operations; Quality and mission assurance; Supply chain and facilities), updated daily."
+description: "9 open entry-level Northrop Grumman roles in the US (Launch and mission operations; Quality and mission assurance; Avionics and electrical), updated daily."
 ---
 
 # Northrop Grumman new grad and entry-level jobs

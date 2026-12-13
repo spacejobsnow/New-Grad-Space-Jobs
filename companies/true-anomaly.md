@@ -1,6 +1,6 @@
 ---
 title: "True Anomaly new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "9 open entry-level True Anomaly roles in the US (Flight software and GNC; Software and IT; Avionics and electrical), updated daily."
+description: "9 open entry-level True Anomaly roles in the US (Software and IT; Flight software and GNC; Avionics and electrical), updated daily."
 ---
 
 # True Anomaly new grad and entry-level jobs
