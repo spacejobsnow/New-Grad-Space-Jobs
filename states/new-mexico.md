@@ -1,11 +1,11 @@
 ---
 title: "Entry-level space and aerospace jobs in New Mexico (new grad 2026 and 2027)"
-description: "11 open entry-level space jobs in New Mexico (Rocket Lab, National Radio Astronomy Observatory, Omitron, Space Dynamics Laboratory and more), updated daily."
+description: "9 open entry-level space jobs in New Mexico (Rocket Lab, National Radio Astronomy Observatory, Virgin Galactic, Omitron and more), updated daily."
 ---
 
 # Entry-level space and aerospace jobs in New Mexico (new grad 2026 and 2027)
 
-**11 open at 6 companies, most at Rocket Lab, National Radio Astronomy Observatory, Omitron, Space Dynamics Laboratory, BAE Systems Space & Mission Systems. Updated 13 Dec 2026.**
+**9 open at 6 companies, most at Rocket Lab, National Radio Astronomy Observatory, Virgin Galactic, Omitron, Space Dynamics Laboratory. Updated 14 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/new-mexico?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,8 +13,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **Rocket Lab** | [Production Operator I-III, Night Shift (D)](https://spacejobs.now/jobs/rocket-lab/production-operator-i-iii-night-shift-d?utm_source=github&utm_medium=new-grad-list) | Albuquerque, NM |  | Dec 12 |
-| **Rocket Lab** | [Production Operator I-III, Night Shift (C)](https://spacejobs.now/jobs/rocket-lab/production-operator-i-iii-night-shift-c?utm_source=github&utm_medium=new-grad-list) | Albuquerque, NM |  | Dec 12 |
 | **Rocket Lab** | [Production Technician I-III](https://spacejobs.now/jobs/rocket-lab/production-technician-i-iii?utm_source=github&utm_medium=new-grad-list) | Albuquerque, NM |  | Dec 11 |
 | **Rocket Lab** | [Composite Technician I-III](https://spacejobs.now/jobs/rocket-lab/composite-technician-i-iii?utm_source=github&utm_medium=new-grad-list) | Albuquerque, NM |  | Dec 11 |
 | **National Radio Astronomy Observatory** | [Technician I-IV, Cryogenics](https://spacejobs.now/jobs/national-radio-astronomy-observatory/technician-i-iv-cryogenics?utm_source=github&utm_medium=new-grad-list) | NM | $18.94–$29.00/hr | Dec 4 |

@@ -1,11 +1,11 @@
 ---
 title: "Entry-level manufacturing jobs at space companies (new grad 2026 and 2027)"
-description: "70 open entry-level manufacturing roles at space companies in the US (Relativity Space, SpaceX, Rocket Lab, Firefly Aerospace and more), updated daily."
+description: "68 open entry-level manufacturing roles at space companies in the US (Relativity Space, SpaceX, Firefly Aerospace, AST SpaceMobile and more), updated daily."
 ---
 
 # Entry-level manufacturing jobs at space companies (new grad 2026 and 2027)
 
-**70 open in the United States at 18 companies, most at Relativity Space, SpaceX, Rocket Lab, Firefly Aerospace, AST SpaceMobile. Updated 13 Dec 2026.**
+**68 open in the United States at 18 companies, most at Relativity Space, SpaceX, Firefly Aerospace, AST SpaceMobile, Rocket Lab. Updated 14 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/manufacturing?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,8 +13,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **Rocket Lab** | [Production Operator I-III, Night Shift (D)](https://spacejobs.now/jobs/rocket-lab/production-operator-i-iii-night-shift-d?utm_source=github&utm_medium=new-grad-list) | Albuquerque, NM |  | Dec 12 |
-| **Rocket Lab** | [Production Operator I-III, Night Shift (C)](https://spacejobs.now/jobs/rocket-lab/production-operator-i-iii-night-shift-c?utm_source=github&utm_medium=new-grad-list) | Albuquerque, NM |  | Dec 12 |
 | **Rocket Lab** | [Production Technician I-III](https://spacejobs.now/jobs/rocket-lab/production-technician-i-iii?utm_source=github&utm_medium=new-grad-list) | Albuquerque, NM |  | Dec 11 |
 | **Rocket Lab** | [Composite Technician I-III](https://spacejobs.now/jobs/rocket-lab/composite-technician-i-iii?utm_source=github&utm_medium=new-grad-list) | Albuquerque, NM |  | Dec 11 |
 | **Relativity Space** | [Welder I](https://spacejobs.now/jobs/relativity-space/welder-i?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, Florida | $25.58–$38.37/hr | Dec 11 |

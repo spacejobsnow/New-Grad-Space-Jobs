@@ -1,36 +1,8 @@
 {
  "source": "SpaceJobs.Now (https://spacejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "jobs": [
-  {
-   "company": "Rocket Lab",
-   "title": "Production Operator I-III, Night Shift (D)",
-   "location": "Albuquerque, NM",
-   "in_us": true,
-   "states": [
-    "NM"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-12-12",
-   "url": "https://spacejobs.now/jobs/rocket-lab/production-operator-i-iii-night-shift-d?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Rocket Lab",
-   "title": "Production Operator I-III, Night Shift (C)",
-   "location": "Albuquerque, NM",
-   "in_us": true,
-   "states": [
-    "NM"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-12-12",
-   "url": "https://spacejobs.now/jobs/rocket-lab/production-operator-i-iii-night-shift-c?utm_source=github&utm_medium=new-grad-list"
-  },
   {
    "company": "SpaceX",
    "title": "New Graduate Software Engineer (Starshield)",
@@ -556,20 +528,6 @@
   },
   {
    "company": "Northrop Grumman",
-   "title": "Systems Engineer - Flight Operations/Flight Controller Level 1/2",
-   "location": "Burlington, MA",
-   "in_us": true,
-   "states": [
-    "MA"
-   ],
-   "pay": "$85,500\u2013$128,500/yr",
-   "term": null,
-   "field": "launch-mission-ops",
-   "posted": "2026-12-07",
-   "url": "https://spacejobs.now/jobs/northrop-grumman/systems-engineer-flight-operations-flight-controller-level-1-2?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Northrop Grumman",
    "title": "2026 Supplier Quality Engineer - Level 1 or Level 2 - Promontory UT",
    "location": "Corinne, UT",
    "in_us": true,
@@ -581,6 +539,20 @@
    "field": "quality-safety",
    "posted": "2026-12-07",
    "url": "https://spacejobs.now/jobs/northrop-grumman/2026-supplier-quality-engineer-level-1-or-level-2-promontory-ut?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Systems Engineer - Flight Operations/Flight Controller Level 1/2",
+   "location": "Burlington, MA",
+   "in_us": true,
+   "states": [
+    "MA"
+   ],
+   "pay": "$85,500\u2013$128,500/yr",
+   "term": null,
+   "field": "launch-mission-ops",
+   "posted": "2026-12-07",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/systems-engineer-flight-operations-flight-controller-level-1-2?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "United Launch Alliance",
@@ -695,20 +667,6 @@
   },
   {
    "company": "United Launch Alliance",
-   "title": "Human Spaceflight Integration Systems Engineer 1",
-   "location": "Centennial, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$67,895\u2013$113,159/yr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-12-04",
-   "url": "https://spacejobs.now/jobs/united-launch-alliance/human-spaceflight-integration-systems-engineer-1?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "United Launch Alliance",
    "title": "Strength Analyst 1 - Vulcan Development",
    "location": "Decatur, AL and 1 more",
    "in_us": true,
@@ -721,6 +679,20 @@
    "field": "mechanical-structures",
    "posted": "2026-12-04",
    "url": "https://spacejobs.now/jobs/united-launch-alliance/strength-analyst-1-vulcan-development?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "United Launch Alliance",
+   "title": "Human Spaceflight Integration Systems Engineer 1",
+   "location": "Centennial, CO",
+   "in_us": true,
+   "states": [
+    "CO"
+   ],
+   "pay": "$67,895\u2013$113,159/yr",
+   "term": null,
+   "field": "systems-test",
+   "posted": "2026-12-04",
+   "url": "https://spacejobs.now/jobs/united-launch-alliance/human-spaceflight-integration-systems-engineer-1?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "National Radio Astronomy Observatory",
@@ -922,6 +894,20 @@
   },
   {
    "company": "Firefly Aerospace",
+   "title": "Avionics Manufacturing Engineer I",
+   "location": "Cedar Park, TX",
+   "in_us": true,
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-12-03",
+   "url": "https://spacejobs.now/jobs/firefly-aerospace/avionics-manufacturing-engineer-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Firefly Aerospace",
    "title": "Fluid Systems Engineer I / II (Alpha)",
    "location": "Cedar Park, TX",
    "in_us": true,
@@ -947,20 +933,6 @@
    "field": "mechanical-structures",
    "posted": "2026-12-03",
    "url": "https://spacejobs.now/jobs/firefly-aerospace/fluid-systems-engineer-i-ii-eclipse?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Firefly Aerospace",
-   "title": "Avionics Manufacturing Engineer I",
-   "location": "Cedar Park, TX",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-12-03",
-   "url": "https://spacejobs.now/jobs/firefly-aerospace/avionics-manufacturing-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Relativity Space",
@@ -1428,20 +1400,6 @@
   },
   {
    "company": "United Launch Alliance",
-   "title": "Systems Test Engineer 1",
-   "location": "Pueblo, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$64,740\u2013$107,900/yr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-11-25",
-   "url": "https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-1?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "United Launch Alliance",
    "title": "Manufacturing Engineer 1",
    "location": "Pueblo, CO",
    "in_us": true,
@@ -1453,6 +1411,20 @@
    "field": "manufacturing",
    "posted": "2026-11-25",
    "url": "https://spacejobs.now/jobs/united-launch-alliance/manufacturing-engineer-1?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "United Launch Alliance",
+   "title": "Systems Test Engineer 1",
+   "location": "Pueblo, CO",
+   "in_us": true,
+   "states": [
+    "CO"
+   ],
+   "pay": "$64,740\u2013$107,900/yr",
+   "term": null,
+   "field": "systems-test",
+   "posted": "2026-11-25",
+   "url": "https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-1?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Space Dynamics Laboratory",
@@ -1945,20 +1917,6 @@
   },
   {
    "company": "United Launch Alliance",
-   "title": "Trajectory Engineer 1",
-   "location": "Centennial, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$70,952\u2013$118,253/yr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-11-17",
-   "url": "https://spacejobs.now/jobs/united-launch-alliance/trajectory-engineer-1?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "United Launch Alliance",
    "title": "Structural Engineer 1",
    "location": "Centennial, CO",
    "in_us": true,
@@ -1970,6 +1928,20 @@
    "field": "mechanical-structures",
    "posted": "2026-11-17",
    "url": "https://spacejobs.now/jobs/united-launch-alliance/structural-engineer-1?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "United Launch Alliance",
+   "title": "Trajectory Engineer 1",
+   "location": "Centennial, CO",
+   "in_us": true,
+   "states": [
+    "CO"
+   ],
+   "pay": "$70,952\u2013$118,253/yr",
+   "term": null,
+   "field": "systems-test",
+   "posted": "2026-11-17",
+   "url": "https://spacejobs.now/jobs/united-launch-alliance/trajectory-engineer-1?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Virgin Galactic",
@@ -2473,6 +2445,18 @@
    "field": "mechanical-structures",
    "posted": "2026-11-06",
    "url": "https://spacejobs.now/jobs/relativity-space/vehicle-structures-engineer-i-heat-shield?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "German Aerospace Center (DLR)",
+   "title": "Studentische T\u00e4tigkeit - Konstruktion, Betrieb und Auswertung eines Crawford Strand Burners Designs",
+   "location": "Trauen, Germany",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "term": null,
+   "field": "propulsion",
+   "posted": "2026-11-06",
+   "url": "https://spacejobs.now/jobs/dlr/studentische-tatigkeit-konstruktion-betrieb-und-auswertung-eines-crawford-strand-burners?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "German Aerospace Center (DLR)",
@@ -2986,20 +2970,6 @@
   },
   {
    "company": "United Launch Alliance",
-   "title": "Systems Test Engineer 1 (3x12 Fri-Sun Day Shift)",
-   "location": "Decatur, AL",
-   "in_us": true,
-   "states": [
-    "AL"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-1-3x12-fri-sun-day-shift?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "United Launch Alliance",
    "title": "Weld Engineer 1",
    "location": "Decatur, AL",
    "in_us": true,
@@ -3011,6 +2981,20 @@
    "field": "mechanical-structures",
    "posted": "2026-10-30",
    "url": "https://spacejobs.now/jobs/united-launch-alliance/weld-engineer-1?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "United Launch Alliance",
+   "title": "Systems Test Engineer 1 (3x12 Fri-Sun Day Shift)",
+   "location": "Decatur, AL",
+   "in_us": true,
+   "states": [
+    "AL"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "systems-test",
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-1-3x12-fri-sun-day-shift?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "United Launch Alliance",
@@ -3113,20 +3097,6 @@
   },
   {
    "company": "Firefly Aerospace",
-   "title": "Launch Vehicle Mechanisms Engineer I",
-   "location": "Cedar Park, TX",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-10-29",
-   "url": "https://spacejobs.now/jobs/firefly-aerospace/launch-vehicle-mechanisms-engineer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Firefly Aerospace",
    "title": "AFP Operator I",
    "location": "Briggs, TX",
    "in_us": true,
@@ -3138,6 +3108,20 @@
    "field": "manufacturing",
    "posted": "2026-10-29",
    "url": "https://spacejobs.now/jobs/firefly-aerospace/afp-operator-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Firefly Aerospace",
+   "title": "Launch Vehicle Mechanisms Engineer I",
+   "location": "Cedar Park, TX",
+   "in_us": true,
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "mechanical-structures",
+   "posted": "2026-10-29",
+   "url": "https://spacejobs.now/jobs/firefly-aerospace/launch-vehicle-mechanisms-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Rocket Lab",
@@ -3710,6 +3694,20 @@
    "field": "avionics-electrical",
    "posted": "2026-10-19",
    "url": "https://spacejobs.now/jobs/jpl/power-electronics-engineer-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "L3Harris",
+   "title": "Specialist, Systems Engineer 1 1",
+   "location": "North Amityville, NY",
+   "in_us": true,
+   "states": [
+    "NY"
+   ],
+   "pay": "$92,500\u2013$171,500/yr",
+   "term": null,
+   "field": "quality-safety",
+   "posted": "2026-10-19",
+   "url": "https://spacejobs.now/jobs/l3harris/specialist-systems-engineer-1-1?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",

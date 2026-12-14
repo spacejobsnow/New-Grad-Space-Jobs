@@ -1,11 +1,11 @@
 ---
 title: "Entry-level quality and mission assurance jobs at space companies (new grad 2026 and 2027)"
-description: "22 open entry-level quality and mission assurance roles at space companies in the US (Relativity Space, Rocket Lab, Northrop Grumman, Frontgrade Technologies and more), updated daily."
+description: "23 open entry-level quality and mission assurance roles at space companies in the US (Relativity Space, Rocket Lab, AST SpaceMobile, Northrop Grumman and more), updated daily."
 ---
 
 # Entry-level quality and mission assurance jobs at space companies (new grad 2026 and 2027)
 
-**22 open in the United States at 9 companies, most at Relativity Space, Rocket Lab, Northrop Grumman, Frontgrade Technologies, United Launch Alliance. Updated 13 Dec 2026.**
+**23 open in the United States at 10 companies, most at Relativity Space, Rocket Lab, AST SpaceMobile, Northrop Grumman, United Launch Alliance. Updated 14 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/quality-safety?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -32,6 +32,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **AST SpaceMobile** | [NDT Technician I, 1st Shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/ndt-technician-i-1st-shift-site-2?utm_source=github&utm_medium=new-grad-list) | Midland, Texas |  | Nov 2 |
 | **United Launch Alliance** | [Contamination Control Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/contamination-control-engineer-1?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL and 1 more |  | Oct 30 |
 | **Relativity Space** | [Build Reliability Engineer I](https://spacejobs.now/jobs/relativity-space/build-reliability-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Oct 27 |
+| **L3Harris** | [Specialist, Systems Engineer 1 1](https://spacejobs.now/jobs/l3harris/specialist-systems-engineer-1-1?utm_source=github&utm_medium=new-grad-list) | North Amityville, NY | $92,500–$171,500/yr | Oct 19 |
 | **Frontgrade Technologies** | [Supervisor Quality Assurance](https://spacejobs.now/jobs/frontgrade/supervisor-quality-assurance?utm_source=github&utm_medium=new-grad-list) | Plainview, NY | $81,504–$99,882/yr | Sep 9 |
 | **SpaceX** | [NDE Inspector Trainee (Starship) - Temporary](https://spacejobs.now/jobs/spacex/nde-inspector-trainee-starship-temporary?utm_source=github&utm_medium=new-grad-list) | Starbase, TX |  | Aug 20 |
 | **Relativity Space** | [Quality Inspector Technical Specialist I](https://spacejobs.now/jobs/relativity-space/quality-inspector-technical-specialist-i?utm_source=github&utm_medium=new-grad-list) | Mississippi | $31.20–$46.80/hr | Jul 20 |
