@@ -1,11 +1,11 @@
 ---
 title: "Entry-level mechanical, structures and thermal jobs at space companies (new grad 2026 and 2027)"
-description: "47 open entry-level mechanical, structures and thermal roles at space companies in the US (Relativity Space, SpaceX, Firefly Aerospace, United Launch Alliance and more), updated daily."
+description: "48 open entry-level mechanical, structures and thermal roles at space companies in the US (Relativity Space, SpaceX, Firefly Aerospace, United Launch Alliance and more), updated daily."
 ---
 
 # Entry-level mechanical, structures and thermal jobs at space companies (new grad 2026 and 2027)
 
-**47 open in the United States at 11 companies, most at Relativity Space, SpaceX, Firefly Aerospace, United Launch Alliance, Virgin Galactic. Updated 16 Dec 2026.**
+**48 open in the United States at 13 companies, most at Relativity Space, SpaceX, Firefly Aerospace, United Launch Alliance, Astranis. Updated 16 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/mechanical-structures?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,9 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **E-Space** | [Junior Mechanical Designer](https://spacejobs.now/jobs/e-space/junior-mechanical-designer?utm_source=github&utm_medium=new-grad-list) | Arlington, TX |  | Dec 15 |
+| **CACI** | [Junior Opto-Mechanical Engineer](https://spacejobs.now/jobs/caci/junior-opto-mechanical-engineer?utm_source=github&utm_medium=new-grad-list) | Danbury, CT | $61,100–$149,200/yr | Dec 14 |
+| **Lockheed Martin** | [Mechanical Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Englewood, CO | $65,500–$121,700/yr | Dec 8 |
 | **Relativity Space** | [Infrastructure Engineer I](https://spacejobs.now/jobs/relativity-space/infrastructure-engineer-i?utm_source=github&utm_medium=new-grad-list) | Mississippi | $90,000–$136,000/yr | Dec 8 |
 | **SpaceX** | [New Graduate Engineer, Chemical & Materials - '26/'27 (Starlink/Starmind)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-chemical-materials-26-27-starlink-starmind?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX |  | Dec 7 |
 | **United Launch Alliance** | [Mechanical Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/mechanical-engineer-1?utm_source=github&utm_medium=new-grad-list) | Decatur, AL and 1 more |  | Dec 5 |
@@ -21,7 +24,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Firefly Aerospace** | [Fluid Systems Engineer I/II (Spacecraft)](https://spacejobs.now/jobs/firefly-aerospace/fluid-systems-engineer-i-ii-spacecraft?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Dec 4 |
 | **Firefly Aerospace** | [Fluid Systems Engineer I / II (Alpha)](https://spacejobs.now/jobs/firefly-aerospace/fluid-systems-engineer-i-ii-alpha?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Dec 3 |
 | **Firefly Aerospace** | [Fluid Systems Engineer I/II (Eclipse)](https://spacejobs.now/jobs/firefly-aerospace/fluid-systems-engineer-i-ii-eclipse?utm_source=github&utm_medium=new-grad-list) | Briggs, TX |  | Dec 3 |
-| **Lockheed Martin** | [Materials Engineer Asc -Entry Level](https://spacejobs.now/jobs/lockheed-martin/materials-engineer-asc-entry-level?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $65,500–$121,700/yr | Dec 1 |
 | **Millennium Space Systems** | [Spacecraft Thermal Engineer (Early Career)](https://spacejobs.now/jobs/millennium-space-systems/spacecraft-thermal-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | El Segundo, CA | $63,000–$113,000/yr | Nov 30 |
 | **Relativity Space** | [New Grad 2027 - Thermal Engineer I](https://spacejobs.now/jobs/relativity-space/new-grad-2027-thermal-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Nov 24 |
 | **Relativity Space** | [New Grad 2027 - Aerodynamics Engineer I](https://spacejobs.now/jobs/relativity-space/new-grad-2027-aerodynamics-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Nov 24 |
@@ -47,7 +49,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Firefly Aerospace** | [Fluids GSE Design Engineer I](https://spacejobs.now/jobs/firefly-aerospace/fluids-gse-design-engineer-i?utm_source=github&utm_medium=new-grad-list) | Briggs, TX |  | Oct 28 |
 | **Firefly Aerospace** | [Structures Engineer I (Spacecraft)](https://spacejobs.now/jobs/firefly-aerospace/structures-engineer-i-spacecraft?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Oct 23 |
 | **SpaceX** | [New Graduate Engineer, Infrastructure](https://spacejobs.now/jobs/spacex/new-graduate-engineer-infrastructure?utm_source=github&utm_medium=new-grad-list) | Starbase, TX |  | Oct 16 |
-| **Relativity Space** | [Vehicle Mechanisms Engineer I](https://spacejobs.now/jobs/relativity-space/vehicle-mechanisms-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Oct 15 |
 | **Rocket Lab** | [Spacecraft Thermal Engineer I](https://spacejobs.now/jobs/rocket-lab/spacecraft-thermal-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $82,400–$123,600/yr | Sep 29 |
 | **Rocket Lab** | [Spacecraft Structural Engineer I](https://spacejobs.now/jobs/rocket-lab/spacecraft-structural-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $82,400–$113,300/yr | Sep 28 |
 | **Relativity Space** | [Materials & Processes Engineer I](https://spacejobs.now/jobs/relativity-space/materials-processes-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Sep 22 |

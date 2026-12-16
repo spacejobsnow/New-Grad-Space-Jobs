@@ -1,11 +1,11 @@
 ---
 title: "SpaceX new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "122 open entry-level SpaceX roles in the US (Software and IT; Flight software and GNC; Mechanical, structures and thermal), updated daily."
+description: "120 open entry-level SpaceX roles in the US (Software and IT; Flight software and GNC; Avionics and electrical), updated daily."
 ---
 
 # SpaceX new grad and entry-level jobs
 
-**122 open in the United States. Updated 16 Dec 2026.**
+**120 open in the United States. Updated 16 Dec 2026.**
 
 Every SpaceX role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from SpaceX's own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/spacex?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -52,7 +52,6 @@ Every SpaceX role whose posting asks for no prior experience, names new or recen
 | **SpaceX** | [AI Software Engineer (Vehicle Engineering)](https://spacejobs.now/jobs/spacex/ai-software-engineer-vehicle-engineering?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Oct 23 |
 | **SpaceX** | [Jr. Sous Chef (Sushi)](https://spacejobs.now/jobs/spacex/jr-sous-chef-sushi?utm_source=github&utm_medium=new-grad-list) | Starbase, TX |  | Oct 20 |
 | **SpaceX** | [New Graduate Engineer, Electrical (Starshield)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-electrical-starshield?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $115,000–$140,000/yr | Oct 19 |
-| **SpaceX** | [Application Software Engineer, Flight Software](https://spacejobs.now/jobs/spacex/application-software-engineer-flight-software?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Oct 18 |
 | **SpaceX** | [New Graduate Engineer, Infrastructure](https://spacejobs.now/jobs/spacex/new-graduate-engineer-infrastructure?utm_source=github&utm_medium=new-grad-list) | Starbase, TX |  | Oct 16 |
 | **SpaceX** | [Full Stack Software Engineer, Launch Software](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-launch-software?utm_source=github&utm_medium=new-grad-list) | Starbase, TX and 1 more |  | Oct 15 |
 | **SpaceX** | [FPGA Engineer (Starshield)](https://spacejobs.now/jobs/spacex/fpga-engineer-starshield?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Oct 14 |
@@ -75,7 +74,6 @@ Every SpaceX role whose posting asks for no prior experience, names new or recen
 | **SpaceX** | [Full Stack Software Engineer, Flight Software](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-flight-software?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL |  | Sep 5 |
 | **SpaceX** | [New Graduate Engineer, Starship Components](https://spacejobs.now/jobs/spacex/new-graduate-engineer-starship-components?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $100,000–$130,000/yr | Sep 3 |
 | **SpaceX** | [Site Reliability Engineer, Platform Infrastructure](https://spacejobs.now/jobs/spacex/site-reliability-engineer-platform-infrastructure?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX |  | Sep 3 |
-| **SpaceX** | [Full Stack Engineer, Flight Software](https://spacejobs.now/jobs/spacex/full-stack-engineer-flight-software?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Sep 1 |
 | **SpaceX** | [Software Engineer, HITL - Top Secret Clearance](https://spacejobs.now/jobs/spacex/software-engineer-hitl-top-secret-clearance?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Aug 31 |
 | **SpaceX** | [Full Stack Engineer, Employee Experience](https://spacejobs.now/jobs/spacex/full-stack-engineer-employee-experience?utm_source=github&utm_medium=new-grad-list) | Palo Alto, CA | $135,000–$160,000/yr | Aug 30 |
 | **SpaceX** | [Software Engineer, Application Software](https://spacejobs.now/jobs/spacex/software-engineer-application-software?utm_source=github&utm_medium=new-grad-list) | Memphis, TN and 1 more |  | Aug 30 |

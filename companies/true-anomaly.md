@@ -1,6 +1,6 @@
 ---
 title: "True Anomaly new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "9 open entry-level True Anomaly roles in the US (Software and IT; Flight software and GNC; Avionics and electrical), updated daily."
+description: "9 open entry-level True Anomaly roles in the US (Flight software and GNC; Software and IT; Avionics and electrical), updated daily."
 ---
 
 # True Anomaly new grad and entry-level jobs
@@ -13,7 +13,7 @@ Every True Anomaly role whose posting asks for no prior experience, names new or
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **True Anomaly** | [Content Producer, Social](https://spacejobs.now/jobs/true-anomaly/content-producer-social?utm_source=github&utm_medium=new-grad-list) | Denver, CO | $65,000–$120,000/yr | Nov 14 |
+| **True Anomaly** | [Content Creator, Social](https://spacejobs.now/jobs/true-anomaly/content-creator-social?utm_source=github&utm_medium=new-grad-list) | Denver, CO | $65,000–$120,000/yr | Nov 14 |
 | **True Anomaly** | [Harness Engineer I](https://spacejobs.now/jobs/true-anomaly/harness-engineer-i?utm_source=github&utm_medium=new-grad-list) | Denver, CO and 1 more | $75,000–$110,000/yr | Oct 27 |
 | **True Anomaly** | [Mission Security Administrator II](https://spacejobs.now/jobs/true-anomaly/mission-security-administrator-ii?utm_source=github&utm_medium=new-grad-list) | Denver, CO and 1 more | $85,000–$120,000/yr | Oct 20 |
 | **True Anomaly** | [Machine Learning Engineer (II-III), Space Edge Deployment](https://spacejobs.now/jobs/true-anomaly/machine-learning-engineer-ii-iii-space-edge-deployment?utm_source=github&utm_medium=new-grad-list) | Denver, CO and 2 more | $125,000–$220,000/yr | Sep 9 |

@@ -1,15 +1,21 @@
 # New grad space jobs in Europe, Canada and Asia-Pacific
 
-27 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 16 Dec 2026.
+32 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 16 Dec 2026.
 
 [Back to the United States list](README.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **European Space Agency (ESA)** | [Czech National Graduate Trainee in Advanced Materials and Process Engineering](https://spacejobs.now/jobs/esa/czech-national-graduate-trainee-in-advanced-materials-and-process-engineering?utm_source=github&utm_medium=new-grad-list) | Noordwijk, Netherlands |  | Dec 15 |
+| **European Space Agency (ESA)** | [Czech National Graduate Trainee in FDIR System Engineering](https://spacejobs.now/jobs/esa/czech-national-graduate-trainee-in-fdir-system-engineering?utm_source=github&utm_medium=new-grad-list) | Noordwijk, Netherlands |  | Dec 15 |
+| **European Space Agency (ESA)** | [Czech National Graduate Trainee in AI-Assisted Flight Software Development](https://spacejobs.now/jobs/esa/czech-national-graduate-trainee-in-ai-assisted-flight-software-development?utm_source=github&utm_medium=new-grad-list) | Noordwijk, Netherlands |  | Dec 15 |
+| **Isar Aerospace** | [(Junior) Manufacturing Engineer, Global Operations(m/f/d)](https://spacejobs.now/jobs/isar-aerospace/junior-manufacturing-engineer-global-operations-m-f-d?utm_source=github&utm_medium=new-grad-list) | Parsdorf, Bavaria, Germany |  | Dec 8 |
+| **Amazon Leo** | [Quality Assurance Engineer I](https://spacejobs.now/jobs/amazon-leo/quality-assurance-engineer-i?utm_source=github&utm_medium=new-grad-list) | Bengaluru, IND, India |  | Dec 8 |
 | **Xona Space Systems** | [Junior GNSS Specialist](https://spacejobs.now/jobs/xona-space/junior-gnss-specialist?utm_source=github&utm_medium=new-grad-list) | Montreal, Canada |  | Dec 4 |
+| **Isar Aerospace** | [( Junior) AIT Engineer, Spectrum AIT (m/f/d)](https://spacejobs.now/jobs/isar-aerospace/junior-ait-engineer-spectrum-ait-m-f-d?utm_source=github&utm_medium=new-grad-list) | Parsdorf, Bavaria, Germany |  | Dec 4 |
+| **Rocket Lab** | [Reaction Wheels Technician I](https://spacejobs.now/jobs/rocket-lab/reaction-wheels-technician-i?utm_source=github&utm_medium=new-grad-list) | Auckland, New Zealand |  | Dec 3 |
 | **Rocket Lab** | [Composite Apprentice](https://spacejobs.now/jobs/rocket-lab/composite-apprentice?utm_source=github&utm_medium=new-grad-list) | Auckland, New Zealand |  | Dec 1 |
 | **Eutelsat** | [Apprenti(e) Technicien(ne) Micro Réseau Téléphonie](https://spacejobs.now/jobs/eutelsat/apprenti-e-technicien-ne-micro-reseau-telephonie?utm_source=github&utm_medium=new-grad-list) | Issy-Les-Moulineaux, France |  | Nov 24 |
-| **Amazon Leo** | [Quality Assurance Engineer I](https://spacejobs.now/jobs/amazon-leo/quality-assurance-engineer-i?utm_source=github&utm_medium=new-grad-list) | Bengaluru, IND, India |  | Nov 16 |
 | **Isar Aerospace** | [(Junior) People Operations Specialist (m/f/d)](https://spacejobs.now/jobs/isar-aerospace/junior-people-operations-specialist-m-f-d?utm_source=github&utm_medium=new-grad-list) | Parsdorf, Bavaria, Germany |  | Nov 13 |
 | **OHB** | [Junior Plant Operator AFP (m/f/d)](https://spacejobs.now/jobs/ohb/junior-plant-operator-afp-m-f-d?utm_source=github&utm_medium=new-grad-list) | Augsburg, Germany |  | Nov 12 |
 | **German Aerospace Center (DLR)** | [Studentische Tätigkeit - Konstruktion, Betrieb und Auswertung eines Crawford Strand Burners Designs](https://spacejobs.now/jobs/dlr/studentische-tatigkeit-konstruktion-betrieb-und-auswertung-eines-crawford-strand-burners?utm_source=github&utm_medium=new-grad-list) | Trauen, Germany |  | Nov 6 |
@@ -19,7 +25,6 @@
 | **Eutelsat** | [Apprenti(e) Financial Planning & Analysis](https://spacejobs.now/jobs/eutelsat/apprenti-e-financial-planning-analysis?utm_source=github&utm_medium=new-grad-list) | Issy-Les-Moulineaux, France |  | Oct 30 |
 | **Eutelsat** | [Service Assurance Engineer](https://spacejobs.now/jobs/eutelsat/service-assurance-engineer?utm_source=github&utm_medium=new-grad-list) | London, United Kingdom |  | Oct 30 |
 | **Thales Alenia Space** | [Concepteur Electronique RF Junior - F/H](https://spacejobs.now/jobs/thales-alenia-space/concepteur-electronique-rf-junior-f-h?utm_source=github&utm_medium=new-grad-list) | Toulouse, Haute-Garonne, France |  | Oct 24 |
-| **Thales Alenia Space** | [Concepteur Electronique Numérique Junior - F/H](https://spacejobs.now/jobs/thales-alenia-space/concepteur-electronique-numerique-junior-f-h?utm_source=github&utm_medium=new-grad-list) | Toulouse, Haute-Garonne, France |  | Oct 22 |
 | **OHB** | [Ausbildung Industriemechaniker*in (m/w/d) ab 2027 in unserer Technologiewerkstatt](https://spacejobs.now/jobs/ohb/ausbildung-industriemechaniker-in-m-w-d-ab-2027-in-unserer-technologiewerkstatt?utm_source=github&utm_medium=new-grad-list) | Augsburg, Germany |  | Oct 15 |
 | **Rocket Lab** | [Junior Manufacturing Engineer](https://spacejobs.now/jobs/rocket-lab/junior-manufacturing-engineer?utm_source=github&utm_medium=new-grad-list) | Auckland, New Zealand |  | Oct 14 |
 | **Rocket Lab** | [Junior Radio Frequency Engineer - Test](https://spacejobs.now/jobs/rocket-lab/junior-radio-frequency-engineer-test?utm_source=github&utm_medium=new-grad-list) | Auckland, New Zealand |  | Oct 8 |
