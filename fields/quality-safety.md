@@ -1,11 +1,11 @@
 ---
 title: "Entry-level quality and mission assurance jobs at space companies (new grad 2026 and 2027)"
-description: "23 open entry-level quality and mission assurance roles at space companies in the US (Relativity Space, Rocket Lab, AST SpaceMobile, Northrop Grumman and more), updated daily."
+description: "23 open entry-level quality and mission assurance roles at space companies in the US (Relativity Space, Rocket Lab, United Launch Alliance, Northrop Grumman and more), updated daily."
 ---
 
 # Entry-level quality and mission assurance jobs at space companies (new grad 2026 and 2027)
 
-**23 open in the United States at 10 companies, most at Relativity Space, Rocket Lab, AST SpaceMobile, Northrop Grumman, United Launch Alliance. Updated 14 Dec 2026.**
+**23 open in the United States at 10 companies, most at Relativity Space, Rocket Lab, United Launch Alliance, Northrop Grumman, Frontgrade Technologies. Updated 16 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/quality-safety?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
