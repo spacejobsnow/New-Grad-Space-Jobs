@@ -1,6 +1,6 @@
 # New grad space jobs in Europe, Canada and Asia-Pacific
 
-32 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 16 Dec 2026.
+33 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 17 Dec 2026.
 
 [Back to the United States list](README.md)
 
@@ -24,6 +24,7 @@
 | **Thales Alenia Space** | [Junior Navigation System and Solution Architect](https://spacejobs.now/jobs/thales-alenia-space/junior-navigation-system-and-solution-architect?utm_source=github&utm_medium=new-grad-list) | Roma, Italy |  | Oct 30 |
 | **Eutelsat** | [Apprenti(e) Financial Planning & Analysis](https://spacejobs.now/jobs/eutelsat/apprenti-e-financial-planning-analysis?utm_source=github&utm_medium=new-grad-list) | Issy-Les-Moulineaux, France |  | Oct 30 |
 | **Eutelsat** | [Service Assurance Engineer](https://spacejobs.now/jobs/eutelsat/service-assurance-engineer?utm_source=github&utm_medium=new-grad-list) | London, United Kingdom |  | Oct 30 |
+| **Isar Aerospace** | [(Junior) PA Engineer (m/f/d)](https://spacejobs.now/jobs/isar-aerospace/junior-pa-engineer-m-f-d?utm_source=github&utm_medium=new-grad-list) | Parsdorf, Bavaria, Germany |  | Oct 29 |
 | **Thales Alenia Space** | [Concepteur Electronique RF Junior - F/H](https://spacejobs.now/jobs/thales-alenia-space/concepteur-electronique-rf-junior-f-h?utm_source=github&utm_medium=new-grad-list) | Toulouse, Haute-Garonne, France |  | Oct 24 |
 | **OHB** | [Ausbildung Industriemechaniker*in (m/w/d) ab 2027 in unserer Technologiewerkstatt](https://spacejobs.now/jobs/ohb/ausbildung-industriemechaniker-in-m-w-d-ab-2027-in-unserer-technologiewerkstatt?utm_source=github&utm_medium=new-grad-list) | Augsburg, Germany |  | Oct 15 |
 | **Rocket Lab** | [Junior Manufacturing Engineer](https://spacejobs.now/jobs/rocket-lab/junior-manufacturing-engineer?utm_source=github&utm_medium=new-grad-list) | Auckland, New Zealand |  | Oct 14 |

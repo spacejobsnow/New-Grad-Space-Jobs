@@ -1,11 +1,11 @@
 ---
 title: "Northrop Grumman new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "10 open entry-level Northrop Grumman roles in the US (Launch and mission operations; Manufacturing; Quality and mission assurance), updated daily."
+description: "11 open entry-level Northrop Grumman roles in the US (Launch and mission operations; Manufacturing; Quality and mission assurance), updated daily."
 ---
 
 # Northrop Grumman new grad and entry-level jobs
 
-**10 open in the United States. Updated 16 Dec 2026.**
+**11 open in the United States. Updated 17 Dec 2026.**
 
 Every Northrop Grumman role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from Northrop Grumman's own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/northrop-grumman?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Every Northrop Grumman role whose posting asks for no prior experience, names ne
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Northrop Grumman** | [Systems Engineer - Level 1 or 2](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-1-or-2?utm_source=github&utm_medium=new-grad-list) | Aurora, CO | $78,500–$118,000/yr | Dec 16 |
 | **Northrop Grumman** | [2027 Production Planner and Scheduler (Level 1 or Level 2)](https://spacejobs.now/jobs/northrop-grumman/2027-production-planner-and-scheduler-level-1-or-level-2?utm_source=github&utm_medium=new-grad-list) | Chandler, AZ | $51,000–$76,500/yr | Dec 10 |
 | **Northrop Grumman** | [Engineer Electrical Level 2/3 - Avionics Hardware Test - Northern Virginia](https://spacejobs.now/jobs/northrop-grumman/engineer-electrical-level-2-3-avionics-hardware-test-northern-virginia?utm_source=github&utm_medium=new-grad-list) | Dulles, VA | $91,800–$137,600/yr | Dec 9 |
 | **Northrop Grumman** | [2027 Non-Destructive Testing Engineer – Level 1 or Level 2 - Magna UT](https://spacejobs.now/jobs/northrop-grumman/2027-non-destructive-testing-engineer-level-1-or-level-2-magna-ut?utm_source=github&utm_medium=new-grad-list) | Magna, UT |  | Dec 8 |
