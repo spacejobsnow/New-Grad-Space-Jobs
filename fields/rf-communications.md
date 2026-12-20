@@ -1,11 +1,11 @@
 ---
 title: "Entry-level rf, communications and payloads jobs at space companies (new grad 2026 and 2027)"
-description: "8 open entry-level rf, communications and payloads roles at space companies in the US (Rocket Lab, NASA Jet Propulsion Laboratory (JPL), Inversion Space and more), updated daily."
+description: "9 open entry-level rf, communications and payloads roles at space companies in the US (Rocket Lab, NASA Jet Propulsion Laboratory (JPL), Inversion Space and more), updated daily."
 ---
 
 # Entry-level rf, communications and payloads jobs at space companies (new grad 2026 and 2027)
 
-**8 open in the United States at 3 companies, most at Rocket Lab, NASA Jet Propulsion Laboratory (JPL), Inversion Space. Updated 19 Dec 2026.**
+**9 open in the United States at 3 companies, most at Rocket Lab, NASA Jet Propulsion Laboratory (JPL), Inversion Space. Updated 20 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/rf-communications?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **NASA Jet Propulsion Laboratory (JPL)** | [Telecommunications Engineer I](https://spacejobs.now/jobs/jpl/telecommunications-engineer-i?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $94,848–$109,408/yr | Dec 17 |
 | **Inversion Space** | [RF Engineer I (Entry-Level)](https://spacejobs.now/jobs/inversion-space/rf-engineer-i-entry-level?utm_source=github&utm_medium=new-grad-list) | Los Angeles, California |  | Dec 15 |
 | **Rocket Lab** | [RF Trainee](https://spacejobs.now/jobs/rocket-lab/rf-trainee?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $28/hr | Dec 1 |
 | **Rocket Lab** | [Radar Phased Array Engineer I](https://spacejobs.now/jobs/rocket-lab/radar-phased-array-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $88,000–$121,000/yr | Nov 27 |

@@ -1,11 +1,11 @@
 ---
 title: "Frontgrade Technologies new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "6 open entry-level Frontgrade Technologies roles in the US (Quality and mission assurance; Systems, integration and test; Manufacturing), updated daily."
+description: "7 open entry-level Frontgrade Technologies roles in the US (Quality and mission assurance; Business and programs; Manufacturing), updated daily."
 ---
 
 # Frontgrade Technologies new grad and entry-level jobs
 
-**6 open in the United States. Updated 19 Dec 2026.**
+**7 open in the United States. Updated 20 Dec 2026.**
 
 Every Frontgrade Technologies role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from Frontgrade Technologies's own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/frontgrade?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Every Frontgrade Technologies role whose posting asks for no prior experience, n
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Frontgrade Technologies** | [Manufacturing Training Specialist II](https://spacejobs.now/jobs/frontgrade/manufacturing-training-specialist-ii?utm_source=github&utm_medium=new-grad-list) | Exeter, NH | $85,000–$105,000/yr | Dec 17 |
 | **Frontgrade Technologies** | [Test Engineer II](https://spacejobs.now/jobs/frontgrade/test-engineer-ii?utm_source=github&utm_medium=new-grad-list) | Hauppauge, NY | $91,093–$113,866/yr | Dec 2 |
 | **Frontgrade Technologies** | [Quality Engineer II](https://spacejobs.now/jobs/frontgrade/quality-engineer-ii?utm_source=github&utm_medium=new-grad-list) | Carlsbad, CA | $87,449–$109,311/yr | Dec 1 |
 | **Frontgrade Technologies** | [Inventory Control Clerk I](https://spacejobs.now/jobs/frontgrade/inventory-control-clerk-i?utm_source=github&utm_medium=new-grad-list) | Carlsbad, CA | $18.45–$22.15/hr | Nov 23 |
