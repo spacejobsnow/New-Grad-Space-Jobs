@@ -1,11 +1,11 @@
 ---
 title: "Entry-level systems, integration and test jobs at space companies (new grad 2026 and 2027)"
-description: "37 open entry-level systems, integration and test roles at space companies in the US (United Launch Alliance, Lockheed Martin, Rocket Lab, Relativity Space and more), updated daily."
+description: "37 open entry-level systems, integration and test roles at space companies in the US (United Launch Alliance, Rocket Lab, Lockheed Martin, Relativity Space and more), updated daily."
 ---
 
 # Entry-level systems, integration and test jobs at space companies (new grad 2026 and 2027)
 
-**37 open in the United States at 18 companies, most at United Launch Alliance, Lockheed Martin, Rocket Lab, Relativity Space, L3Harris. Updated 21 Dec 2026.**
+**37 open in the United States at 18 companies, most at United Launch Alliance, Rocket Lab, Lockheed Martin, Relativity Space, L3Harris. Updated 21 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/systems-test?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

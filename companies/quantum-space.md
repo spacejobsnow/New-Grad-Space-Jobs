@@ -1,6 +1,6 @@
 ---
 title: "Quantum Space new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "5 open entry-level Quantum Space roles in the US (Mechanical, structures and thermal; Flight software and GNC; Launch and mission operations), updated daily."
+description: "5 open entry-level Quantum Space roles in the US (Mechanical, structures and thermal; Propulsion; Launch and mission operations), updated daily."
 ---
 
 # Quantum Space new grad and entry-level jobs

@@ -1,11 +1,11 @@
 ---
 title: "Entry-level supply chain and facilities jobs at space companies (new grad 2026 and 2027)"
-description: "5 open entry-level supply chain and facilities roles at space companies in the US (Northrop Grumman, Lockheed Martin, Frontgrade Technologies, E-Space and more), updated daily."
+description: "5 open entry-level supply chain and facilities roles at space companies in the US (Rocket Lab, Northrop Grumman, Frontgrade Technologies, E-Space and more), updated daily."
 ---
 
 # Entry-level supply chain and facilities jobs at space companies (new grad 2026 and 2027)
 
-**5 open in the United States at 5 companies, most at Northrop Grumman, Lockheed Martin, Frontgrade Technologies, E-Space, Rocket Lab. Updated 21 Dec 2026.**
+**5 open in the United States at 5 companies, most at Rocket Lab, Northrop Grumman, Frontgrade Technologies, E-Space, Lockheed Martin. Updated 21 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/supply-chain-facilities?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
