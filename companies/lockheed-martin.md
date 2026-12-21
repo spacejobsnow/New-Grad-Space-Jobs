@@ -5,7 +5,7 @@ description: "24 open entry-level Lockheed Martin roles in the US (Systems, inte
 
 # Lockheed Martin new grad and entry-level jobs
 
-**24 open in the United States. Updated 20 Dec 2026.**
+**24 open in the United States. Updated 21 Dec 2026.**
 
 Every Lockheed Martin role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from Lockheed Martin's own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/lockheed-martin?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -16,7 +16,7 @@ Every Lockheed Martin role whose posting asks for no prior experience, names new
 | **Lockheed Martin** | [Mechanical Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO and 1 more | $65,500–$121,700/yr | Dec 16 |
 | **Lockheed Martin** | [Component Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/component-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO and 1 more | $65,500–$121,700/yr | Dec 16 |
 | **Lockheed Martin** | [Systems Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO and 1 more | $58,200–$121,700/yr | Dec 16 |
-| **Lockheed Martin** | [Software Engineer - Early Career](https://spacejobs.now/jobs/lockheed-martin/software-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | Huntsville, AL | $67,000–$124,400/yr | Dec 16 |
+| **Lockheed Martin** | [Software Engineer - Early Career](https://spacejobs.now/jobs/lockheed-martin/software-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | Huntsville, AL and 1 more | $67,000–$140,000/yr | Dec 16 |
 | **Lockheed Martin** | [Financial Management Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/financial-management-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Sunnyvale, CA and 2 more | $55,700–$114,900/yr | Dec 15 |
 | **Lockheed Martin** | [Integrated Program Planner Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-associate-early-career?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL | $49,500–$91,900/yr | Dec 15 |
 | **Lockheed Martin** | [Electrical Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/electrical-engineer-associate-early-career?utm_source=github&utm_medium=new-grad-list) | Kings Bay Base, GA | $58,200–$108,200/yr | Dec 15 |

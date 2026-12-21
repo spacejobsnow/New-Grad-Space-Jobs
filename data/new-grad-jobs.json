@@ -1,7 +1,7 @@
 {
  "source": "SpaceJobs.Now (https://spacejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "jobs": [
   {
    "company": "German Aerospace Center (DLR)",
@@ -224,12 +224,13 @@
   {
    "company": "Lockheed Martin",
    "title": "Software Engineer - Early Career",
-   "location": "Huntsville, AL",
+   "location": "Huntsville, AL and 1 more",
    "in_us": true,
    "states": [
-    "AL"
+    "AL",
+    "CO"
    ],
-   "pay": "$67,000\u2013$124,400/yr",
+   "pay": "$67,000\u2013$140,000/yr",
    "term": "posted-this-week",
    "field": "ground-software",
    "posted": "2026-12-16",
@@ -464,7 +465,7 @@
     "CA"
    ],
    "pay": "$86,000\u2013$122,000/yr",
-   "term": "posted-this-week",
+   "term": null,
    "field": "systems-test",
    "posted": "2026-12-14",
    "url": "https://spacejobs.now/jobs/vast/test-engineer-i-structures-test?utm_source=github&utm_medium=new-grad-list"
@@ -478,7 +479,7 @@
     "WA"
    ],
    "pay": "$65,500\u2013$121,700/yr",
-   "term": "posted-this-week",
+   "term": null,
    "field": "quality-safety",
    "posted": "2026-12-14",
    "url": "https://spacejobs.now/jobs/lockheed-martin/safety-engineer-associate-early-career?utm_source=github&utm_medium=new-grad-list"
@@ -492,7 +493,7 @@
     "CT"
    ],
    "pay": "$61,100\u2013$149,200/yr",
-   "term": "posted-this-week",
+   "term": null,
    "field": "mechanical-structures",
    "posted": "2026-12-14",
    "url": "https://spacejobs.now/jobs/caci/junior-opto-mechanical-engineer?utm_source=github&utm_medium=new-grad-list"

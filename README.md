@@ -2,7 +2,7 @@
 
 Every open entry-level job at space companies, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list), a free job board for the space industry. A role is listed when its posting asks for no prior experience, names new or recent graduates, or is an early-career level.
 
-**292 open in the United States, 32 in Europe, Canada and Asia-Pacific, at 53 companies. Updated 20 Dec 2026.**
+**292 open in the United States, 32 in Europe, Canada and Asia-Pacific, at 53 companies. Updated 21 Dec 2026.**
 
 A role is added when the company posts it and taken off when the company takes it down. Pay is shown only where the posting states it. Each role opens its page on SpaceJobs.Now with the full posting, who may apply and how.
 
@@ -33,7 +33,7 @@ Many US roles require US citizenship or US person status (export rules); each ro
 
 ## By state
 
-[California](states/california.md) (118), [Colorado](states/colorado.md) (54), [Texas](states/texas.md) (51), [Washington](states/washington.md) (20), [Florida](states/florida.md) (12), [Alabama](states/alabama.md) (11), [Maryland](states/maryland.md) (10), [Arizona](states/arizona.md) (7), [Mississippi](states/mississippi.md) (7), [New Mexico](states/new-mexico.md) (6), [Pennsylvania](states/pennsylvania.md) (5), [Virginia](states/virginia.md) (5), [Utah](states/utah.md) (5), [District of Columbia](states/district-of-columbia.md) (3), [New York](states/new-york.md) (3), [Ohio](states/ohio.md) (1)
+[California](states/california.md) (118), [Colorado](states/colorado.md) (55), [Texas](states/texas.md) (51), [Washington](states/washington.md) (20), [Florida](states/florida.md) (12), [Alabama](states/alabama.md) (11), [Maryland](states/maryland.md) (10), [Arizona](states/arizona.md) (7), [Mississippi](states/mississippi.md) (7), [New Mexico](states/new-mexico.md) (6), [Pennsylvania](states/pennsylvania.md) (5), [Virginia](states/virginia.md) (5), [Utah](states/utah.md) (5), [District of Columbia](states/district-of-columbia.md) (3), [New York](states/new-york.md) (3), [Ohio](states/ohio.md) (1)
 
 ## By company
 
@@ -63,7 +63,7 @@ Many US roles require US citizenship or US person status (export rules); each ro
 | **Lockheed Martin** | [Mechanical Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO and 1 more | $65,500–$121,700/yr | Dec 16 |
 | **Lockheed Martin** | [Component Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/component-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO and 1 more | $65,500–$121,700/yr | Dec 16 |
 | **Lockheed Martin** | [Systems Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO and 1 more | $58,200–$121,700/yr | Dec 16 |
-| **Lockheed Martin** | [Software Engineer - Early Career](https://spacejobs.now/jobs/lockheed-martin/software-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | Huntsville, AL | $67,000–$124,400/yr | Dec 16 |
+| **Lockheed Martin** | [Software Engineer - Early Career](https://spacejobs.now/jobs/lockheed-martin/software-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | Huntsville, AL and 1 more | $67,000–$140,000/yr | Dec 16 |
 | **United Launch Alliance** | [Systems Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/systems-engineer-1?utm_source=github&utm_medium=new-grad-list) | Centennial, CO | $67,895–$113,159/yr | Dec 16 |
 | **Northrop Grumman** | [Systems Engineer - Level 1 or 2](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-1-or-2?utm_source=github&utm_medium=new-grad-list) | Aurora, CO | $78,500–$118,000/yr | Dec 16 |
 | **Millennium Space Systems** | [Mission Operations Engineer (Entry-Level or Associate)](https://spacejobs.now/jobs/millennium-space-systems/mission-operations-engineer-entry-level-or-associate?utm_source=github&utm_medium=new-grad-list) | El Segundo, CA | $79,050–$116,250/yr | Dec 16 |
