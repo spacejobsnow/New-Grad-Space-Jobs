@@ -1,11 +1,11 @@
 ---
 title: "NASA Jet Propulsion Laboratory (JPL) new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "8 open entry-level NASA Jet Propulsion Laboratory (JPL) roles in the US (Avionics and electrical; RF, communications and payloads; Systems, integration and test), updated daily."
+description: "8 open entry-level NASA Jet Propulsion Laboratory (JPL) roles in the US (Avionics and electrical; RF, communications and payloads; Software and IT), updated daily."
 ---
 
 # NASA Jet Propulsion Laboratory (JPL) new grad and entry-level jobs
 
-**8 open in the United States. Updated 21 Dec 2026.**
+**8 open in the United States. Updated 22 Dec 2026.**
 
 Every NASA Jet Propulsion Laboratory (JPL) role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from NASA Jet Propulsion Laboratory (JPL)'s own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/jpl?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
