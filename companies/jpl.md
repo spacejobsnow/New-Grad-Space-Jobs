@@ -1,6 +1,6 @@
 ---
 title: "NASA Jet Propulsion Laboratory (JPL) new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "10 open entry-level NASA Jet Propulsion Laboratory (JPL) roles in the US (Avionics and electrical; Launch and mission operations; RF, communications and payloads), updated daily."
+description: "10 open entry-level NASA Jet Propulsion Laboratory (JPL) roles in the US (Launch and mission operations; Avionics and electrical; RF, communications and payloads), updated daily."
 ---
 
 # NASA Jet Propulsion Laboratory (JPL) new grad and entry-level jobs
