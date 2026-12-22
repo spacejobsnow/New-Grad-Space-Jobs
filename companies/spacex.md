@@ -1,11 +1,11 @@
 ---
 title: "SpaceX new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "41 open entry-level SpaceX roles in the US (Mechanical, structures and thermal; Manufacturing; Avionics and electrical), updated daily."
+description: "43 open entry-level SpaceX roles in the US (Mechanical, structures and thermal; Manufacturing; Avionics and electrical), updated daily."
 ---
 
 # SpaceX new grad and entry-level jobs
 
-**41 open in the United States. Updated 22 Dec 2026.**
+**43 open in the United States. Updated 22 Dec 2026.**
 
 Every SpaceX role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from SpaceX's own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/spacex?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,10 +13,13 @@ Every SpaceX role whose posting asks for no prior experience, names new or recen
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **SpaceX** | [Jr. Sous Chef - Temporary (Bastrop)](https://spacejobs.now/jobs/spacex/jr-sous-chef-temporary-bastrop?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX |  | Dec 21 |
+| **SpaceX** | [Jr. Sous Chef - Temporary (Cape Canaveral)](https://spacejobs.now/jobs/spacex/jr-sous-chef-temporary-cape-canaveral?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL |  | Dec 21 |
+| **SpaceX** | [Jr. Sous Chef - Temporary (Starbase)](https://spacejobs.now/jobs/spacex/jr-sous-chef-temporary-starbase?utm_source=github&utm_medium=new-grad-list) | Starbase, TX |  | Dec 21 |
+| **SpaceX** | [Starlink Production Technician - Entry Level](https://spacejobs.now/jobs/spacex/starlink-production-technician-entry-level?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $25.00–$29.50/hr | Dec 21 |
 | **SpaceX** | [New Graduate Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/new-graduate-software-engineer-starshield?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Dec 11 |
 | **SpaceX** | [New Graduate Engineer, Chemical & Materials - '26/'27 (Starlink/Starmind)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-chemical-materials-26-27-starlink-starmind?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX |  | Dec 7 |
 | **SpaceX** | [New Graduate Engineer, Electrical - '26/'27 (Starlink/Starmind)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-electrical-26-27-starlink-starmind?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX |  | Dec 7 |
-| **SpaceX** | [Production Technician - Entry Level](https://spacejobs.now/jobs/spacex/production-technician-entry-level?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $22.00–$26.50/hr | Nov 30 |
 | **SpaceX** | [New Graduate Engineer, Electrical (Starfall)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-electrical-starfall?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $105,000–$140,000/yr | Nov 21 |
 | **SpaceX** | [New Graduate Engineer, Propulsion (Raptor)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-propulsion-raptor?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $100,000–$130,000/yr | Nov 21 |
 | **SpaceX** | [New Graduate Engineer, Aerospace Software (Starfall)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-aerospace-software-starfall?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Nov 12 |
@@ -51,6 +54,5 @@ Every SpaceX role whose posting asks for no prior experience, names new or recen
 | **SpaceX** | [Machining Technician (Starlink) - Entry Level](https://spacejobs.now/jobs/spacex/machining-technician-starlink-entry-level?utm_source=github&utm_medium=new-grad-list) | Woodinville, WA | $22.00–$26.50/hr | Aug 12 |
 | **SpaceX** | [Apprentice Fabrication Technician - 2nd Shift](https://spacejobs.now/jobs/spacex/apprentice-fabrication-technician-2nd-shift?utm_source=github&utm_medium=new-grad-list) | McGregor, TX |  | Aug 5 |
 | **SpaceX** | [Entry-Level Production Technician, PCBA](https://spacejobs.now/jobs/spacex/entry-level-production-technician-pcba?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $25.00–$29.50/hr | Jul 30 |
-| **SpaceX** | [Jr. Sous Chef - Temporary](https://spacejobs.now/jobs/spacex/jr-sous-chef-temporary?utm_source=github&utm_medium=new-grad-list) | Starbase, TX and 1 more |  | Jul 13 |
 | **SpaceX** | [New Graduate Engineer, Mechanical (Cape Canaveral)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-mechanical-cape-canaveral?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL |  | Jul 7 |
 | **SpaceX** | [New Graduate Engineer, Launch & Test (Starship)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-launch-test-starship?utm_source=github&utm_medium=new-grad-list) | Starbase, TX |  | Jun 9 |

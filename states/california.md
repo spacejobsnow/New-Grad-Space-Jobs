@@ -1,11 +1,11 @@
 ---
 title: "Entry-level space and aerospace jobs in California (new grad 2026 and 2027)"
-description: "118 open entry-level space jobs in California (Relativity Space, Rocket Lab, SpaceX, NASA Jet Propulsion Laboratory (JPL) and more), updated daily."
+description: "120 open entry-level space jobs in California (Relativity Space, Rocket Lab, SpaceX, NASA Jet Propulsion Laboratory (JPL) and more), updated daily."
 ---
 
 # Entry-level space and aerospace jobs in California (new grad 2026 and 2027)
 
-**118 open at 22 companies, most at Relativity Space, Rocket Lab, SpaceX, NASA Jet Propulsion Laboratory (JPL), True Anomaly. Updated 22 Dec 2026.**
+**120 open at 22 companies, most at Relativity Space, Rocket Lab, SpaceX, NASA Jet Propulsion Laboratory (JPL), True Anomaly. Updated 22 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/california?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,12 +13,13 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **NASA Jet Propulsion Laboratory (JPL)** | [Operations Systems Engineer I - Uplink Operations for Surface Missions Group](https://spacejobs.now/jobs/jpl/operations-systems-engineer-i-uplink-operations-for-surface-missions-group?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $99,112–$118,560/yr | Dec 21 |
+| **NASA Jet Propulsion Laboratory (JPL)** | [Operations Systems Engineer, Level I – M2020](https://spacejobs.now/jobs/jpl/operations-systems-engineer-level-i-m2020?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $99,112–$118,560/yr | Dec 21 |
 | **Relativity Space** | [Avionics Test Automation Engineer I](https://spacejobs.now/jobs/relativity-space/avionics-test-automation-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $106,000–$160,000/yr | Dec 18 |
 | **Rocket Lab** | [HITL Engineer I: Development and Test](https://spacejobs.now/jobs/rocket-lab/hitl-engineer-i-development-and-test?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $82,400–$113,300/yr | Dec 17 |
 | **Relativity Space** | [CNC Setup Operator I, Second Shift](https://spacejobs.now/jobs/relativity-space/cnc-setup-operator-i-second-shift?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $26.92–$40.38/hr | Dec 17 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Telecommunications Engineer I](https://spacejobs.now/jobs/jpl/telecommunications-engineer-i?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $94,848–$109,408/yr | Dec 17 |
 | **Millennium Space Systems** | [Astrodynamics Engineer (Entry-Level)](https://spacejobs.now/jobs/millennium-space-systems/astrodynamics-engineer-entry-level?utm_source=github&utm_medium=new-grad-list) | El Segundo, CA | $80,750–$118,750/yr | Dec 17 |
-| **Millennium Space Systems** | [Mission Operations Engineer (Entry-Level or Associate)](https://spacejobs.now/jobs/millennium-space-systems/mission-operations-engineer-entry-level-or-associate?utm_source=github&utm_medium=new-grad-list) | El Segundo, CA | $79,050–$116,250/yr | Dec 16 |
 | **Lockheed Martin** | [Financial Management Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/financial-management-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Sunnyvale, CA and 2 more | $55,700–$114,900/yr | Dec 15 |
 | **Inversion Space** | [RF Engineer I (Entry-Level)](https://spacejobs.now/jobs/inversion-space/rf-engineer-i-entry-level?utm_source=github&utm_medium=new-grad-list) | Los Angeles, California |  | Dec 15 |
 | **Relativity Space** | [Manufacturing Test Engineer I, Vehicle Integration](https://spacejobs.now/jobs/relativity-space/manufacturing-test-engineer-i-vehicle-integration?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $93,000–$139,000/yr | Dec 15 |
@@ -123,6 +124,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **SpaceX** | [New Graduate Engineer, Software Security - '26/'27 (Starlink)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-software-security-26-27-starlink?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA and 3 more |  | Aug 19 |
 | **Relativity Space** | [AI Software Engineer I](https://spacejobs.now/jobs/relativity-space/ai-software-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $115,000–$173,000/yr | Aug 18 |
 | **SpaceX** | [New Graduate Engineer, Software - '26/'27 (Starlink)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-software-26-27-starlink?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX and 2 more |  | Aug 14 |
+| **Rocket Lab** | [Mechanical Engineer I](https://spacejobs.now/jobs/rocket-lab/mechanical-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $82,400–$123,600/yr | Aug 10 |
 | **Muon Space** | [Software Engineer, Entry-Level](https://spacejobs.now/jobs/muon-space/software-engineer-entry-level?utm_source=github&utm_medium=new-grad-list) | San Jose, CA | $151,000–$172,000/yr | Aug 5 |
 | **Relativity Space** | [Manufacturing Engineer I, Paint and TPS](https://spacejobs.now/jobs/relativity-space/manufacturing-engineer-i-paint-and-tps?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Aug 3 |
 | **Relativity Space** | [Factory Test Technical Specialist I - 2nd Shift](https://spacejobs.now/jobs/relativity-space/factory-test-technical-specialist-i-2nd-shift?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $33.80–$50.70/hr | Jul 29 |

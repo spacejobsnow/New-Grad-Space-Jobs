@@ -6,9 +6,8 @@
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Open Cosmos** | [Procurement Specialist (Entry level)](https://spacejobs.now/jobs/open-cosmos/procurement-specialist-entry-level?utm_source=github&utm_medium=new-grad-list) | Didcot, United Kingdom |  | Dec 22 |
 | **German Aerospace Center (DLR)** | [Student/in Masterarbeit (w/m/d) - Synthese und Charakterisierung hypergoler Raumfahrttreibstoffe](https://spacejobs.now/jobs/dlr/student-in-masterarbeit-w-m-d-synthese-und-charakterisierung-hypergoler?utm_source=github&utm_medium=new-grad-list) | Lampoldshausen, Germany |  | Dec 19 |
-| **Isar Aerospace** | [Working Student - Quality Engineering (m/f/d)](https://spacejobs.now/jobs/isar-aerospace/working-student-quality-engineering-m-f-d?utm_source=github&utm_medium=new-grad-list) | Parsdorf, Bavaria, Germany |  | Dec 17 |
-| **Isar Aerospace** | [Working Student - Quality Management (m/f/d)](https://spacejobs.now/jobs/isar-aerospace/working-student-quality-management-m-f-d?utm_source=github&utm_medium=new-grad-list) | Parsdorf, Bavaria, Germany |  | Dec 17 |
 | **European Space Agency (ESA)** | [Czech National Graduate Trainee in Advanced Materials and Process Engineering](https://spacejobs.now/jobs/esa/czech-national-graduate-trainee-in-advanced-materials-and-process-engineering?utm_source=github&utm_medium=new-grad-list) | Noordwijk, Netherlands |  | Dec 15 |
 | **European Space Agency (ESA)** | [Czech National Graduate Trainee in FDIR System Engineering](https://spacejobs.now/jobs/esa/czech-national-graduate-trainee-in-fdir-system-engineering?utm_source=github&utm_medium=new-grad-list) | Noordwijk, Netherlands |  | Dec 15 |
 | **European Space Agency (ESA)** | [Czech National Graduate Trainee in AI-Assisted Flight Software Development](https://spacejobs.now/jobs/esa/czech-national-graduate-trainee-in-ai-assisted-flight-software-development?utm_source=github&utm_medium=new-grad-list) | Noordwijk, Netherlands |  | Dec 15 |
@@ -24,6 +23,7 @@
 | **German Aerospace Center (DLR)** | [Duales Studium Embedded Systems - Fachrichtung Aerospace Engineering (w/m/d)](https://spacejobs.now/jobs/dlr/duales-studium-embedded-systems-fachrichtung-aerospace-engineering-w-m-d?utm_source=github&utm_medium=new-grad-list) | Braunschweig, Germany |  | Nov 6 |
 | **SES** | [Junior Analyst, Security Operations](https://spacejobs.now/jobs/ses/junior-analyst-security-operations?utm_source=github&utm_medium=new-grad-list) | Bucharest, Romania |  | Nov 6 |
 | **Thales Alenia Space** | [Junior Navigation System and Solution Architect](https://spacejobs.now/jobs/thales-alenia-space/junior-navigation-system-and-solution-architect?utm_source=github&utm_medium=new-grad-list) | Roma, Italy |  | Oct 30 |
+| **Isar Aerospace** | [(Junior) Manufacturing Engineer (m/f/d)](https://spacejobs.now/jobs/isar-aerospace/junior-manufacturing-engineer-m-f-d?utm_source=github&utm_medium=new-grad-list) | Parsdorf, Bavaria, Germany |  | Oct 30 |
 | **Eutelsat** | [Apprenti(e) Financial Planning & Analysis](https://spacejobs.now/jobs/eutelsat/apprenti-e-financial-planning-analysis?utm_source=github&utm_medium=new-grad-list) | Issy-Les-Moulineaux, France |  | Oct 30 |
 | **Isar Aerospace** | [(Junior) PA Engineer (m/f/d)](https://spacejobs.now/jobs/isar-aerospace/junior-pa-engineer-m-f-d?utm_source=github&utm_medium=new-grad-list) | Parsdorf, Bavaria, Germany |  | Oct 29 |
 | **Thales Alenia Space** | [Concepteur Electronique RF Junior - F/H](https://spacejobs.now/jobs/thales-alenia-space/concepteur-electronique-rf-junior-f-h?utm_source=github&utm_medium=new-grad-list) | Toulouse, Haute-Garonne, France |  | Oct 24 |

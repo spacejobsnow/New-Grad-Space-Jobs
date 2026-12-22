@@ -1,6 +1,6 @@
 ---
 title: "Frontgrade Technologies new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "7 open entry-level Frontgrade Technologies roles in the US (Quality and mission assurance; Business and programs; Manufacturing), updated daily."
+description: "7 open entry-level Frontgrade Technologies roles in the US (Quality and mission assurance; Systems, integration and test; Avionics and electrical), updated daily."
 ---
 
 # Frontgrade Technologies new grad and entry-level jobs

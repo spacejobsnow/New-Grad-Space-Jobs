@@ -1,11 +1,11 @@
 ---
 title: "Entry-level launch and mission operations jobs at space companies (new grad 2026 and 2027)"
-description: "16 open entry-level launch and mission operations roles at space companies in the US (Iridium, Northrop Grumman, Rocket Lab, Relativity Space and more), updated daily."
+description: "17 open entry-level launch and mission operations roles at space companies in the US (Iridium, NASA Jet Propulsion Laboratory (JPL), Northrop Grumman, Rocket Lab and more), updated daily."
 ---
 
 # Entry-level launch and mission operations jobs at space companies (new grad 2026 and 2027)
 
-**16 open in the United States at 10 companies, most at Iridium, Northrop Grumman, Rocket Lab, Relativity Space, Millennium Space Systems. Updated 22 Dec 2026.**
+**17 open in the United States at 9 companies, most at Iridium, NASA Jet Propulsion Laboratory (JPL), Northrop Grumman, Rocket Lab, Relativity Space. Updated 22 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/launch-mission-ops?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,7 +13,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **Millennium Space Systems** | [Mission Operations Engineer (Entry-Level or Associate)](https://spacejobs.now/jobs/millennium-space-systems/mission-operations-engineer-entry-level-or-associate?utm_source=github&utm_medium=new-grad-list) | El Segundo, CA | $79,050–$116,250/yr | Dec 16 |
+| **NASA Jet Propulsion Laboratory (JPL)** | [Operations Systems Engineer I - Uplink Operations for Surface Missions Group](https://spacejobs.now/jobs/jpl/operations-systems-engineer-i-uplink-operations-for-surface-missions-group?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $99,112–$118,560/yr | Dec 21 |
+| **NASA Jet Propulsion Laboratory (JPL)** | [Operations Systems Engineer, Level I – M2020](https://spacejobs.now/jobs/jpl/operations-systems-engineer-level-i-m2020?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $99,112–$118,560/yr | Dec 21 |
 | **Lockheed Martin** | [Satellite Mission Engr Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/satellite-mission-engr-asc-early-career?utm_source=github&utm_medium=new-grad-list) | White Sands, NM | $58,200–$108,200/yr | Dec 10 |
 | **Northrop Grumman** | [Systems Engineer - Flight Operations/Flight Controller Level 1/2](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-flight-operations-flight-controller-level-1-2?utm_source=github&utm_medium=new-grad-list) | Burlington, MA | $85,500–$128,500/yr | Dec 7 |
 | **Iridium** | [Operations Engineer I](https://spacejobs.now/jobs/iridium/operations-engineer-i?utm_source=github&utm_medium=new-grad-list) | Leesburg, VA | $68,000–$85,000/yr | Dec 5 |

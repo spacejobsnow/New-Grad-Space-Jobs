@@ -1,11 +1,11 @@
 ---
 title: "Entry-level supply chain and facilities jobs at space companies (new grad 2026 and 2027)"
-description: "5 open entry-level supply chain and facilities roles at space companies in the US (E-Space, Rocket Lab, Lockheed Martin, Frontgrade Technologies and more), updated daily."
+description: "7 open entry-level supply chain and facilities roles at space companies in the US (SpaceX, E-Space, Lockheed Martin, Rocket Lab and more), updated daily."
 ---
 
 # Entry-level supply chain and facilities jobs at space companies (new grad 2026 and 2027)
 
-**5 open in the United States at 5 companies, most at E-Space, Rocket Lab, Lockheed Martin, Frontgrade Technologies, Northrop Grumman. Updated 22 Dec 2026.**
+**7 open in the United States at 5 companies, most at SpaceX, E-Space, Lockheed Martin, Rocket Lab, Frontgrade Technologies. Updated 22 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/supply-chain-facilities?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,7 +13,9 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **Northrop Grumman** | [2027 Production Planner and Scheduler (Level 1 or Level 2)](https://spacejobs.now/jobs/northrop-grumman/2027-production-planner-and-scheduler-level-1-or-level-2?utm_source=github&utm_medium=new-grad-list) | Chandler, AZ | $51,000–$76,500/yr | Dec 10 |
+| **SpaceX** | [Jr. Sous Chef - Temporary (Bastrop)](https://spacejobs.now/jobs/spacex/jr-sous-chef-temporary-bastrop?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX |  | Dec 21 |
+| **SpaceX** | [Jr. Sous Chef - Temporary (Cape Canaveral)](https://spacejobs.now/jobs/spacex/jr-sous-chef-temporary-cape-canaveral?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL |  | Dec 21 |
+| **SpaceX** | [Jr. Sous Chef - Temporary (Starbase)](https://spacejobs.now/jobs/spacex/jr-sous-chef-temporary-starbase?utm_source=github&utm_medium=new-grad-list) | Starbase, TX |  | Dec 21 |
 | **Frontgrade Technologies** | [Inventory Control Clerk I](https://spacejobs.now/jobs/frontgrade/inventory-control-clerk-i?utm_source=github&utm_medium=new-grad-list) | Carlsbad, CA | $18.45–$22.15/hr | Nov 23 |
 | **E-Space** | [Junior Facilities Maintenance Technician](https://spacejobs.now/jobs/e-space/junior-facilities-maintenance-technician?utm_source=github&utm_medium=new-grad-list) | Arlington, TX |  | Nov 3 |
 | **Rocket Lab** | [Production Planner I](https://spacejobs.now/jobs/rocket-lab/production-planner-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $63,000–$79,000/yr | Oct 2 |

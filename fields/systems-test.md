@@ -1,11 +1,11 @@
 ---
 title: "Entry-level systems, integration and test jobs at space companies (new grad 2026 and 2027)"
-description: "37 open entry-level systems, integration and test roles at space companies in the US (United Launch Alliance, Rocket Lab, Lockheed Martin, Relativity Space and more), updated daily."
+description: "39 open entry-level systems, integration and test roles at space companies in the US (United Launch Alliance, Rocket Lab, Lockheed Martin, Relativity Space and more), updated daily."
 ---
 
 # Entry-level systems, integration and test jobs at space companies (new grad 2026 and 2027)
 
-**37 open in the United States at 18 companies, most at United Launch Alliance, Rocket Lab, Lockheed Martin, Relativity Space, L3Harris. Updated 22 Dec 2026.**
+**39 open in the United States at 20 companies, most at United Launch Alliance, Rocket Lab, Lockheed Martin, Relativity Space, L3Harris. Updated 22 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/systems-test?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Katalyst Space Technologies** | [Avionics Test Engineer I](https://spacejobs.now/jobs/katalyst-space/avionics-test-engineer-i?utm_source=github&utm_medium=new-grad-list) | Broomfield, Colorado | $75,000–$100,000/yr | Dec 21 |
+| **Voyager Technologies** | [Electrical Integration and Test Engineer I](https://spacejobs.now/jobs/voyager/electrical-integration-and-test-engineer-i?utm_source=github&utm_medium=new-grad-list) | Pittsburgh, PA |  | Dec 21 |
 | **Relativity Space** | [Avionics Test Automation Engineer I](https://spacejobs.now/jobs/relativity-space/avionics-test-automation-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $106,000–$160,000/yr | Dec 18 |
 | **Rocket Lab** | [Test Engineer I](https://spacejobs.now/jobs/rocket-lab/test-engineer-i?utm_source=github&utm_medium=new-grad-list) | Middle River, MD | $83,000–$116,000/yr | Dec 18 |
 | **Rocket Lab** | [HITL Engineer I: Development and Test](https://spacejobs.now/jobs/rocket-lab/hitl-engineer-i-development-and-test?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $82,400–$113,300/yr | Dec 17 |
