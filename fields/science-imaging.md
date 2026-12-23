@@ -1,11 +1,11 @@
 ---
 title: "Entry-level science, imaging and earth data jobs at space companies (new grad 2026 and 2027)"
-description: "2 open entry-level science, imaging and earth data roles at space companies in the US (RTX, TRL11 and more), updated daily."
+description: "2 open entry-level science, imaging and earth data roles at space companies in the US (TRL11, RTX and more), updated daily."
 ---
 
 # Entry-level science, imaging and earth data jobs at space companies (new grad 2026 and 2027)
 
-**2 open in the United States at 2 companies, most at RTX, TRL11. Updated 22 Dec 2026.**
+**2 open in the United States at 2 companies, most at TRL11, RTX. Updated 23 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/science-imaging?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

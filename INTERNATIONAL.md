@@ -1,11 +1,12 @@
 # New grad space jobs in Europe, Canada and Asia-Pacific
 
-32 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 22 Dec 2026.
+33 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 23 Dec 2026.
 
 [Back to the United States list](README.md)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **SES** | [(Junior) Specialist, Accounts Payable](https://spacejobs.now/jobs/ses/junior-specialist-accounts-payable?utm_source=github&utm_medium=new-grad-list) | Chennai, Tamil Nadu, India |  | Dec 22 |
 | **Open Cosmos** | [Procurement Specialist (Entry level)](https://spacejobs.now/jobs/open-cosmos/procurement-specialist-entry-level?utm_source=github&utm_medium=new-grad-list) | Didcot, United Kingdom |  | Dec 22 |
 | **German Aerospace Center (DLR)** | [Student/in Masterarbeit (w/m/d) - Synthese und Charakterisierung hypergoler Raumfahrttreibstoffe](https://spacejobs.now/jobs/dlr/student-in-masterarbeit-w-m-d-synthese-und-charakterisierung-hypergoler?utm_source=github&utm_medium=new-grad-list) | Lampoldshausen, Germany |  | Dec 19 |
 | **European Space Agency (ESA)** | [Czech National Graduate Trainee in Advanced Materials and Process Engineering](https://spacejobs.now/jobs/esa/czech-national-graduate-trainee-in-advanced-materials-and-process-engineering?utm_source=github&utm_medium=new-grad-list) | Noordwijk, Netherlands |  | Dec 15 |
