@@ -168,18 +168,6 @@
    "url": "https://spacejobs.now/jobs/jpl/operations-systems-engineer-level-i-m2020?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "German Aerospace Center (DLR)",
-   "title": "Student/in Masterarbeit (w/m/d) - Synthese und Charakterisierung hypergoler Raumfahrttreibstoffe",
-   "location": "Lampoldshausen, Germany",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "propulsion",
-   "posted": "2026-12-19",
-   "url": "https://spacejobs.now/jobs/dlr/student-in-masterarbeit-w-m-d-synthese-und-charakterisierung-hypergoler?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "United Launch Alliance",
    "title": "Propulsion Systems Engineer 1",
    "location": "Centennial, CO",
@@ -1213,20 +1201,6 @@
   },
   {
    "company": "Firefly Aerospace",
-   "title": "Avionics Manufacturing Engineer I",
-   "location": "Cedar Park, TX",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-12-03",
-   "url": "https://spacejobs.now/jobs/firefly-aerospace/avionics-manufacturing-engineer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Firefly Aerospace",
    "title": "Fluid Systems Engineer I / II (Alpha)",
    "location": "Cedar Park, TX",
    "in_us": true,
@@ -1252,6 +1226,20 @@
    "field": "mechanical-structures",
    "posted": "2026-12-03",
    "url": "https://spacejobs.now/jobs/firefly-aerospace/fluid-systems-engineer-i-ii-eclipse?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Firefly Aerospace",
+   "title": "Avionics Manufacturing Engineer I",
+   "location": "Cedar Park, TX",
+   "in_us": true,
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-12-03",
+   "url": "https://spacejobs.now/jobs/firefly-aerospace/avionics-manufacturing-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Relativity Space",
@@ -1533,20 +1521,6 @@
   },
   {
    "company": "United Launch Alliance",
-   "title": "Manufacturing Engineer 1",
-   "location": "Pueblo, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$61,658\u2013$102,764/yr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-11-25",
-   "url": "https://spacejobs.now/jobs/united-launch-alliance/manufacturing-engineer-1?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "United Launch Alliance",
    "title": "Systems Test Engineer 1",
    "location": "Pueblo, CO",
    "in_us": true,
@@ -1558,6 +1532,20 @@
    "field": "systems-test",
    "posted": "2026-11-25",
    "url": "https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-1?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "United Launch Alliance",
+   "title": "Manufacturing Engineer 1",
+   "location": "Pueblo, CO",
+   "in_us": true,
+   "states": [
+    "CO"
+   ],
+   "pay": "$61,658\u2013$102,764/yr",
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-11-25",
+   "url": "https://spacejobs.now/jobs/united-launch-alliance/manufacturing-engineer-1?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Space Dynamics Laboratory",
@@ -2314,18 +2302,6 @@
   },
   {
    "company": "German Aerospace Center (DLR)",
-   "title": "Studentische T\u00e4tigkeit - Konstruktion, Betrieb und Auswertung eines Crawford Strand Burners Designs",
-   "location": "Trauen, Germany",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "propulsion",
-   "posted": "2026-11-06",
-   "url": "https://spacejobs.now/jobs/dlr/studentische-tatigkeit-konstruktion-betrieb-und-auswertung-eines-crawford-strand-burners?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "German Aerospace Center (DLR)",
    "title": "Duales Studium Embedded Systems - Fachrichtung Aerospace Engineering (w/m/d)",
    "location": "Braunschweig, Germany",
    "in_us": false,
@@ -2805,20 +2781,6 @@
   },
   {
    "company": "Firefly Aerospace",
-   "title": "AFP Operator I",
-   "location": "Briggs, TX",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-10-29",
-   "url": "https://spacejobs.now/jobs/firefly-aerospace/afp-operator-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Firefly Aerospace",
    "title": "Launch Vehicle Mechanisms Engineer I",
    "location": "Cedar Park, TX",
    "in_us": true,
@@ -2830,6 +2792,20 @@
    "field": "mechanical-structures",
    "posted": "2026-10-29",
    "url": "https://spacejobs.now/jobs/firefly-aerospace/launch-vehicle-mechanisms-engineer-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Firefly Aerospace",
+   "title": "AFP Operator I",
+   "location": "Briggs, TX",
+   "in_us": true,
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-10-29",
+   "url": "https://spacejobs.now/jobs/firefly-aerospace/afp-operator-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Rocket Lab",
