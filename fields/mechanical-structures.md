@@ -1,11 +1,11 @@
 ---
 title: "Entry-level mechanical, structures and thermal jobs at space companies (new grad 2026 and 2027)"
-description: "48 open entry-level mechanical, structures and thermal roles at space companies in the US (Relativity Space, SpaceX, Firefly Aerospace, United Launch Alliance and more), updated daily."
+description: "51 open entry-level mechanical, structures and thermal roles at space companies in the US (Relativity Space, SpaceX, Firefly Aerospace, United Launch Alliance and more), updated daily."
 ---
 
 # Entry-level mechanical, structures and thermal jobs at space companies (new grad 2026 and 2027)
 
-**48 open in the United States at 12 companies, most at Relativity Space, SpaceX, Firefly Aerospace, United Launch Alliance, Rocket Lab. Updated 24 Dec 2026.**
+**51 open in the United States at 15 companies, most at Relativity Space, SpaceX, Firefly Aerospace, United Launch Alliance, Rocket Lab. Updated 24 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/mechanical-structures?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -18,6 +18,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **E-Space** | [Junior Mechanical Designer](https://spacejobs.now/jobs/e-space/junior-mechanical-designer?utm_source=github&utm_medium=new-grad-list) | Arlington, TX |  | Dec 15 |
 | **CACI** | [Junior Opto-Mechanical Engineer](https://spacejobs.now/jobs/caci/junior-opto-mechanical-engineer?utm_source=github&utm_medium=new-grad-list) | Danbury, CT | $61,100–$149,200/yr | Dec 14 |
 | **Lockheed Martin** | [Electro Mechanical Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | King of Prussia, PA and 2 more | $58,200–$135,200/yr | Dec 10 |
+| **Karman Space & Defense** | [Material and Process Engineer I](https://spacejobs.now/jobs/karman-space-defense/material-and-process-engineer-i?utm_source=github&utm_medium=new-grad-list) | Seattle, Washington | $93,000–$110,000/yr | Dec 9 |
 | **Relativity Space** | [Infrastructure Engineer I](https://spacejobs.now/jobs/relativity-space/infrastructure-engineer-i?utm_source=github&utm_medium=new-grad-list) | Mississippi | $90,000–$136,000/yr | Dec 8 |
 | **SpaceX** | [New Graduate Engineer, Chemical & Materials - '26/'27 (Starlink/Starmind)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-chemical-materials-26-27-starlink-starmind?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX |  | Dec 7 |
 | **United Launch Alliance** | [Mechanical Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/mechanical-engineer-1?utm_source=github&utm_medium=new-grad-list) | Decatur, AL and 1 more |  | Dec 5 |
@@ -26,6 +27,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Firefly Aerospace** | [Fluid Systems Engineer I/II (Spacecraft)](https://spacejobs.now/jobs/firefly-aerospace/fluid-systems-engineer-i-ii-spacecraft?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Dec 4 |
 | **Firefly Aerospace** | [Fluid Systems Engineer I / II (Alpha)](https://spacejobs.now/jobs/firefly-aerospace/fluid-systems-engineer-i-ii-alpha?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Dec 3 |
 | **Firefly Aerospace** | [Fluid Systems Engineer I/II (Eclipse)](https://spacejobs.now/jobs/firefly-aerospace/fluid-systems-engineer-i-ii-eclipse?utm_source=github&utm_medium=new-grad-list) | Briggs, TX |  | Dec 3 |
+| **ThinkOrbital** | [Junior Mechanical Engineer](https://spacejobs.now/jobs/thinkorbital/junior-mechanical-engineer?utm_source=github&utm_medium=new-grad-list) | Boulder, Colorado |  | Dec 1 |
 | **Millennium Space Systems** | [Spacecraft Thermal Engineer (Early Career)](https://spacejobs.now/jobs/millennium-space-systems/spacecraft-thermal-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | El Segundo, CA | $63,000–$113,000/yr | Nov 30 |
 | **Relativity Space** | [New Grad 2027 - Thermal Engineer I](https://spacejobs.now/jobs/relativity-space/new-grad-2027-thermal-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Nov 24 |
 | **Relativity Space** | [New Grad 2027 - Aerodynamics Engineer I](https://spacejobs.now/jobs/relativity-space/new-grad-2027-aerodynamics-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Nov 24 |
@@ -36,11 +38,12 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Quantum Space** | [Structural Analyst I](https://spacejobs.now/jobs/quantum-space/structural-analyst-i?utm_source=github&utm_medium=new-grad-list) | Rockville, MD and 1 more | $85,000–$110,000/yr | Nov 16 |
 | **United Launch Alliance** | [Structural Dynamics Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/structural-dynamics-engineer-1?utm_source=github&utm_medium=new-grad-list) | Centennial, CO | $70,952–$118,253/yr | Nov 15 |
 | **Relativity Space** | [Vehicle Structures Engineer I](https://spacejobs.now/jobs/relativity-space/vehicle-structures-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Nov 13 |
+| **Observable Space** | [Mechanical Engineer - New Graduate 2027](https://spacejobs.now/jobs/observable-space/mechanical-engineer-new-graduate-2027?utm_source=github&utm_medium=new-grad-list) | Los Angeles, CA |  | Nov 12 |
 | **Relativity Space** | [Vehicle Fluids Hardware Development Engineer I](https://spacejobs.now/jobs/relativity-space/vehicle-fluids-hardware-development-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Nov 11 |
 | **Relativity Space** | [Vehicle Structures Engineer I (Heat Shield)](https://spacejobs.now/jobs/relativity-space/vehicle-structures-engineer-i-heat-shield?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Nov 6 |
 | **SpaceX** | [New Graduate Engineer, Mechanical - Satellites (Starlink)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-mechanical-satellites-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $100,000–$135,000/yr | Nov 5 |
 | **SpaceX** | [New Graduate Engineer, Mechanical - '26/'27 (Starlink/Starmind)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-mechanical-26-27-starlink-starmind?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX |  | Nov 5 |
-| **Virgin Galactic** | [Stress Engineer I](https://spacejobs.now/jobs/virgin-galactic/stress-engineer-i?utm_source=github&utm_medium=new-grad-list) | Truth or Consequences, New Mexico | $93,387–$135,508/yr | Oct 30 |
+| **Virgin Galactic** | [Stress Engineer I](https://spacejobs.now/jobs/virgin-galactic/stress-engineer-i?utm_source=github&utm_medium=new-grad-list) | Truth or Consequences, NM | $93,387–$135,508/yr | Oct 30 |
 | **United Launch Alliance** | [Weld Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/weld-engineer-1?utm_source=github&utm_medium=new-grad-list) | Decatur, AL |  | Oct 30 |
 | **Cowboy Space** | [Fluids Engineer - Early Career](https://spacejobs.now/jobs/cowboy-space/fluids-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | Kent, Washington | $116,000–$148,500/yr | Oct 30 |
 | **Cowboy Space** | [TCA Mechanical Design Engineer Level 1](https://spacejobs.now/jobs/cowboy-space/tca-mechanical-design-engineer-level-1?utm_source=github&utm_medium=new-grad-list) | Kent, Washington | $116,000–$148,500/yr | Oct 30 |

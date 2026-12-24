@@ -1,11 +1,11 @@
 ---
 title: "Entry-level space and aerospace jobs in Texas (new grad 2026 and 2027)"
-description: "52 open entry-level space jobs in Texas (SpaceX, Firefly Aerospace, AST SpaceMobile, E-Space and more), updated daily."
+description: "53 open entry-level space jobs in Texas (SpaceX, Firefly Aerospace, AST SpaceMobile, E-Space and more), updated daily."
 ---
 
 # Entry-level space and aerospace jobs in Texas (new grad 2026 and 2027)
 
-**52 open at 8 companies, most at SpaceX, Firefly Aerospace, AST SpaceMobile, E-Space, X-Bow Systems. Updated 24 Dec 2026.**
+**53 open at 9 companies, most at SpaceX, Firefly Aerospace, AST SpaceMobile, E-Space, X-Bow Systems. Updated 24 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/texas?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -23,7 +23,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Firefly Aerospace** | [Fluid Systems Engineer I / II (Alpha)](https://spacejobs.now/jobs/firefly-aerospace/fluid-systems-engineer-i-ii-alpha?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Dec 3 |
 | **Firefly Aerospace** | [Fluid Systems Engineer I/II (Eclipse)](https://spacejobs.now/jobs/firefly-aerospace/fluid-systems-engineer-i-ii-eclipse?utm_source=github&utm_medium=new-grad-list) | Briggs, TX |  | Dec 3 |
 | **Firefly Aerospace** | [Avionics Manufacturing Engineer I](https://spacejobs.now/jobs/firefly-aerospace/avionics-manufacturing-engineer-i?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Dec 3 |
-| **X-Bow Systems** | [Junior Technical Writer](https://spacejobs.now/jobs/x-bow-systems/junior-technical-writer?utm_source=github&utm_medium=new-grad-list) | Luling, TX |  | Dec 1 |
+| **X-Bow Systems** | [Junior Technical Writer](https://spacejobs.now/jobs/x-bow-systems/junior-technical-writer?utm_source=github&utm_medium=new-grad-list) | Luling, TX |  | Dec 2 |
 | **Firefly Aerospace** | [Test Operations Technician I](https://spacejobs.now/jobs/firefly-aerospace/test-operations-technician-i?utm_source=github&utm_medium=new-grad-list) | Briggs, TX |  | Nov 28 |
 | **Firefly Aerospace** | [Launch Vehicle Integration Engineer I](https://spacejobs.now/jobs/firefly-aerospace/launch-vehicle-integration-engineer-i?utm_source=github&utm_medium=new-grad-list) | Briggs, TX |  | Nov 12 |
 | **Firefly Aerospace** | [Propulsion Engineer I (Valves)](https://spacejobs.now/jobs/firefly-aerospace/propulsion-engineer-i-valves?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Nov 12 |
@@ -48,8 +48,9 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **AST SpaceMobile** | [Environmental Test Technician I, 3rd Shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/environmental-test-technician-i-3rd-shift-site-2?utm_source=github&utm_medium=new-grad-list) | Midland, Texas |  | Oct 14 |
 | **AST SpaceMobile** | [Environmental Test Technician I, 2nd Shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/environmental-test-technician-i-2nd-shift-site-2?utm_source=github&utm_medium=new-grad-list) | Midland, Texas |  | Oct 14 |
 | **Firefly Aerospace** | [Propulsion Engineer I (Spacecraft Fluids)](https://spacejobs.now/jobs/firefly-aerospace/propulsion-engineer-i-spacecraft-fluids?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Oct 8 |
+| **York Space Systems** | [Junior Software Test Automation Engineer](https://spacejobs.now/jobs/york-space-systems/junior-software-test-automation-engineer?utm_source=github&utm_medium=new-grad-list) | Greenwood Village, CO and 1 more | $100,000–$128,000/yr | Oct 6 |
 | **CesiumAstro** | [Assembly Technician I](https://spacejobs.now/jobs/cesiumastro/assembly-technician-i?utm_source=github&utm_medium=new-grad-list) | Austin, TX |  | Oct 1 |
-| **Intuitive Machines** | [Orbit Determination and Navigation Engineer I, II](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-i-ii?utm_source=github&utm_medium=new-grad-list) | Glen Burnie, MD and 11 more |  | Sep 23 |
+| **Intuitive Machines** | [Orbit Determination and Navigation Engineer I, II](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-i-ii?utm_source=github&utm_medium=new-grad-list) | Glen Burnie, MD and 10 more | $71,000–$104,000/yr | Sep 23 |
 | **SpaceX** | [New Graduate Engineer, Power Generation (Starship)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-power-generation-starship?utm_source=github&utm_medium=new-grad-list) | Starbase, TX |  | Sep 11 |
 | **SpaceX** | [New Graduate Engineer, Software (Starship)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-software-starship?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA and 1 more |  | Sep 8 |
 | **SpaceX** | [Apprentice Controls Technician](https://spacejobs.now/jobs/spacex/apprentice-controls-technician?utm_source=github&utm_medium=new-grad-list) | McGregor, TX |  | Aug 25 |

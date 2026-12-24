@@ -1,6 +1,6 @@
 # New grad space jobs in Europe, Canada and Asia-Pacific
 
-31 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 24 Dec 2026.
+32 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 24 Dec 2026.
 
 [Back to the United States list](README.md)
 
@@ -8,6 +8,7 @@
 |---|---|---|---|---|
 | **SES** | [(Junior) Specialist, Accounts Payable](https://spacejobs.now/jobs/ses/junior-specialist-accounts-payable?utm_source=github&utm_medium=new-grad-list) | Chennai, Tamil Nadu, India |  | Dec 22 |
 | **Open Cosmos** | [Procurement Specialist (Entry level)](https://spacejobs.now/jobs/open-cosmos/procurement-specialist-entry-level?utm_source=github&utm_medium=new-grad-list) | Didcot, United Kingdom |  | Dec 22 |
+| **OHB** | [Duales Studium - Elektrotechnik (m/w/d)](https://spacejobs.now/jobs/ohb/duales-studium-elektrotechnik-m-w-d?utm_source=github&utm_medium=new-grad-list) | Bremen, Germany |  | Dec 22 |
 | **European Space Agency (ESA)** | [Czech National Graduate Trainee in Advanced Materials and Process Engineering](https://spacejobs.now/jobs/esa/czech-national-graduate-trainee-in-advanced-materials-and-process-engineering?utm_source=github&utm_medium=new-grad-list) | Noordwijk, Netherlands |  | Dec 15 |
 | **European Space Agency (ESA)** | [Czech National Graduate Trainee in FDIR System Engineering](https://spacejobs.now/jobs/esa/czech-national-graduate-trainee-in-fdir-system-engineering?utm_source=github&utm_medium=new-grad-list) | Noordwijk, Netherlands |  | Dec 15 |
 | **European Space Agency (ESA)** | [Czech National Graduate Trainee in AI-Assisted Flight Software Development](https://spacejobs.now/jobs/esa/czech-national-graduate-trainee-in-ai-assisted-flight-software-development?utm_source=github&utm_medium=new-grad-list) | Noordwijk, Netherlands |  | Dec 15 |
@@ -28,7 +29,6 @@
 | **Thales Alenia Space** | [Concepteur Electronique RF Junior - F/H](https://spacejobs.now/jobs/thales-alenia-space/concepteur-electronique-rf-junior-f-h?utm_source=github&utm_medium=new-grad-list) | Toulouse, Haute-Garonne, France |  | Oct 24 |
 | **OHB** | [Ausbildung Industriemechaniker*in (m/w/d) ab 2027 in unserer Technologiewerkstatt](https://spacejobs.now/jobs/ohb/ausbildung-industriemechaniker-in-m-w-d-ab-2027-in-unserer-technologiewerkstatt?utm_source=github&utm_medium=new-grad-list) | Augsburg, Germany |  | Oct 15 |
 | **Rocket Lab** | [Junior Manufacturing Engineer](https://spacejobs.now/jobs/rocket-lab/junior-manufacturing-engineer?utm_source=github&utm_medium=new-grad-list) | Auckland, New Zealand |  | Oct 14 |
-| **Rocket Lab** | [Junior Radio Frequency Engineer - Test](https://spacejobs.now/jobs/rocket-lab/junior-radio-frequency-engineer-test?utm_source=github&utm_medium=new-grad-list) | Auckland, New Zealand |  | Oct 8 |
 | **Foundational** | [Apprentice Technician](https://spacejobs.now/jobs/foundational/apprentice-technician?utm_source=github&utm_medium=new-grad-list) | London, United Kingdom |  | Sep 30 |
 | **Rocket Lab** | [Junior Development Engineer - Neutron](https://spacejobs.now/jobs/rocket-lab/junior-development-engineer-neutron?utm_source=github&utm_medium=new-grad-list) | Auckland, New Zealand |  | Sep 14 |
 | **Rocket Lab** | [Launch Technician I - Mechanical](https://spacejobs.now/jobs/rocket-lab/launch-technician-i-mechanical?utm_source=github&utm_medium=new-grad-list) | Mahia, New Zealand |  | Sep 2 |
@@ -36,4 +36,5 @@
 | **OHB** | [Ausbildung Leichtflugzeugbauer*in (m/w/d) ab 2027 in unserer Technologiewerkstatt](https://spacejobs.now/jobs/ohb/ausbildung-leichtflugzeugbauer-in-m-w-d-ab-2027-in-unserer-technologiewerkstatt?utm_source=github&utm_medium=new-grad-list) | Augsburg, Germany |  | Jul 28 |
 | **OHB** | [Ausbildung Zerspanungsmechaniker*in (m/w/d) ab 2027 in unserer Technologiewerkstatt](https://spacejobs.now/jobs/ohb/ausbildung-zerspanungsmechaniker-in-m-w-d-ab-2027-in-unserer-technologiewerkstatt?utm_source=github&utm_medium=new-grad-list) | Augsburg, Germany |  | Jul 28 |
 | **OKAPI:Orbits** | [(Junior) Aerospace Engineer - Space Safety & SSA (m/w/d)](https://spacejobs.now/jobs/okapi-orbits/junior-aerospace-engineer-space-safety-ssa-m-w-d?utm_source=github&utm_medium=new-grad-list) | Brunswick, Germany |  | Feb 17 |
+| **NanoAvionics** | [Junior Electronics Engineer](https://spacejobs.now/jobs/nanoavionics/junior-electronics-engineer?utm_source=github&utm_medium=new-grad-list) | Vilnius, Lithuania |  | Sep 10 |
 | **CesiumAstro** | [Communications Test Engineer I](https://spacejobs.now/jobs/cesiumastro/communications-test-engineer-i?utm_source=github&utm_medium=new-grad-list) | Milton Keynes, United Kingdom |  | Sep 3 |

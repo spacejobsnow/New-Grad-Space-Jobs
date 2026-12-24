@@ -1,11 +1,11 @@
 ---
 title: "Entry-level avionics and electrical jobs at space companies (new grad 2026 and 2027)"
-description: "26 open entry-level avionics and electrical roles at space companies in the US (SpaceX, NASA Jet Propulsion Laboratory (JPL), United Launch Alliance, True Anomaly and more), updated daily."
+description: "29 open entry-level avionics and electrical roles at space companies in the US (SpaceX, NASA Jet Propulsion Laboratory (JPL), United Launch Alliance, BAE Systems Space & Mission Systems and more), updated daily."
 ---
 
 # Entry-level avionics and electrical jobs at space companies (new grad 2026 and 2027)
 
-**26 open in the United States at 14 companies, most at SpaceX, NASA Jet Propulsion Laboratory (JPL), United Launch Alliance, True Anomaly, Lockheed Martin. Updated 24 Dec 2026.**
+**29 open in the United States at 16 companies, most at SpaceX, NASA Jet Propulsion Laboratory (JPL), United Launch Alliance, BAE Systems Space & Mission Systems, Lockheed Martin. Updated 24 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/avionics-electrical?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **BAE Systems Space & Mission Systems** | [Project Engineer I - Electrical](https://spacejobs.now/jobs/bae-systems-space/project-engineer-i-electrical?utm_source=github&utm_medium=new-grad-list) | Westminster, CO | $118,095–$200,762/yr | Dec 23 |
+| **BAE Systems Space & Mission Systems** | [Project Engineer I – Electrical Harness](https://spacejobs.now/jobs/bae-systems-space/project-engineer-i-electrical-harness?utm_source=github&utm_medium=new-grad-list) | Westminster, CO | $118,095–$200,762/yr | Dec 23 |
 | **Lockheed Martin** | [Component Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/component-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO and 1 more | $65,500–$121,700/yr | Dec 16 |
 | **Lockheed Martin** | [Electrical Engineer Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/electrical-engineer-associate-early-career?utm_source=github&utm_medium=new-grad-list) | Kings Bay Base, GA | $58,200–$108,200/yr | Dec 15 |
 | **Amazon Leo** | [Junior ASIC Design Verification Engineer](https://spacejobs.now/jobs/amazon-leo/junior-asic-design-verification-engineer?utm_source=github&utm_medium=new-grad-list) | San Diego, California | $122,600–$170,000/yr | Dec 9 |
@@ -23,6 +25,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Space Dynamics Laboratory** | [Entry-Level Electrical Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/entry-level-electrical-engineer?utm_source=github&utm_medium=new-grad-list) | North Logan, UT | $66,500–$118,500/yr | Nov 25 |
 | **SpaceX** | [New Graduate Engineer, Electrical (Starfall)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-electrical-starfall?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $105,000–$140,000/yr | Nov 21 |
 | **United Launch Alliance** | [Electrical Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/electrical-engineer-1?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL |  | Nov 20 |
+| **Karman Space & Defense** | [Electrical Engineer I](https://spacejobs.now/jobs/karman-space-defense/electrical-engineer-i?utm_source=github&utm_medium=new-grad-list) | Seattle, Washington | $105,000–$130,000/yr | Nov 18 |
 | **Space Kinetic** | [Electrical Design Engineer (Entry Level)](https://spacejobs.now/jobs/space-kinetic/electrical-design-engineer-entry-level?utm_source=github&utm_medium=new-grad-list) | El Segundo, California | $80,000–$125,000/yr | Nov 9 |
 | **SpaceX** | [New Graduate Engineer, Electrical - Satellites (Starlink)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-electrical-satellites-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $105,000–$145,000/yr | Nov 5 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electronics Engineer I (Advanced Electronics Systems and Technologies / 345C)](https://spacejobs.now/jobs/jpl/electronics-engineer-i-advanced-electronics-systems-and-technologies-345c?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $97,656–$114,192/yr | Nov 5 |

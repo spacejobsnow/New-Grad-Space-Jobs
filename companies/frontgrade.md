@@ -1,6 +1,6 @@
 ---
 title: "Frontgrade Technologies new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "7 open entry-level Frontgrade Technologies roles in the US (Quality and mission assurance; Supply chain and facilities; Avionics and electrical), updated daily."
+description: "7 open entry-level Frontgrade Technologies roles in the US (Quality and mission assurance; Systems, integration and test; Avionics and electrical), updated daily."
 ---
 
 # Frontgrade Technologies new grad and entry-level jobs
@@ -13,7 +13,7 @@ Every Frontgrade Technologies role whose posting asks for no prior experience, n
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
-| **Frontgrade Technologies** | [Production Test Technician I, 2nd Shift](https://spacejobs.now/jobs/frontgrade/production-test-technician-i-2nd-shift?utm_source=github&utm_medium=new-grad-list) | Carlsbad, CA |  | Dec 22 |
+| **Frontgrade Technologies** | [Production Test Technician I, 2nd Shift](https://spacejobs.now/jobs/frontgrade/production-test-technician-i-2nd-shift?utm_source=github&utm_medium=new-grad-list) | Carlsbad, CA | $20.75–$24.91/hr | Dec 22 |
 | **Frontgrade Technologies** | [Manufacturing Training Specialist II](https://spacejobs.now/jobs/frontgrade/manufacturing-training-specialist-ii?utm_source=github&utm_medium=new-grad-list) | Exeter, NH | $85,000–$105,000/yr | Dec 17 |
 | **Frontgrade Technologies** | [Test Engineer II](https://spacejobs.now/jobs/frontgrade/test-engineer-ii?utm_source=github&utm_medium=new-grad-list) | Hauppauge, NY | $91,093–$113,866/yr | Dec 2 |
 | **Frontgrade Technologies** | [Quality Engineer II](https://spacejobs.now/jobs/frontgrade/quality-engineer-ii?utm_source=github&utm_medium=new-grad-list) | Carlsbad, CA | $87,449–$109,311/yr | Dec 1 |

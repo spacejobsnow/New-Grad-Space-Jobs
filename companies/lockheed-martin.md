@@ -1,11 +1,11 @@
 ---
 title: "Lockheed Martin new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "24 open entry-level Lockheed Martin roles in the US (Systems, integration and test; Business and programs; Manufacturing), updated daily."
+description: "23 open entry-level Lockheed Martin roles in the US (Systems, integration and test; Business and programs; Manufacturing), updated daily."
 ---
 
 # Lockheed Martin new grad and entry-level jobs
 
-**24 open in the United States. Updated 24 Dec 2026.**
+**23 open in the United States. Updated 24 Dec 2026.**
 
 Every Lockheed Martin role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from Lockheed Martin's own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/lockheed-martin?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -27,7 +27,6 @@ Every Lockheed Martin role whose posting asks for no prior experience, names new
 | **Lockheed Martin** | [Electro Mechanical Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | King of Prussia, PA and 2 more | $58,200–$135,200/yr | Dec 10 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Louisville, CO | $65,500–$121,700/yr | Dec 9 |
 | **Lockheed Martin** | [Manufacturing Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Courtland, AL | $58,200–$108,200/yr | Dec 8 |
-| **Lockheed Martin** | [Missile Mechanic Apprentice](https://spacejobs.now/jobs/lockheed-martin/missile-mechanic-apprentice?utm_source=github&utm_medium=new-grad-list) | Silverdale, WA | $27.07–$43/hr | Dec 7 |
 | **Lockheed Martin** | [Early Career Model Based Test Engineer](https://spacejobs.now/jobs/lockheed-martin/early-career-model-based-test-engineer?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $79,300–$147,300/yr | Dec 3 |
 | **Lockheed Martin** | [Integrated Program Planner Associate - Entry Level](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-associate-entry-level?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $55,700–$103,400/yr | Dec 3 |
 | **Lockheed Martin** | [Manufacturing Support Team Member Asc - Level 1](https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-team-member-asc-level-1?utm_source=github&utm_medium=new-grad-list) | Courtland, AL | $49,500–$91,900/yr | Nov 23 |

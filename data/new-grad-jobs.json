@@ -4,6 +4,118 @@
  "updated": "2026-12-24",
  "jobs": [
   {
+   "company": "PlanetiQ",
+   "title": "Entry-Level Embedded Software Engineer",
+   "location": "Golden, CO",
+   "in_us": true,
+   "states": [
+    "CO"
+   ],
+   "pay": "$80,000\u2013$140,000/yr",
+   "term": "posted-this-week",
+   "field": "gnc-flight-software",
+   "posted": "2026-12-23",
+   "url": "https://spacejobs.now/jobs/planetiq/entry-level-embedded-software-engineer?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "PlanetiQ",
+   "title": "Entry-Level Full-Stack Software Engineer",
+   "location": "Golden, CO",
+   "in_us": true,
+   "states": [
+    "CO"
+   ],
+   "pay": "$70,000\u2013$130,000/yr",
+   "term": "posted-this-week",
+   "field": "ground-software",
+   "posted": "2026-12-23",
+   "url": "https://spacejobs.now/jobs/planetiq/entry-level-full-stack-software-engineer?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "BAE Systems Space & Mission Systems",
+   "title": "Project Engineer I - Electrical",
+   "location": "Westminster, CO",
+   "in_us": true,
+   "states": [
+    "CO"
+   ],
+   "pay": "$118,095\u2013$200,762/yr",
+   "term": "posted-this-week",
+   "field": "avionics-electrical",
+   "posted": "2026-12-23",
+   "url": "https://spacejobs.now/jobs/bae-systems-space/project-engineer-i-electrical?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "BAE Systems Space & Mission Systems",
+   "title": "Project Engineer I \u2013 Electrical Harness",
+   "location": "Westminster, CO",
+   "in_us": true,
+   "states": [
+    "CO"
+   ],
+   "pay": "$118,095\u2013$200,762/yr",
+   "term": "posted-this-week",
+   "field": "avionics-electrical",
+   "posted": "2026-12-23",
+   "url": "https://spacejobs.now/jobs/bae-systems-space/project-engineer-i-electrical-harness?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Cable and Harness Technician \u2013 Level 1 or Level 2",
+   "location": "Sterling, VA",
+   "in_us": true,
+   "states": [
+    "VA"
+   ],
+   "pay": "$48,600\u2013$81,000/yr",
+   "term": "posted-this-week",
+   "field": "manufacturing",
+   "posted": "2026-12-23",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/cable-and-harness-technician-level-1-or-level-2?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Electronic Technician - Level 1 or Level 2",
+   "location": "Dulles, VA",
+   "in_us": true,
+   "states": [
+    "VA"
+   ],
+   "pay": "$48,600\u2013$81,000/yr",
+   "term": "posted-this-week",
+   "field": "manufacturing",
+   "posted": "2026-12-23",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/electronic-technician-level-1-or-level-2?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "Production Test Technician - Level 1 or Level 2",
+   "location": "Dulles, VA",
+   "in_us": true,
+   "states": [
+    "VA"
+   ],
+   "pay": "$44,600\u2013$74,300/yr",
+   "term": "posted-this-week",
+   "field": "manufacturing",
+   "posted": "2026-12-23",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/production-test-technician-level-1-or-level-2?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "(Skillbridge) Production Test Technician - Level 1 or Level 2",
+   "location": "Dulles, VA",
+   "in_us": true,
+   "states": [
+    "VA"
+   ],
+   "pay": "$44,600\u2013$74,300/yr",
+   "term": "posted-this-week",
+   "field": "manufacturing",
+   "posted": "2026-12-23",
+   "url": "https://spacejobs.now/jobs/northrop-grumman/skillbridge-production-test-technician-level-1-or-level-2?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "SES",
    "title": "(Junior) Specialist, Accounts Payable",
    "location": "Chennai, Tamil Nadu, India",
@@ -23,7 +135,7 @@
    "states": [
     "CA"
    ],
-   "pay": null,
+   "pay": "$20.75\u2013$24.91/hr",
    "term": "posted-this-week",
    "field": "manufacturing",
    "posted": "2026-12-22",
@@ -40,6 +152,18 @@
    "field": "supply-chain-facilities",
    "posted": "2026-12-22",
    "url": "https://spacejobs.now/jobs/open-cosmos/procurement-specialist-entry-level?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "OHB",
+   "title": "Duales Studium - Elektrotechnik (m/w/d)",
+   "location": "Bremen, Germany",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "term": "posted-this-week",
+   "field": "avionics-electrical",
+   "posted": "2026-12-22",
+   "url": "https://spacejobs.now/jobs/ohb/duales-studium-elektrotechnik-m-w-d?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Katalyst Space Technologies",
@@ -218,7 +342,7 @@
     "CA"
    ],
    "pay": "$82,400\u2013$113,300/yr",
-   "term": "posted-this-week",
+   "term": null,
    "field": "systems-test",
    "posted": "2026-12-17",
    "url": "https://spacejobs.now/jobs/rocket-lab/hitl-engineer-i-development-and-test?utm_source=github&utm_medium=new-grad-list"
@@ -232,7 +356,7 @@
     "CA"
    ],
    "pay": "$26.92\u2013$40.38/hr",
-   "term": "posted-this-week",
+   "term": null,
    "field": "manufacturing",
    "posted": "2026-12-17",
    "url": "https://spacejobs.now/jobs/relativity-space/cnc-setup-operator-i-second-shift?utm_source=github&utm_medium=new-grad-list"
@@ -246,7 +370,7 @@
     "NH"
    ],
    "pay": "$85,000\u2013$105,000/yr",
-   "term": "posted-this-week",
+   "term": null,
    "field": "business-programs",
    "posted": "2026-12-17",
    "url": "https://spacejobs.now/jobs/frontgrade/manufacturing-training-specialist-ii?utm_source=github&utm_medium=new-grad-list"
@@ -260,7 +384,7 @@
     "CA"
    ],
    "pay": "$94,848\u2013$109,408/yr",
-   "term": "posted-this-week",
+   "term": null,
    "field": "rf-communications",
    "posted": "2026-12-17",
    "url": "https://spacejobs.now/jobs/jpl/telecommunications-engineer-i?utm_source=github&utm_medium=new-grad-list"
@@ -274,7 +398,7 @@
     "CA"
    ],
    "pay": "$80,750\u2013$118,750/yr",
-   "term": "posted-this-week",
+   "term": null,
    "field": "gnc-flight-software",
    "posted": "2026-12-17",
    "url": "https://spacejobs.now/jobs/millennium-space-systems/astrodynamics-engineer-entry-level?utm_source=github&utm_medium=new-grad-list"
@@ -288,7 +412,7 @@
     "TX"
    ],
    "pay": null,
-   "term": "posted-this-week",
+   "term": null,
    "field": "mechanical-structures",
    "posted": "2026-12-17",
    "url": "https://spacejobs.now/jobs/firefly-aerospace/dow-skillbridge-mechanical-engineer-i?utm_source=github&utm_medium=new-grad-list"
@@ -302,7 +426,7 @@
     "CO"
    ],
    "pay": "$65,500\u2013$121,700/yr",
-   "term": "posted-this-week",
+   "term": null,
    "field": "mechanical-structures",
    "posted": "2026-12-16",
    "url": "https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
@@ -316,7 +440,7 @@
     "CO"
    ],
    "pay": "$65,500\u2013$121,700/yr",
-   "term": "posted-this-week",
+   "term": null,
    "field": "avionics-electrical",
    "posted": "2026-12-16",
    "url": "https://spacejobs.now/jobs/lockheed-martin/component-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
@@ -330,7 +454,7 @@
     "CO"
    ],
    "pay": "$58,200\u2013$121,700/yr",
-   "term": "posted-this-week",
+   "term": null,
    "field": "systems-test",
    "posted": "2026-12-16",
    "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
@@ -345,7 +469,7 @@
     "CO"
    ],
    "pay": "$67,000\u2013$140,000/yr",
-   "term": "posted-this-week",
+   "term": null,
    "field": "ground-software",
    "posted": "2026-12-16",
    "url": "https://spacejobs.now/jobs/lockheed-martin/software-engineer-early-career?utm_source=github&utm_medium=new-grad-list"
@@ -373,7 +497,7 @@
     "CO"
    ],
    "pay": "$78,500\u2013$118,000/yr",
-   "term": "posted-this-week",
+   "term": null,
    "field": "systems-test",
    "posted": "2026-12-16",
    "url": "https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-1-or-2?utm_source=github&utm_medium=new-grad-list"
@@ -543,20 +667,6 @@
    "url": "https://spacejobs.now/jobs/jpl/scientific-applications-software-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Vast",
-   "title": "Test Engineer I, Structures Test",
-   "location": "Long Beach, California",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$86,000\u2013$122,000/yr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-12-14",
-   "url": "https://spacejobs.now/jobs/vast/test-engineer-i-structures-test?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Lockheed Martin",
    "title": "Safety Engineer Associate - Early Career",
    "location": "Silverdale, WA",
@@ -597,6 +707,20 @@
    "field": "gnc-flight-software",
    "posted": "2026-12-11",
    "url": "https://spacejobs.now/jobs/spacex/new-graduate-software-engineer-starshield?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "York Space Systems",
+   "title": "AI&T Technician I",
+   "location": "Greenwood Village, CO",
+   "in_us": true,
+   "states": [
+    "CO"
+   ],
+   "pay": "$27\u2013$29/hr",
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-12-11",
+   "url": "https://spacejobs.now/jobs/york-space-systems/ai-t-technician-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "United Launch Alliance",
@@ -685,6 +809,20 @@
    "url": "https://spacejobs.now/jobs/omitron/solace-junior-software-test-engineer?utm_source=github&utm_medium=new-grad-list"
   },
   {
+   "company": "Karman Space & Defense",
+   "title": "Material and Process Engineer I",
+   "location": "Seattle, Washington",
+   "in_us": true,
+   "states": [
+    "WA"
+   ],
+   "pay": "$93,000\u2013$110,000/yr",
+   "term": null,
+   "field": "mechanical-structures",
+   "posted": "2026-12-09",
+   "url": "https://spacejobs.now/jobs/karman-space-defense/material-and-process-engineer-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "Relativity Space",
    "title": "Manufacturing Engineer I, Integrated Components",
    "location": "Long Beach, California",
@@ -728,6 +866,20 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
   },
   {
+   "company": "CACI",
+   "title": "Junior Systems Engineer",
+   "location": "Sarasota, FL",
+   "in_us": true,
+   "states": [
+    "FL"
+   ],
+   "pay": "$55,100\u2013$134,400/yr",
+   "term": null,
+   "field": "systems-test",
+   "posted": "2026-12-09",
+   "url": "https://spacejobs.now/jobs/caci/junior-systems-engineer?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "Peraton",
    "title": "Jr./Entry-Level Integration & Test Systems Engineer - Space Programs",
    "location": "Wallops Island, VA",
@@ -768,20 +920,6 @@
    "field": "avionics-electrical",
    "posted": "2026-12-09",
    "url": "https://spacejobs.now/jobs/amazon-leo/junior-asic-design-verification-engineer?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Voyager Technologies",
-   "title": "GNC Engineer Entry Level",
-   "location": "Pittsburgh, PA",
-   "in_us": true,
-   "states": [
-    "PA"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "gnc-flight-software",
-   "posted": "2026-12-08",
-   "url": "https://spacejobs.now/jobs/voyager/gnc-engineer-entry-level?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Quantum Space",
@@ -896,34 +1034,6 @@
    "url": "https://spacejobs.now/jobs/rocket-lab/quality-inspector-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "CACI",
-   "title": "Junior Systems Engineer",
-   "location": "Sarasota, FL",
-   "in_us": true,
-   "states": [
-    "FL"
-   ],
-   "pay": "$55,100\u2013$110,100/yr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-12-08",
-   "url": "https://spacejobs.now/jobs/caci/junior-systems-engineer?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Missile Mechanic Apprentice",
-   "location": "Silverdale, WA",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$27.07\u2013$43/hr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-12-07",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/missile-mechanic-apprentice?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Rocket Lab",
    "title": "Avionics Test Engineer I",
    "location": "Long Beach, CA",
@@ -992,6 +1102,20 @@
    "field": "launch-mission-ops",
    "posted": "2026-12-07",
    "url": "https://spacejobs.now/jobs/northrop-grumman/systems-engineer-flight-operations-flight-controller-level-1-2?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Karman Space & Defense",
+   "title": "Test Technician I",
+   "location": "Seattle, Washington",
+   "in_us": true,
+   "states": [
+    "WA"
+   ],
+   "pay": "$23.50\u2013$32/hr",
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-12-05",
+   "url": "https://spacejobs.now/jobs/karman-space-defense/test-technician-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "United Launch Alliance",
@@ -1200,6 +1324,20 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-associate-entry-level?utm_source=github&utm_medium=new-grad-list"
   },
   {
+   "company": "Karman Space & Defense",
+   "title": "Composites Technician I - Swing Shift",
+   "location": "Seattle, Washington",
+   "in_us": true,
+   "states": [
+    "WA"
+   ],
+   "pay": "$23\u2013$31/hr",
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-12-03",
+   "url": "https://spacejobs.now/jobs/karman-space-defense/composites-technician-i-swing-shift?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "Firefly Aerospace",
    "title": "Fluid Systems Engineer I / II (Alpha)",
    "location": "Cedar Park, TX",
@@ -1312,6 +1450,20 @@
    "url": "https://spacejobs.now/jobs/united-launch-alliance/launch-vehicle-propulsion-engineer-1?utm_source=github&utm_medium=new-grad-list"
   },
   {
+   "company": "X-Bow Systems",
+   "title": "Junior Technical Writer",
+   "location": "Luling, TX",
+   "in_us": true,
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "quality-safety",
+   "posted": "2026-12-02",
+   "url": "https://spacejobs.now/jobs/x-bow-systems/junior-technical-writer?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "Rocket Lab",
    "title": "Quality Engineer I",
    "location": "Pasadena, CA",
@@ -1382,6 +1534,20 @@
    "url": "https://spacejobs.now/jobs/frontgrade/quality-engineer-ii?utm_source=github&utm_medium=new-grad-list"
   },
   {
+   "company": "ThinkOrbital",
+   "title": "Junior Mechanical Engineer",
+   "location": "Boulder, Colorado",
+   "in_us": true,
+   "states": [
+    "CO"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "mechanical-structures",
+   "posted": "2026-12-01",
+   "url": "https://spacejobs.now/jobs/thinkorbital/junior-mechanical-engineer?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "Rocket Lab",
    "title": "Composite Apprentice",
    "location": "Auckland, New Zealand",
@@ -1392,20 +1558,6 @@
    "field": "manufacturing",
    "posted": "2026-12-01",
    "url": "https://spacejobs.now/jobs/rocket-lab/composite-apprentice?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "X-Bow Systems",
-   "title": "Junior Technical Writer",
-   "location": "Luling, TX",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "quality-safety",
-   "posted": "2026-12-01",
-   "url": "https://spacejobs.now/jobs/x-bow-systems/junior-technical-writer?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Northrop Grumman",
@@ -1490,20 +1642,6 @@
    "field": "propulsion",
    "posted": "2026-11-25",
    "url": "https://spacejobs.now/jobs/rocket-lab/spacecraft-propulsion-components-engineer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Rocket Lab",
-   "title": "Receiving Inspector I",
-   "location": "Silver Spring, MD",
-   "in_us": true,
-   "states": [
-    "MD"
-   ],
-   "pay": "$18\u2013$23/hr",
-   "term": null,
-   "field": "quality-safety",
-   "posted": "2026-11-25",
-   "url": "https://spacejobs.now/jobs/rocket-lab/receiving-inspector-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Rocket Lab",
@@ -1868,6 +2006,20 @@
    "url": "https://spacejobs.now/jobs/katalyst-space/junior-technical-recruiter?utm_source=github&utm_medium=new-grad-list"
   },
   {
+   "company": "Karman Space & Defense",
+   "title": "Electrical Engineer I",
+   "location": "Seattle, Washington",
+   "in_us": true,
+   "states": [
+    "WA"
+   ],
+   "pay": "$105,000\u2013$130,000/yr",
+   "term": null,
+   "field": "avionics-electrical",
+   "posted": "2026-11-18",
+   "url": "https://spacejobs.now/jobs/karman-space-defense/electrical-engineer-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "Relativity Space",
    "title": "New Grad 2027 - Materials & Processes Engineer I",
    "location": "Long Beach, California",
@@ -1880,6 +2032,20 @@
    "field": "quality-safety",
    "posted": "2026-11-18",
    "url": "https://spacejobs.now/jobs/relativity-space/new-grad-2027-materials-processes-engineer-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Karman Space & Defense",
+   "title": "Manufacturing Engineer I",
+   "location": "Seattle, Washington",
+   "in_us": true,
+   "states": [
+    "WA"
+   ],
+   "pay": "$80,200\u2013$110,000/yr",
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-11-18",
+   "url": "https://spacejobs.now/jobs/karman-space-defense/manufacturing-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
@@ -1908,20 +2074,6 @@
    "field": "ground-software",
    "posted": "2026-11-17",
    "url": "https://spacejobs.now/jobs/relativity-space/software-engineer-i-factory-platform?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "BAE Systems Space & Mission Systems",
-   "title": "Entry Level SPY Radar Technician",
-   "location": "Wallops Island, VA",
-   "in_us": true,
-   "states": [
-    "VA"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-11-17",
-   "url": "https://spacejobs.now/jobs/bae-systems-space/entry-level-spy-radar-technician?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "United Launch Alliance",
@@ -2079,18 +2231,18 @@
    "url": "https://spacejobs.now/jobs/isar-aerospace/junior-people-operations-specialist-m-f-d?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Rocket Lab",
-   "title": "IQC Inspector I",
-   "location": "Silver Spring, MD",
+   "company": "Observable Space",
+   "title": "Mechanical Engineer - New Graduate 2027",
+   "location": "Los Angeles, CA",
    "in_us": true,
    "states": [
-    "MD"
+    "CA"
    ],
-   "pay": "$18\u2013$23/hr",
+   "pay": null,
    "term": null,
-   "field": "quality-safety",
+   "field": "mechanical-structures",
    "posted": "2026-11-12",
-   "url": "https://spacejobs.now/jobs/rocket-lab/iqc-inspector-i?utm_source=github&utm_medium=new-grad-list"
+   "url": "https://spacejobs.now/jobs/observable-space/mechanical-engineer-new-graduate-2027?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "SpaceX",
@@ -2105,6 +2257,20 @@
    "field": "gnc-flight-software",
    "posted": "2026-11-12",
    "url": "https://spacejobs.now/jobs/spacex/new-graduate-engineer-aerospace-software-starfall?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "York Space Systems",
+   "title": "Production Planner I",
+   "location": "Greenwood Village, CO",
+   "in_us": true,
+   "states": [
+    "CO"
+   ],
+   "pay": "$65,000\u2013$85,000/yr",
+   "term": null,
+   "field": "supply-chain-facilities",
+   "posted": "2026-11-12",
+   "url": "https://spacejobs.now/jobs/york-space-systems/production-planner-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Iridium",
@@ -2629,7 +2795,7 @@
   {
    "company": "Virgin Galactic",
    "title": "Stress Engineer I",
-   "location": "Truth or Consequences, New Mexico",
+   "location": "Truth or Consequences, NM",
    "in_us": true,
    "states": [
     "NM"
@@ -3378,20 +3544,6 @@
    "url": "https://spacejobs.now/jobs/rocket-lab/junior-manufacturing-engineer?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "RTX",
-   "title": "Electro-Optics Systems Engineer I (Onsite)",
-   "location": "El Segundo, CA",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$62,900\u2013$119,700/yr",
-   "term": null,
-   "field": "science-imaging",
-   "posted": "2026-10-14",
-   "url": "https://spacejobs.now/jobs/rtx/electro-optics-systems-engineer-i-onsite?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "SpaceX",
    "title": "Jr. Sous Chef",
    "location": "Hawthorne, CA",
@@ -3404,18 +3556,6 @@
    "field": "other",
    "posted": "2026-10-08",
    "url": "https://spacejobs.now/jobs/spacex/jr-sous-chef?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Rocket Lab",
-   "title": "Junior Radio Frequency Engineer - Test",
-   "location": "Auckland, New Zealand",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "rf-communications",
-   "posted": "2026-10-08",
-   "url": "https://spacejobs.now/jobs/rocket-lab/junior-radio-frequency-engineer-test?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Firefly Aerospace",
@@ -3444,6 +3584,21 @@
    "field": "systems-test",
    "posted": "2026-10-06",
    "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineer-junior-mbse-top-secret?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "York Space Systems",
+   "title": "Junior Software Test Automation Engineer",
+   "location": "Greenwood Village, CO and 1 more",
+   "in_us": true,
+   "states": [
+    "CO",
+    "TX"
+   ],
+   "pay": "$100,000\u2013$128,000/yr",
+   "term": null,
+   "field": "systems-test",
+   "posted": "2026-10-06",
+   "url": "https://spacejobs.now/jobs/york-space-systems/junior-software-test-automation-engineer?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Relativity Space",
@@ -3584,6 +3739,20 @@
    "url": "https://spacejobs.now/jobs/rocket-lab/flight-analysis-engineer-i-ii?utm_source=github&utm_medium=new-grad-list"
   },
   {
+   "company": "York Space Systems",
+   "title": "Orbital Analyst I",
+   "location": "Greenwood Village, CO",
+   "in_us": true,
+   "states": [
+    "CO"
+   ],
+   "pay": "$95,000\u2013$135,000/yr",
+   "term": null,
+   "field": "gnc-flight-software",
+   "posted": "2026-09-30",
+   "url": "https://spacejobs.now/jobs/york-space-systems/orbital-analyst-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "Rocket Lab",
    "title": "Spacecraft Thermal Engineer I",
    "location": "Long Beach, CA",
@@ -3642,7 +3811,7 @@
   {
    "company": "Intuitive Machines",
    "title": "Orbit Determination and Navigation Engineer I, II",
-   "location": "Glen Burnie, MD and 11 more",
+   "location": "Glen Burnie, MD and 10 more",
    "in_us": true,
    "states": [
     "MD",
@@ -3654,7 +3823,7 @@
     "CO",
     "CA"
    ],
-   "pay": null,
+   "pay": "$71,000\u2013$104,000/yr",
    "term": null,
    "field": "gnc-flight-software",
    "posted": "2026-09-23",
@@ -3673,6 +3842,18 @@
    "field": "mechanical-structures",
    "posted": "2026-09-22",
    "url": "https://spacejobs.now/jobs/relativity-space/materials-processes-engineer-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Matter Intelligence",
+   "title": "Early Career Systems Engineer",
+   "location": "El Segundo",
+   "in_us": true,
+   "states": [],
+   "pay": null,
+   "term": null,
+   "field": "systems-test",
+   "posted": "2026-09-15",
+   "url": "https://spacejobs.now/jobs/matter-intelligence/early-career-systems-engineer?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Rocket Lab",
@@ -4485,6 +4666,18 @@
    "field": "manufacturing",
    "posted": "2025-11-10",
    "url": "https://spacejobs.now/jobs/rocket-lab/manufacturing-engineer-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "NanoAvionics",
+   "title": "Junior Electronics Engineer",
+   "location": "Vilnius, Lithuania",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "term": null,
+   "field": "avionics-electrical",
+   "posted": "2025-09-10",
+   "url": "https://spacejobs.now/jobs/nanoavionics/junior-electronics-engineer?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "CesiumAstro",
