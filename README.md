@@ -2,7 +2,7 @@
 
 Every open entry-level job at space companies, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list), a free job board for the space industry. A role is listed when its posting asks for no prior experience, names new or recent graduates, or is an early-career level.
 
-**293 open in the United States, 31 in Europe, Canada and Asia-Pacific, at 54 companies. Updated 23 Dec 2026.**
+**293 open in the United States, 31 in Europe, Canada and Asia-Pacific, at 54 companies. Updated 24 Dec 2026.**
 
 A role is added when the company posts it and taken off when the company takes it down. Pay is shown only where the posting states it. Each role opens its page on SpaceJobs.Now with the full posting, who may apply and how.
 
@@ -12,6 +12,7 @@ A role is added when the company posts it and taken off when the company takes i
 - International students and graduates: roles whose posting states no US citizenship requirement, in [Space-Jobs-for-International-Students](https://github.com/spacejobsnow/Space-Jobs-for-International-Students)
 - Roles that name a security clearance, entry-level first: [Cleared-Space-Jobs](https://github.com/spacejobsnow/Cleared-Space-Jobs)
 - The same list as data: [data/new-grad-jobs.json](data/new-grad-jobs.json) (CC BY 4.0)
+- The next launch: Falcon 9 Block 5, Starlink Group 15-21, 24 Dec 2026 (UTC). [Who built it, and which of those teams are hiring](https://spacejobs.now/rocket-launches/falcon-9-starlink-15-21?utm_source=github&utm_medium=new-grad-list)
 
 Many US roles require US citizenship or US person status (export rules); each role's page says so.
 

@@ -5,7 +5,7 @@ description: "10 open entry-level space jobs in Maryland (Rocket Lab, Quantum Sp
 
 # Entry-level space and aerospace jobs in Maryland (new grad 2026 and 2027)
 
-**10 open at 3 companies, most at Rocket Lab, Quantum Space, Intuitive Machines. Updated 23 Dec 2026.**
+**10 open at 3 companies, most at Rocket Lab, Quantum Space, Intuitive Machines. Updated 24 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/maryland?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

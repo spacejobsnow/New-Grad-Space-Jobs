@@ -1,11 +1,11 @@
 ---
 title: "Voyager Technologies new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "5 open entry-level Voyager Technologies roles in the US (Systems, integration and test; Flight software and GNC; Avionics and electrical), updated daily."
+description: "5 open entry-level Voyager Technologies roles in the US (Systems, integration and test; Manufacturing; Flight software and GNC), updated daily."
 ---
 
 # Voyager Technologies new grad and entry-level jobs
 
-**5 open in the United States. Updated 23 Dec 2026.**
+**5 open in the United States. Updated 24 Dec 2026.**
 
 Every Voyager Technologies role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from Voyager Technologies's own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/voyager?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
