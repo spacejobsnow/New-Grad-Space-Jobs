@@ -1,6 +1,6 @@
 ---
 title: "BAE Systems Space & Mission Systems new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "7 open entry-level BAE Systems Space & Mission Systems roles in the US (Avionics and electrical; Systems, integration and test; Business and programs), updated daily."
+description: "7 open entry-level BAE Systems Space & Mission Systems roles in the US (Avionics and electrical; Launch and mission operations; Flight software and GNC), updated daily."
 ---
 
 # BAE Systems Space & Mission Systems new grad and entry-level jobs
