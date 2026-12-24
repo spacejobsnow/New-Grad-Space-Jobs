@@ -143,6 +143,25 @@ def rows(jobs):
     return out
 
 
+def next_launch():
+    """The next dated rocket launch by a company on SpaceJobs.Now, linked to the page that says who built it (launches/upcoming.json,
+    rewritten as Launch Library 2 changes). No line when there is none: the list never waits on it."""
+    try:
+        url = STORE.rsplit("/", 1)[0] + "/launches/upcoming.json"
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "spacejobsnow-github-list"}), timeout=30) as r:
+            launches = json.load(r).get("launches") or []
+    except (OSError, ValueError) as e:
+        print(f"no launch line: {e}")
+        return []
+    now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    for l in launches:
+        if l.get("slug") and l["net"] > now and l.get("precision") in ("SEC", "MIN", "HR", "DAY") and (l.get("provider") or {}).get("employer"):
+            what = " ".join(cell(l["name"].replace(" | ", ", ")).split())
+            when = dt.date.fromisoformat(l["net"][:10]).strftime("%-d %b %Y")
+            return [f"- The next launch: {what}, {when} (UTC). [Who built it, and which of those teams are hiring]({link('/rocket-launches/' + l['slug'])})"]
+    return []
+
+
 def main():
     index = get("index")
     names = [f"kind-{k['kind']}" for k in index["kinds"]] + [s["code"] for s in index["states"]] + [f"facet-{f['facet']}" for f in index.get("facets", [])]
@@ -185,6 +204,7 @@ def main():
         "- International students and graduates: roles whose posting states no US citizenship requirement, in [Space-Jobs-for-International-Students](https://github.com/spacejobsnow/Space-Jobs-for-International-Students)",
         "- Roles that name a security clearance, entry-level first: [Cleared-Space-Jobs](https://github.com/spacejobsnow/Cleared-Space-Jobs)",
         "- The same list as data: [data/new-grad-jobs.json](data/new-grad-jobs.json) (CC BY 4.0)",
+        *next_launch(),
         "",
         "Many US roles require US citizenship or US person status (export rules); each role's page says so.",
         "",
