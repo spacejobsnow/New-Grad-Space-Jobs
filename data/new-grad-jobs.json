@@ -1,8 +1,22 @@
 {
  "source": "SpaceJobs.Now (https://spacejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "jobs": [
+  {
+   "company": "Voyager Technologies",
+   "title": "Cable Harness Engineer I",
+   "location": "Pittsburgh, PA",
+   "in_us": true,
+   "states": [
+    "PA"
+   ],
+   "pay": null,
+   "term": "posted-this-week",
+   "field": "avionics-electrical",
+   "posted": "2026-12-24",
+   "url": "https://spacejobs.now/jobs/voyager/cable-harness-engineer-i?utm_source=github&utm_medium=new-grad-list"
+  },
   {
    "company": "PlanetiQ",
    "title": "Entry-Level Embedded Software Engineer",
@@ -314,7 +328,7 @@
     "CA"
    ],
    "pay": "$106,000\u2013$160,000/yr",
-   "term": "posted-this-week",
+   "term": null,
    "field": "systems-test",
    "posted": "2026-12-18",
    "url": "https://spacejobs.now/jobs/relativity-space/avionics-test-automation-engineer-i?utm_source=github&utm_medium=new-grad-list"
@@ -328,7 +342,7 @@
     "MD"
    ],
    "pay": "$83,000\u2013$116,000/yr",
-   "term": "posted-this-week",
+   "term": null,
    "field": "systems-test",
    "posted": "2026-12-18",
    "url": "https://spacejobs.now/jobs/rocket-lab/test-engineer-i?utm_source=github&utm_medium=new-grad-list"
@@ -458,21 +472,6 @@
    "field": "systems-test",
    "posted": "2026-12-16",
    "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Software Engineer - Early Career",
-   "location": "Huntsville, AL and 1 more",
-   "in_us": true,
-   "states": [
-    "AL",
-    "CO"
-   ],
-   "pay": "$67,000\u2013$140,000/yr",
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-12-16",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/software-engineer-early-career?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "United Launch Alliance",
@@ -837,21 +836,6 @@
    "url": "https://spacejobs.now/jobs/relativity-space/manufacturing-engineer-i-integrated-components?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Quantum Space",
-   "title": "Propulsion Engineer I",
-   "location": "Rockville, MD and 1 more",
-   "in_us": true,
-   "states": [
-    "MD",
-    "CA"
-   ],
-   "pay": "$80,000\u2013$120,000/yr",
-   "term": null,
-   "field": "propulsion",
-   "posted": "2026-12-09",
-   "url": "https://spacejobs.now/jobs/quantum-space/propulsion-engineer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Lockheed Martin",
    "title": "Systems Integration/Test Engineer Asc - Early Career",
    "location": "Louisville, CO",
@@ -920,22 +904,6 @@
    "field": "avionics-electrical",
    "posted": "2026-12-09",
    "url": "https://spacejobs.now/jobs/amazon-leo/junior-asic-design-verification-engineer?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Quantum Space",
-   "title": "Flight Software Engineer I",
-   "location": "Rockville, MD and 2 more",
-   "in_us": true,
-   "states": [
-    "MD",
-    "CA",
-    "OK"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "gnc-flight-software",
-   "posted": "2026-12-08",
-   "url": "https://spacejobs.now/jobs/quantum-space/flight-software-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Viasat",
@@ -1630,6 +1598,22 @@
    "url": "https://spacejobs.now/jobs/rocket-lab/radar-phased-array-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
+   "company": "Lockheed Martin",
+   "title": "Software Engineer - Early Career",
+   "location": "King of Prussia, PA and 2 more",
+   "in_us": true,
+   "states": [
+    "PA",
+    "AL",
+    "CO"
+   ],
+   "pay": "$67,000\u2013$140,000/yr",
+   "term": null,
+   "field": "ground-software",
+   "posted": "2026-11-27",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/software-engineer-early-career?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "Rocket Lab",
    "title": "Spacecraft Propulsion Components Engineer I",
    "location": "Long Beach, CA",
@@ -2118,21 +2102,6 @@
    "url": "https://spacejobs.now/jobs/virgin-galactic/engineer-i-materials-processes-composite-materials?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Quantum Space",
-   "title": "Mechanical Engineer I",
-   "location": "Rockville, MD and 1 more",
-   "in_us": true,
-   "states": [
-    "MD",
-    "CA"
-   ],
-   "pay": "$85,000\u2013$110,000/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-11-17",
-   "url": "https://spacejobs.now/jobs/quantum-space/mechanical-engineer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Northrop Grumman",
    "title": "(Skillbridge) Flight Controller Level 1/2 - Spacecraft Operations - Colorado Springs",
    "location": "Colorado Springs, CO",
@@ -2467,6 +2436,22 @@
    "url": "https://spacejobs.now/jobs/relativity-space/vehicle-structures-engineer-i-heat-shield?utm_source=github&utm_medium=new-grad-list"
   },
   {
+   "company": "Lockheed Martin",
+   "title": "A/AI Machine Learning Engineering Asc - Early Career",
+   "location": "Littleton, CO and 2 more",
+   "in_us": true,
+   "states": [
+    "CO",
+    "CA",
+    "PA"
+   ],
+   "pay": "$75,400\u2013$140,000/yr",
+   "term": null,
+   "field": "science-imaging",
+   "posted": "2026-11-06",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-asc-early-career?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "German Aerospace Center (DLR)",
    "title": "Duales Studium Embedded Systems - Fachrichtung Aerospace Engineering (w/m/d)",
    "location": "Braunschweig, Germany",
@@ -2491,23 +2476,9 @@
    "url": "https://spacejobs.now/jobs/ses/junior-analyst-security-operations?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "National Radio Astronomy Observatory",
-   "title": "Servo-Fiber, Technician I-III",
-   "location": "NM",
-   "in_us": true,
-   "states": [
-    "NM"
-   ],
-   "pay": "$27.00/hr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-11-06",
-   "url": "https://spacejobs.now/jobs/national-radio-astronomy-observatory/servo-fiber-technician-i-iii?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "BAE Systems Space & Mission Systems",
    "title": "Space Operations Specialist I \u2013 Space Systems Ops & Sustainment",
-   "location": "Las Cruces, New Mexico",
+   "location": "Las Cruces, NM",
    "in_us": true,
    "states": [
     "NM"
@@ -2603,6 +2574,34 @@
    "url": "https://spacejobs.now/jobs/jpl/power-systems-engineer-i-345a?utm_source=github&utm_medium=new-grad-list"
   },
   {
+   "company": "Amazon Leo",
+   "title": "Software Development Engineer, Amazon Leo, Early Career - 2027 (US)",
+   "location": "Redmond, Washington",
+   "in_us": true,
+   "states": [
+    "WA"
+   ],
+   "pay": "$129,000/yr",
+   "term": null,
+   "field": "ground-software",
+   "posted": "2026-11-05",
+   "url": "https://spacejobs.now/jobs/amazon-leo/software-development-engineer-amazon-leo-early-career-2027-us?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Amazon Leo",
+   "title": "Software Development Engineer (Embedded systems), Amazon Leo, Early Career - 2027 (US)",
+   "location": "Redmond, Washington",
+   "in_us": true,
+   "states": [
+    "WA"
+   ],
+   "pay": "$129,000/yr",
+   "term": null,
+   "field": "gnc-flight-software",
+   "posted": "2026-11-05",
+   "url": "https://spacejobs.now/jobs/amazon-leo/software-development-engineer-embedded-systems-amazon-leo-early-career-2027-us?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "E-Space",
    "title": "Junior Facilities Maintenance Technician",
    "location": "Arlington, TX",
@@ -2688,6 +2687,20 @@
   },
   {
    "company": "Lockheed Martin",
+   "title": "Materials Engineer Asc - Early Career",
+   "location": "Littleton, CO",
+   "in_us": true,
+   "states": [
+    "CO"
+   ],
+   "pay": "$65,500\u2013$121,700/yr",
+   "term": null,
+   "field": "mechanical-structures",
+   "posted": "2026-10-31",
+   "url": "https://spacejobs.now/jobs/lockheed-martin/materials-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Lockheed Martin",
    "title": "Integrated Program Planner Asc - Level 1",
    "location": "Littleton, CO",
    "in_us": true,
@@ -2727,7 +2740,7 @@
   {
    "company": "BAE Systems Space & Mission Systems",
    "title": "Systems Engineer I \u2013 Core Systems Engineering - $5,000 Sign On Bonus",
-   "location": "Broomfield, Colorado and 1 more",
+   "location": "Broomfield, CO",
    "in_us": true,
    "states": [
     "CO"
@@ -3544,6 +3557,20 @@
    "url": "https://spacejobs.now/jobs/rocket-lab/junior-manufacturing-engineer?utm_source=github&utm_medium=new-grad-list"
   },
   {
+   "company": "Amazon Leo",
+   "title": "ASIC Engineer Early Career - 2027, Project Leo",
+   "location": "Redmond, Washington",
+   "in_us": true,
+   "states": [
+    "WA"
+   ],
+   "pay": "$131,800\u2013$185,000/yr",
+   "term": null,
+   "field": "avionics-electrical",
+   "posted": "2026-10-13",
+   "url": "https://spacejobs.now/jobs/amazon-leo/asic-engineer-early-career-2027-project-leo?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "SpaceX",
    "title": "Jr. Sous Chef",
    "location": "Hawthorne, CA",
@@ -3811,7 +3838,7 @@
   {
    "company": "Intuitive Machines",
    "title": "Orbit Determination and Navigation Engineer I, II",
-   "location": "Glen Burnie, MD and 10 more",
+   "location": "Glen Burnie, MD and 11 more",
    "in_us": true,
    "states": [
     "MD",
@@ -4080,6 +4107,20 @@
    "field": "gnc-flight-software",
    "posted": "2026-08-25",
    "url": "https://spacejobs.now/jobs/true-anomaly/flight-software-engineer-i-temp-to-hire?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Amazon Leo",
+   "title": "Software Development Engineer, Amazon Leo, Early Career - 2026",
+   "location": "Redmond, Washington",
+   "in_us": true,
+   "states": [
+    "WA"
+   ],
+   "pay": "$129,000/yr",
+   "term": null,
+   "field": "ground-software",
+   "posted": "2026-08-25",
+   "url": "https://spacejobs.now/jobs/amazon-leo/software-development-engineer-amazon-leo-early-career-2026?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Relativity Space",

@@ -1,11 +1,11 @@
 ---
 title: "Karman Space & Defense new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "5 open entry-level Karman Space & Defense roles in the US (Manufacturing; Avionics and electrical; Mechanical, structures and thermal), updated daily."
+description: "5 open entry-level Karman Space & Defense roles in the US (Manufacturing; Mechanical, structures and thermal; Avionics and electrical), updated daily."
 ---
 
 # Karman Space & Defense new grad and entry-level jobs
 
-**5 open in the United States. Updated 24 Dec 2026.**
+**5 open in the United States. Updated 25 Dec 2026.**
 
 Every Karman Space & Defense role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from Karman Space & Defense's own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/karman-space-defense?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

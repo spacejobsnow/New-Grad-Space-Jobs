@@ -1,11 +1,11 @@
 ---
 title: "Entry-level space and aerospace jobs in Washington (new grad 2026 and 2027)"
-description: "23 open entry-level space jobs in Washington (SpaceX, Karman Space & Defense, Cowboy Space, Amazon Leo and more), updated daily."
+description: "27 open entry-level space jobs in Washington (SpaceX, Amazon Leo, Karman Space & Defense, Cowboy Space and more), updated daily."
 ---
 
 # Entry-level space and aerospace jobs in Washington (new grad 2026 and 2027)
 
-**23 open at 6 companies, most at SpaceX, Karman Space & Defense, Cowboy Space, Amazon Leo, Stoke Space. Updated 24 Dec 2026.**
+**27 open at 6 companies, most at SpaceX, Amazon Leo, Karman Space & Defense, Cowboy Space, Stoke Space. Updated 25 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/washington?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -24,9 +24,13 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Karman Space & Defense** | [Manufacturing Engineer I](https://spacejobs.now/jobs/karman-space-defense/manufacturing-engineer-i?utm_source=github&utm_medium=new-grad-list) | Seattle, Washington | $80,200–$110,000/yr | Nov 18 |
 | **SpaceX** | [New Graduate Engineer, Mechanical - Satellites (Starlink)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-mechanical-satellites-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $100,000–$135,000/yr | Nov 5 |
 | **SpaceX** | [New Graduate Engineer, Electrical - Satellites (Starlink)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-electrical-satellites-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $105,000–$145,000/yr | Nov 5 |
+| **Amazon Leo** | [Software Development Engineer, Amazon Leo, Early Career - 2027 (US)](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-amazon-leo-early-career-2027-us?utm_source=github&utm_medium=new-grad-list) | Redmond, Washington | $129,000/yr | Nov 5 |
+| **Amazon Leo** | [Software Development Engineer (Embedded systems), Amazon Leo, Early Career - 2027 (US)](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-embedded-systems-amazon-leo-early-career-2027-us?utm_source=github&utm_medium=new-grad-list) | Redmond, Washington | $129,000/yr | Nov 5 |
 | **Cowboy Space** | [Fluids Engineer - Early Career](https://spacejobs.now/jobs/cowboy-space/fluids-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | Kent, Washington | $116,000–$148,500/yr | Oct 30 |
 | **Cowboy Space** | [TCA Mechanical Design Engineer Level 1](https://spacejobs.now/jobs/cowboy-space/tca-mechanical-design-engineer-level-1?utm_source=github&utm_medium=new-grad-list) | Kent, Washington | $116,000–$148,500/yr | Oct 30 |
 | **Cowboy Space** | [Turbomachinery Engineer - Early Career](https://spacejobs.now/jobs/cowboy-space/turbomachinery-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | Kent, Washington | $116,000–$148,500/yr | Oct 30 |
+| **Amazon Leo** | [ASIC Engineer Early Career - 2027, Project Leo](https://spacejobs.now/jobs/amazon-leo/asic-engineer-early-career-2027-project-leo?utm_source=github&utm_medium=new-grad-list) | Redmond, Washington | $131,800–$185,000/yr | Oct 13 |
+| **Amazon Leo** | [Software Development Engineer, Amazon Leo, Early Career - 2026](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-amazon-leo-early-career-2026?utm_source=github&utm_medium=new-grad-list) | Redmond, Washington | $129,000/yr | Aug 25 |
 | **SpaceX** | [New Graduate Engineer, Software Security - '26/'27 (Starlink)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-software-security-26-27-starlink?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA and 3 more |  | Aug 19 |
 | **SpaceX** | [New Graduate Engineer, Software - '26/'27 (Starlink)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-software-26-27-starlink?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX and 2 more |  | Aug 14 |
 | **SpaceX** | [New Graduate Engineer, Mechanical - '26/'27 (Starlink)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-mechanical-26-27-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $100,000–$135,000/yr | Aug 14 |

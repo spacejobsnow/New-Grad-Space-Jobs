@@ -5,7 +5,7 @@ description: "9 open entry-level rf, communications and payloads roles at space 
 
 # Entry-level rf, communications and payloads jobs at space companies (new grad 2026 and 2027)
 
-**9 open in the United States at 3 companies, most at Rocket Lab, NASA Jet Propulsion Laboratory (JPL), Inversion Space. Updated 24 Dec 2026.**
+**9 open in the United States at 3 companies, most at Rocket Lab, NASA Jet Propulsion Laboratory (JPL), Inversion Space. Updated 25 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/rf-communications?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
