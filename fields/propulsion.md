@@ -1,11 +1,11 @@
 ---
 title: "Entry-level propulsion jobs at space companies (new grad 2026 and 2027)"
-description: "10 open entry-level propulsion roles at space companies in the US (Firefly Aerospace, United Launch Alliance, Rocket Lab, SpaceX and more), updated daily."
+description: "10 open entry-level propulsion roles at space companies in the US (Firefly Aerospace, Rocket Lab, United Launch Alliance, SpaceX and more), updated daily."
 ---
 
 # Entry-level propulsion jobs at space companies (new grad 2026 and 2027)
 
-**10 open in the United States at 5 companies, most at Firefly Aerospace, United Launch Alliance, Rocket Lab, SpaceX, Varda Space Industries. Updated 25 Dec 2026.**
+**10 open in the United States at 5 companies, most at Firefly Aerospace, Rocket Lab, United Launch Alliance, SpaceX, Varda Space Industries. Updated 25 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/propulsion?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

@@ -1,11 +1,11 @@
 ---
 title: "Entry-level business and programs jobs at space companies (new grad 2026 and 2027)"
-description: "11 open entry-level business and programs roles at space companies in the US (Lockheed Martin, BAE Systems Space & Mission Systems, CesiumAstro, Rocket Lab and more), updated daily."
+description: "11 open entry-level business and programs roles at space companies in the US (Lockheed Martin, Vast, Rocket Lab, Katalyst Space Technologies and more), updated daily."
 ---
 
 # Entry-level business and programs jobs at space companies (new grad 2026 and 2027)
 
-**11 open in the United States at 7 companies, most at Lockheed Martin, BAE Systems Space & Mission Systems, CesiumAstro, Rocket Lab, Frontgrade Technologies. Updated 25 Dec 2026.**
+**11 open in the United States at 7 companies, most at Lockheed Martin, Vast, Rocket Lab, Katalyst Space Technologies, BAE Systems Space & Mission Systems. Updated 25 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/business-programs?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

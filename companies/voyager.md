@@ -1,6 +1,6 @@
 ---
 title: "Voyager Technologies new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "5 open entry-level Voyager Technologies roles in the US (Systems, integration and test; Avionics and electrical; Manufacturing), updated daily."
+description: "5 open entry-level Voyager Technologies roles in the US (Avionics and electrical; Systems, integration and test; Manufacturing), updated daily."
 ---
 
 # Voyager Technologies new grad and entry-level jobs
