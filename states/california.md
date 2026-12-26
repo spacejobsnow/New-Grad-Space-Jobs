@@ -1,11 +1,11 @@
 ---
 title: "Entry-level space and aerospace jobs in California (new grad 2026 and 2027)"
-description: "115 open entry-level space jobs in California (Relativity Space, Rocket Lab, SpaceX, NASA Jet Propulsion Laboratory (JPL) and more), updated daily."
+description: "114 open entry-level space jobs in California (Relativity Space, Rocket Lab, SpaceX, NASA Jet Propulsion Laboratory (JPL) and more), updated daily."
 ---
 
 # Entry-level space and aerospace jobs in California (new grad 2026 and 2027)
 
-**115 open at 22 companies, most at Relativity Space, Rocket Lab, SpaceX, NASA Jet Propulsion Laboratory (JPL), True Anomaly. Updated 25 Dec 2026.**
+**114 open at 22 companies, most at Relativity Space, Rocket Lab, SpaceX, NASA Jet Propulsion Laboratory (JPL), True Anomaly. Updated 26 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/california?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -21,12 +21,11 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Relativity Space** | [CNC Setup Operator I, Second Shift](https://spacejobs.now/jobs/relativity-space/cnc-setup-operator-i-second-shift?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $26.92–$40.38/hr | Dec 17 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Telecommunications Engineer I](https://spacejobs.now/jobs/jpl/telecommunications-engineer-i?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $94,848–$109,408/yr | Dec 17 |
 | **Millennium Space Systems** | [Astrodynamics Engineer (Entry-Level)](https://spacejobs.now/jobs/millennium-space-systems/astrodynamics-engineer-entry-level?utm_source=github&utm_medium=new-grad-list) | El Segundo, CA | $80,750–$118,750/yr | Dec 17 |
-| **Lockheed Martin** | [Financial Management Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/financial-management-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Sunnyvale, CA and 2 more | $55,700–$114,900/yr | Dec 15 |
+| **Lockheed Martin** | [Financial Management Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/financial-management-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Sunnyvale, CA and 1 more | $55,700–$114,900/yr | Dec 15 |
 | **Inversion Space** | [RF Engineer I (Entry-Level)](https://spacejobs.now/jobs/inversion-space/rf-engineer-i-entry-level?utm_source=github&utm_medium=new-grad-list) | Los Angeles, California | $77,000–$116,000/yr | Dec 15 |
 | **Relativity Space** | [Machinist I, MET Lab](https://spacejobs.now/jobs/relativity-space/machinist-i-met-lab?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $26.92–$40.38/hr | Dec 15 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Scientific Applications Software Engineer I](https://spacejobs.now/jobs/jpl/scientific-applications-software-engineer-i?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $94,328–$115,648/yr | Dec 15 |
 | **SpaceX** | [New Graduate Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/new-graduate-software-engineer-starshield?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Dec 11 |
-| **Lockheed Martin** | [Electro Mechanical Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | King of Prussia, PA and 2 more | $58,200–$135,200/yr | Dec 10 |
 | **Relativity Space** | [Manufacturing Engineer I, Integrated Components](https://spacejobs.now/jobs/relativity-space/manufacturing-engineer-i-integrated-components?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Dec 9 |
 | **Amazon Leo** | [Junior ASIC Design Verification Engineer](https://spacejobs.now/jobs/amazon-leo/junior-asic-design-verification-engineer?utm_source=github&utm_medium=new-grad-list) | San Diego, California | $122,600–$170,000/yr | Dec 9 |
 | **Rocket Lab** | [Quality Inspector I](https://spacejobs.now/jobs/rocket-lab/quality-inspector-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $22–$27/hr | Dec 8 |

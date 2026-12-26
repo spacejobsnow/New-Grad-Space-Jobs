@@ -1,7 +1,7 @@
 {
  "source": "SpaceJobs.Now (https://spacejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "jobs": [
   {
    "company": "Voyager Technologies",
@@ -434,7 +434,7 @@
   {
    "company": "Lockheed Martin",
    "title": "Mechanical Engineer Asc - Early Career",
-   "location": "Littleton, CO and 1 more",
+   "location": "Littleton, CO",
    "in_us": true,
    "states": [
     "CO"
@@ -504,12 +504,11 @@
   {
    "company": "Lockheed Martin",
    "title": "Financial Management Asc - Early Career",
-   "location": "Sunnyvale, CA and 2 more",
+   "location": "Sunnyvale, CA and 1 more",
    "in_us": true,
    "states": [
     "CA",
-    "CO",
-    "PA"
+    "CO"
    ],
    "pay": "$55,700\u2013$114,900/yr",
    "term": null,
@@ -751,20 +750,6 @@
   },
   {
    "company": "Lockheed Martin",
-   "title": "Satellite Mission Engr Asc - Early Career",
-   "location": "White Sands, NM",
-   "in_us": true,
-   "states": [
-    "NM"
-   ],
-   "pay": "$58,200\u2013$108,200/yr",
-   "term": null,
-   "field": "launch-mission-ops",
-   "posted": "2026-12-10",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/satellite-mission-engr-asc-early-career?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Lockheed Martin",
    "title": "Project Engineer Asc - Early Career",
    "location": "Englewood, CO and 1 more",
    "in_us": true,
@@ -776,22 +761,6 @@
    "field": "business-programs",
    "posted": "2026-12-10",
    "url": "https://spacejobs.now/jobs/lockheed-martin/project-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Electro Mechanical Engineer Asc - Early Career",
-   "location": "King of Prussia, PA and 2 more",
-   "in_us": true,
-   "states": [
-    "PA",
-    "CA",
-    "AL"
-   ],
-   "pay": "$58,200\u2013$135,200/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-12-10",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Omitron",
@@ -834,20 +803,6 @@
    "field": "manufacturing",
    "posted": "2026-12-09",
    "url": "https://spacejobs.now/jobs/relativity-space/manufacturing-engineer-i-integrated-components?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Systems Integration/Test Engineer Asc - Early Career",
-   "location": "Louisville, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$65,500\u2013$121,700/yr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-12-09",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "CACI",
@@ -932,20 +887,6 @@
    "field": "gnc-flight-software",
    "posted": "2026-12-08",
    "url": "https://spacejobs.now/jobs/rocket-lab/flight-software-engineer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Manufacturing Engineer Asc - Early Career",
-   "location": "Courtland, AL",
-   "in_us": true,
-   "states": [
-    "AL"
-   ],
-   "pay": "$58,200\u2013$108,200/yr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-12-08",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Isar Aerospace",
@@ -2700,20 +2641,6 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/materials-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Integrated Program Planner Asc - Level 1",
-   "location": "Littleton, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$55,700\u2013$103,400/yr",
-   "term": null,
-   "field": "business-programs",
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-asc-level-1?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Thales Alenia Space",
    "title": "Junior Navigation System and Solution Architect",
    "location": "Roma, Italy",
@@ -2917,20 +2844,6 @@
    "field": "mechanical-structures",
    "posted": "2026-10-29",
    "url": "https://spacejobs.now/jobs/relativity-space/thermal-engineer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Voyager Technologies",
-   "title": "Electrical Hardware Engineer I",
-   "location": "Pittsburgh, PA",
-   "in_us": true,
-   "states": [
-    "PA"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "avionics-electrical",
-   "posted": "2026-10-29",
-   "url": "https://spacejobs.now/jobs/voyager/electrical-hardware-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Northwood Space",

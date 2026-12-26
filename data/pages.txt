@@ -32,8 +32,8 @@ https://spacejobsnow.github.io/New-Grad-Space-Jobs/states/new-york
 https://spacejobsnow.github.io/New-Grad-Space-Jobs/companies/relativity-space
 https://spacejobsnow.github.io/New-Grad-Space-Jobs/companies/spacex
 https://spacejobsnow.github.io/New-Grad-Space-Jobs/companies/rocket-lab
-https://spacejobsnow.github.io/New-Grad-Space-Jobs/companies/lockheed-martin
 https://spacejobsnow.github.io/New-Grad-Space-Jobs/companies/united-launch-alliance
+https://spacejobsnow.github.io/New-Grad-Space-Jobs/companies/lockheed-martin
 https://spacejobsnow.github.io/New-Grad-Space-Jobs/companies/firefly-aerospace
 https://spacejobsnow.github.io/New-Grad-Space-Jobs/companies/northrop-grumman
 https://spacejobsnow.github.io/New-Grad-Space-Jobs/companies/jpl
@@ -43,5 +43,4 @@ https://spacejobsnow.github.io/New-Grad-Space-Jobs/companies/frontgrade
 https://spacejobsnow.github.io/New-Grad-Space-Jobs/companies/amazon-leo
 https://spacejobsnow.github.io/New-Grad-Space-Jobs/companies/true-anomaly
 https://spacejobsnow.github.io/New-Grad-Space-Jobs/companies/iridium
-https://spacejobsnow.github.io/New-Grad-Space-Jobs/companies/voyager
 https://spacejobsnow.github.io/New-Grad-Space-Jobs/companies/karman-space-defense
