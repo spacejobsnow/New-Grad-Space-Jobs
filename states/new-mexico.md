@@ -1,11 +1,11 @@
 ---
 title: "Entry-level space and aerospace jobs in New Mexico (new grad 2026 and 2027)"
-description: "4 open entry-level space jobs in New Mexico (National Radio Astronomy Observatory, Omitron, Virgin Galactic, BAE Systems Space & Mission Systems and more), updated daily."
+description: "4 open entry-level space jobs in New Mexico (Omitron, Virgin Galactic, BAE Systems Space & Mission Systems, National Radio Astronomy Observatory and more), updated daily."
 ---
 
 # Entry-level space and aerospace jobs in New Mexico (new grad 2026 and 2027)
 
-**4 open at 4 companies, most at National Radio Astronomy Observatory, Omitron, Virgin Galactic, BAE Systems Space & Mission Systems. Updated 26 Dec 2026.**
+**4 open at 4 companies, most at Omitron, Virgin Galactic, BAE Systems Space & Mission Systems, National Radio Astronomy Observatory. Updated 26 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/new-mexico?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

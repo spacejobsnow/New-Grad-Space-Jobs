@@ -1,11 +1,11 @@
 ---
 title: "Entry-level supply chain and facilities jobs at space companies (new grad 2026 and 2027)"
-description: "8 open entry-level supply chain and facilities roles at space companies in the US (SpaceX, Rocket Lab, Lockheed Martin, E-Space and more), updated daily."
+description: "8 open entry-level supply chain and facilities roles at space companies in the US (SpaceX, Frontgrade Technologies, Rocket Lab, E-Space and more), updated daily."
 ---
 
 # Entry-level supply chain and facilities jobs at space companies (new grad 2026 and 2027)
 
-**8 open in the United States at 6 companies, most at SpaceX, Rocket Lab, Lockheed Martin, E-Space, Frontgrade Technologies. Updated 26 Dec 2026.**
+**8 open in the United States at 6 companies, most at SpaceX, Frontgrade Technologies, Rocket Lab, E-Space, York Space Systems. Updated 26 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/supply-chain-facilities?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

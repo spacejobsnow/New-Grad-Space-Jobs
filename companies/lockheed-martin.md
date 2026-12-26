@@ -1,6 +1,6 @@
 ---
 title: "Lockheed Martin new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "20 open entry-level Lockheed Martin roles in the US (Systems, integration and test; Business and programs; Software and IT), updated daily."
+description: "20 open entry-level Lockheed Martin roles in the US (Systems, integration and test; Business and programs; Avionics and electrical), updated daily."
 ---
 
 # Lockheed Martin new grad and entry-level jobs
