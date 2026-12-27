@@ -5,7 +5,7 @@ description: "63 open entry-level manufacturing roles at space companies in the 
 
 # Entry-level manufacturing jobs at space companies (new grad 2026 and 2027)
 
-**63 open in the United States at 19 companies, most at Relativity Space, SpaceX, Northrop Grumman, AST SpaceMobile, Firefly Aerospace. Updated 26 Dec 2026.**
+**63 open in the United States at 20 companies, most at Relativity Space, SpaceX, Northrop Grumman, AST SpaceMobile, Firefly Aerospace. Updated 27 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/manufacturing?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -30,13 +30,13 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Voyager Technologies** | [Energetics Technician I - 1st Shift](https://spacejobs.now/jobs/voyager/energetics-technician-i-1st-shift?utm_source=github&utm_medium=new-grad-list) | Pueblo, CO | $27/hr | Dec 4 |
 | **National Radio Astronomy Observatory** | [Technician I-IV, Cryogenics](https://spacejobs.now/jobs/national-radio-astronomy-observatory/technician-i-iv-cryogenics?utm_source=github&utm_medium=new-grad-list) | NM | $18.94–$29.00/hr | Dec 4 |
 | **Karman Space & Defense** | [Composites Technician I - Swing Shift](https://spacejobs.now/jobs/karman-space-defense/composites-technician-i-swing-shift?utm_source=github&utm_medium=new-grad-list) | Seattle, Washington | $23–$31/hr | Dec 3 |
-| **Firefly Aerospace** | [Avionics Manufacturing Engineer I](https://spacejobs.now/jobs/firefly-aerospace/avionics-manufacturing-engineer-i?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Dec 3 |
 | **Relativity Space** | [Launch Integration Technician I](https://spacejobs.now/jobs/relativity-space/launch-integration-technician-i?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, Florida | $22.80–$34.20/hr | Dec 2 |
 | **BAE Systems Space & Mission Systems** | [Technical Specialist I - Mechanical & Machining](https://spacejobs.now/jobs/bae-systems-space/technical-specialist-i-mechanical-machining?utm_source=github&utm_medium=new-grad-list) | Boulder, CO | $66,017–$105,628/yr | Dec 2 |
 | **Firefly Aerospace** | [Test Operations Technician I](https://spacejobs.now/jobs/firefly-aerospace/test-operations-technician-i?utm_source=github&utm_medium=new-grad-list) | Briggs, TX |  | Nov 28 |
 | **United Launch Alliance** | [Manufacturing Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/manufacturing-engineer-1?utm_source=github&utm_medium=new-grad-list) | Pueblo, CO | $61,658–$102,764/yr | Nov 25 |
 | **Lockheed Martin** | [Manufacturing Support Team Member Asc - Level 1](https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-team-member-asc-level-1?utm_source=github&utm_medium=new-grad-list) | Courtland, AL | $49,500–$91,900/yr | Nov 23 |
 | **Karman Space & Defense** | [Manufacturing Engineer I](https://spacejobs.now/jobs/karman-space-defense/manufacturing-engineer-i?utm_source=github&utm_medium=new-grad-list) | Seattle, Washington | $80,200–$110,000/yr | Nov 18 |
+| **Enjet Aero** | [Manufacturing & Process Engineer Entry Level](https://spacejobs.now/jobs/enjet-aero/manufacturing-process-engineer-entry-level?utm_source=github&utm_medium=new-grad-list) | Bloomfield, CT | $65,000–$75,000/yr | Nov 16 |
 | **Lockheed Martin** | [Production Planner/Scheduler - Level 1](https://spacejobs.now/jobs/lockheed-martin/production-planner-scheduler-level-1?utm_source=github&utm_medium=new-grad-list) | MS and 1 more | $49,500–$91,900/yr | Nov 14 |
 | **AST SpaceMobile** | [Technician I, 3rd shift, 20703 MLI](https://spacejobs.now/jobs/ast-spacemobile/technician-i-3rd-shift-20703-mli?utm_source=github&utm_medium=new-grad-list) | Midland, Texas | $20.00/hr | Nov 10 |
 | **Rocket Lab** | [Manufacturing Engineer I - Propulsion](https://spacejobs.now/jobs/rocket-lab/manufacturing-engineer-i-propulsion?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $82,400–$115,025/yr | Nov 9 |

@@ -1,11 +1,11 @@
 ---
 title: "Entry-level supply chain and facilities jobs at space companies (new grad 2026 and 2027)"
-description: "8 open entry-level supply chain and facilities roles at space companies in the US (SpaceX, Frontgrade Technologies, Rocket Lab, E-Space and more), updated daily."
+description: "9 open entry-level supply chain and facilities roles at space companies in the US (SpaceX, Enjet Aero, Frontgrade Technologies, E-Space and more), updated daily."
 ---
 
 # Entry-level supply chain and facilities jobs at space companies (new grad 2026 and 2027)
 
-**8 open in the United States at 6 companies, most at SpaceX, Frontgrade Technologies, Rocket Lab, E-Space, York Space Systems. Updated 26 Dec 2026.**
+**9 open in the United States at 7 companies, most at SpaceX, Enjet Aero, Frontgrade Technologies, E-Space, York Space Systems. Updated 27 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/supply-chain-facilities?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -16,6 +16,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **SpaceX** | [Jr. Sous Chef - Temporary (Bastrop)](https://spacejobs.now/jobs/spacex/jr-sous-chef-temporary-bastrop?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX |  | Dec 21 |
 | **SpaceX** | [Jr. Sous Chef - Temporary (Cape Canaveral)](https://spacejobs.now/jobs/spacex/jr-sous-chef-temporary-cape-canaveral?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL |  | Dec 21 |
 | **SpaceX** | [Jr. Sous Chef - Temporary (Starbase)](https://spacejobs.now/jobs/spacex/jr-sous-chef-temporary-starbase?utm_source=github&utm_medium=new-grad-list) | Starbase, TX |  | Dec 21 |
+| **Enjet Aero** | [Jr. Maintenance Technician](https://spacejobs.now/jobs/enjet-aero/jr-maintenance-technician?utm_source=github&utm_medium=new-grad-list) | Newington, CT |  | Dec 10 |
 | **Frontgrade Technologies** | [Inventory Control Clerk I](https://spacejobs.now/jobs/frontgrade/inventory-control-clerk-i?utm_source=github&utm_medium=new-grad-list) | Carlsbad, CA | $18.45–$22.15/hr | Nov 23 |
 | **York Space Systems** | [Production Planner I](https://spacejobs.now/jobs/york-space-systems/production-planner-i?utm_source=github&utm_medium=new-grad-list) | Greenwood Village, CO | $65,000–$85,000/yr | Nov 12 |
 | **E-Space** | [Junior Facilities Maintenance Technician](https://spacejobs.now/jobs/e-space/junior-facilities-maintenance-technician?utm_source=github&utm_medium=new-grad-list) | Arlington, TX |  | Nov 3 |

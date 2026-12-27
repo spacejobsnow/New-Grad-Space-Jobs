@@ -1,6 +1,6 @@
 # New grad space jobs in Europe, Canada and Asia-Pacific
 
-32 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 26 Dec 2026.
+34 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 27 Dec 2026.
 
 [Back to the United States list](README.md)
 
@@ -17,6 +17,8 @@
 | **Isar Aerospace** | [( Junior) AIT Engineer, Spectrum AIT (m/f/d)](https://spacejobs.now/jobs/isar-aerospace/junior-ait-engineer-spectrum-ait-m-f-d?utm_source=github&utm_medium=new-grad-list) | Parsdorf, Bavaria, Germany |  | Dec 4 |
 | **Rocket Lab** | [Reaction Wheels Technician I](https://spacejobs.now/jobs/rocket-lab/reaction-wheels-technician-i?utm_source=github&utm_medium=new-grad-list) | Auckland, New Zealand |  | Dec 3 |
 | **Rocket Lab** | [Composite Apprentice](https://spacejobs.now/jobs/rocket-lab/composite-apprentice?utm_source=github&utm_medium=new-grad-list) | Auckland, New Zealand |  | Dec 1 |
+| **OHB** | [Ausbildungsplatz: Fachinformatiker Fachrichtung Daten und Prozessanalyse(m/w/d)](https://spacejobs.now/jobs/ohb/ausbildungsplatz-fachinformatiker-fachrichtung-daten-und-prozessanalyse-m-w-d?utm_source=github&utm_medium=new-grad-list) | Germany |  | Nov 25 |
+| **OHB** | [Ausbildungsplatz: Fachinformatiker Fachrichtung Systemintegration (m/w/d)](https://spacejobs.now/jobs/ohb/ausbildungsplatz-fachinformatiker-fachrichtung-systemintegration-m-w-d?utm_source=github&utm_medium=new-grad-list) | Germany |  | Nov 25 |
 | **Eutelsat** | [Apprenti(e) Technicien(ne) Micro Réseau Téléphonie](https://spacejobs.now/jobs/eutelsat/apprenti-e-technicien-ne-micro-reseau-telephonie?utm_source=github&utm_medium=new-grad-list) | Issy-Les-Moulineaux, France |  | Nov 24 |
 | **Isar Aerospace** | [(Junior) People Operations Specialist (m/f/d)](https://spacejobs.now/jobs/isar-aerospace/junior-people-operations-specialist-m-f-d?utm_source=github&utm_medium=new-grad-list) | Parsdorf, Bavaria, Germany |  | Nov 13 |
 | **OHB** | [Junior Plant Operator AFP (m/f/d)](https://spacejobs.now/jobs/ohb/junior-plant-operator-afp-m-f-d?utm_source=github&utm_medium=new-grad-list) | Augsburg, Germany |  | Nov 12 |
