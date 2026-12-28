@@ -1,11 +1,11 @@
 ---
 title: "Entry-level business and programs jobs at space companies (new grad 2026 and 2027)"
-description: "10 open entry-level business and programs roles at space companies in the US (Lockheed Martin, Katalyst Space Technologies, CesiumAstro, Rocket Lab and more), updated daily."
+description: "10 open entry-level business and programs roles at space companies in the US (Lockheed Martin, Frontgrade Technologies, Vast, Rocket Lab and more), updated daily."
 ---
 
 # Entry-level business and programs jobs at space companies (new grad 2026 and 2027)
 
-**10 open in the United States at 7 companies, most at Lockheed Martin, Katalyst Space Technologies, CesiumAstro, Rocket Lab, Frontgrade Technologies. Updated 27 Dec 2026.**
+**10 open in the United States at 7 companies, most at Lockheed Martin, Frontgrade Technologies, Vast, Rocket Lab, BAE Systems. Updated 28 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/business-programs?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -16,7 +16,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Frontgrade Technologies** | [Manufacturing Training Specialist II](https://spacejobs.now/jobs/frontgrade/manufacturing-training-specialist-ii?utm_source=github&utm_medium=new-grad-list) | Exeter, NH | $85,000–$105,000/yr | Dec 17 |
 | **Lockheed Martin** | [Financial Management Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/financial-management-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Sunnyvale, CA and 1 more | $55,700–$114,900/yr | Dec 15 |
 | **Lockheed Martin** | [Integrated Program Planner Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-associate-early-career?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL | $49,500–$91,900/yr | Dec 15 |
-| **BAE Systems Space & Mission Systems** | [Estimating & Pricing Analyst I](https://spacejobs.now/jobs/bae-systems-space/estimating-pricing-analyst-i?utm_source=github&utm_medium=new-grad-list) | Boulder, CO | $56,401–$95,881/yr | Dec 15 |
+| **BAE Systems** | [Estimating & Pricing Analyst I](https://spacejobs.now/jobs/bae-systems-space/estimating-pricing-analyst-i?utm_source=github&utm_medium=new-grad-list) | Boulder, CO | $56,401–$95,881/yr | Dec 15 |
 | **Lockheed Martin** | [Project Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/project-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Englewood, CO and 1 more | $65,500–$121,700/yr | Dec 10 |
 | **Lockheed Martin** | [Integrated Program Planner Associate - Entry Level](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-associate-entry-level?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $55,700–$103,400/yr | Dec 3 |
 | **Katalyst Space Technologies** | [Junior Technical Recruiter](https://spacejobs.now/jobs/katalyst-space/junior-technical-recruiter?utm_source=github&utm_medium=new-grad-list) | Broomfield, Colorado | $60,000–$90,000/yr | Nov 19 |

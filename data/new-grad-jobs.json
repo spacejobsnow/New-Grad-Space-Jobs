@@ -1,7 +1,7 @@
 {
  "source": "SpaceJobs.Now (https://spacejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "jobs": [
   {
    "company": "Firefly Aerospace",
@@ -30,6 +30,20 @@
    "field": "ground-software",
    "posted": "2026-12-27",
    "url": "https://spacejobs.now/jobs/parsons/jr-cloud-operations-engineer?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Oceaneering",
+   "title": "Electrical Engineer I",
+   "location": "Houston, TX",
+   "in_us": true,
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "term": "posted-this-week",
+   "field": "avionics-electrical",
+   "posted": "2026-12-27",
+   "url": "https://spacejobs.now/jobs/oceaneering/electrical-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Voyager Technologies",
@@ -418,6 +432,20 @@
    "url": "https://spacejobs.now/jobs/frontgrade/manufacturing-training-specialist-ii?utm_source=github&utm_medium=new-grad-list"
   },
   {
+   "company": "Firefly Aerospace",
+   "title": "(DoW SkillBridge) Wire Harness Electrical Engineer I",
+   "location": "Cedar Park, TX",
+   "in_us": true,
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "avionics-electrical",
+   "posted": "2026-12-17",
+   "url": "https://spacejobs.now/jobs/firefly-aerospace/dow-skillbridge-wire-harness-electrical-engineer-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
    "title": "Telecommunications Engineer I",
    "location": "Pasadena, CA",
@@ -665,7 +693,7 @@
    "url": "https://spacejobs.now/jobs/cowboy-space/tooling-design-engineer-early-career-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "BAE Systems Space & Mission Systems",
+   "company": "BAE Systems",
    "title": "Estimating & Pricing Analyst I",
    "location": "Boulder, CO",
    "in_us": true,
@@ -889,6 +917,20 @@
    "url": "https://spacejobs.now/jobs/amazon-leo/junior-asic-design-verification-engineer?utm_source=github&utm_medium=new-grad-list"
   },
   {
+   "company": "Peraton",
+   "title": "Jr./Entry-Level Integration & Test Systems Engineer - Space Programs",
+   "location": "Wallops Island, VA",
+   "in_us": true,
+   "states": [
+    "VA"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "systems-test",
+   "posted": "2026-12-08",
+   "url": "https://spacejobs.now/jobs/peraton/jr-entry-level-integration-test-systems-engineer-space-programs?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "Viasat",
    "title": "Systems Integration Engineer - Antenna Systems, Early Career",
    "location": "Duluth, GA",
@@ -969,6 +1011,20 @@
    "field": "quality-safety",
    "posted": "2026-12-08",
    "url": "https://spacejobs.now/jobs/rocket-lab/quality-inspector-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Honeywell Aerospace",
+   "title": "Engineering Lab Technician I",
+   "location": "Glendale, AZ",
+   "in_us": true,
+   "states": [
+    "AZ"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "quality-safety",
+   "posted": "2026-12-07",
+   "url": "https://spacejobs.now/jobs/honeywell-aerospace/engineering-lab-technician-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Rocket Lab",
@@ -1131,7 +1187,7 @@
    "states": [
     "CO"
    ],
-   "pay": "$27/hr",
+   "pay": "$27.00/hr",
    "term": null,
    "field": "manufacturing",
    "posted": "2026-12-04",
@@ -1317,7 +1373,7 @@
    "url": "https://spacejobs.now/jobs/frontgrade/test-engineer-ii?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "BAE Systems Space & Mission Systems",
+   "company": "BAE Systems",
    "title": "Technical Specialist I - Mechanical & Machining",
    "location": "Boulder, CO",
    "in_us": true,
@@ -1450,7 +1506,7 @@
    "states": [
     "CO"
    ],
-   "pay": null,
+   "pay": "$85,000\u2013$115,000/yr \u2022 Offers Equity",
    "term": null,
    "field": "mechanical-structures",
    "posted": "2026-12-01",
@@ -2170,7 +2226,7 @@
    "states": [
     "CA"
    ],
-   "pay": null,
+   "pay": "$100,000\u2013$110,000/yr \u2022 Offers Equity",
    "term": null,
    "field": "mechanical-structures",
    "posted": "2026-11-12",
@@ -2259,7 +2315,7 @@
    "url": "https://spacejobs.now/jobs/firefly-aerospace/propulsion-engineer-i-valves?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "BAE Systems Space & Mission Systems",
+   "company": "BAE Systems",
    "title": "Engineer I \u2013 Embedded Software",
    "location": "Broomfield, CO",
    "in_us": true,
@@ -2456,7 +2512,7 @@
    "url": "https://spacejobs.now/jobs/ses/junior-analyst-security-operations?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "BAE Systems Space & Mission Systems",
+   "company": "BAE Systems",
    "title": "Space Operations Specialist I \u2013 Space Systems Ops & Sustainment",
    "location": "Las Cruces, NM",
    "in_us": true,
@@ -2624,6 +2680,20 @@
    "url": "https://spacejobs.now/jobs/ast-spacemobile/quality-inspector-i-1st-shift-site-1?utm_source=github&utm_medium=new-grad-list"
   },
   {
+   "company": "Oceaneering",
+   "title": "Early Career Spaceflight Hardware Propulsion Engineer P1 \u2013 Space Systems",
+   "location": "Houston, TX and 1 more",
+   "in_us": true,
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "propulsion",
+   "posted": "2026-11-03",
+   "url": "https://spacejobs.now/jobs/oceaneering/early-career-spaceflight-hardware-propulsion-engineer-p1-space-systems?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "SpaceX",
    "title": "Apprentice Weld Support Technician",
    "location": "McGregor, TX",
@@ -2720,7 +2790,7 @@
    "url": "https://spacejobs.now/jobs/isar-aerospace/junior-manufacturing-engineer-m-f-d?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "BAE Systems Space & Mission Systems",
+   "company": "BAE Systems",
    "title": "Systems Engineer I \u2013 Core Systems Engineering - $5,000 Sign On Bonus",
    "location": "Broomfield, CO",
    "in_us": true,
@@ -2817,20 +2887,6 @@
   },
   {
    "company": "United Launch Alliance",
-   "title": "Systems Test Engineer 1 (3x12 Fri-Sun Day Shift)",
-   "location": "Decatur, AL",
-   "in_us": true,
-   "states": [
-    "AL"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-1-3x12-fri-sun-day-shift?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "United Launch Alliance",
    "title": "Contamination Control Engineer 1",
    "location": "Cape Canaveral, FL and 1 more",
    "in_us": true,
@@ -2843,6 +2899,20 @@
    "field": "quality-safety",
    "posted": "2026-10-30",
    "url": "https://spacejobs.now/jobs/united-launch-alliance/contamination-control-engineer-1?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "United Launch Alliance",
+   "title": "Systems Test Engineer 1 (3x12 Fri-Sun Day Shift)",
+   "location": "Decatur, AL",
+   "in_us": true,
+   "states": [
+    "AL"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "systems-test",
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-1-3x12-fri-sun-day-shift?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Cowboy Space",
@@ -2908,7 +2978,7 @@
    "states": [
     "CA"
    ],
-   "pay": null,
+   "pay": "$123,000\u2013$140,000/yr",
    "term": null,
    "field": "ground-software",
    "posted": "2026-10-29",
@@ -2928,20 +2998,6 @@
   },
   {
    "company": "Firefly Aerospace",
-   "title": "Launch Vehicle Mechanisms Engineer I",
-   "location": "Cedar Park, TX",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-10-29",
-   "url": "https://spacejobs.now/jobs/firefly-aerospace/launch-vehicle-mechanisms-engineer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Firefly Aerospace",
    "title": "AFP Operator I",
    "location": "Briggs, TX",
    "in_us": true,
@@ -2953,6 +3009,20 @@
    "field": "manufacturing",
    "posted": "2026-10-29",
    "url": "https://spacejobs.now/jobs/firefly-aerospace/afp-operator-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Firefly Aerospace",
+   "title": "Launch Vehicle Mechanisms Engineer I",
+   "location": "Cedar Park, TX",
+   "in_us": true,
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "mechanical-structures",
+   "posted": "2026-10-29",
+   "url": "https://spacejobs.now/jobs/firefly-aerospace/launch-vehicle-mechanisms-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Rocket Lab",
@@ -3546,7 +3616,7 @@
    "states": [
     "CA"
    ],
-   "pay": null,
+   "pay": "$31.50/hr",
    "term": null,
    "field": "other",
    "posted": "2026-10-08",
@@ -4055,7 +4125,7 @@
     "CO",
     "CA"
    ],
-   "pay": null,
+   "pay": "$75,000\u2013$80,000/yr",
    "term": null,
    "field": "ground-software",
    "posted": "2026-08-25",
@@ -4070,7 +4140,7 @@
     "CO",
     "CA"
    ],
-   "pay": null,
+   "pay": "$90,000\u2013$95,000/yr",
    "term": null,
    "field": "gnc-flight-software",
    "posted": "2026-08-25",
@@ -4708,7 +4778,7 @@
    "states": [
     "CA"
    ],
-   "pay": null,
+   "pay": "$80,000\u2013$150,000/yr",
    "term": null,
    "field": "science-imaging",
    "posted": "2025-05-30",

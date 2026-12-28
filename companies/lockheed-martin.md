@@ -1,11 +1,11 @@
 ---
 title: "Lockheed Martin new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "21 open entry-level Lockheed Martin roles in the US (Systems, integration and test; Business and programs; Avionics and electrical), updated daily."
+description: "21 open entry-level Lockheed Martin roles in the US (Systems, integration and test; Business and programs; Manufacturing), updated daily."
 ---
 
 # Lockheed Martin new grad and entry-level jobs
 
-**21 open in the United States. Updated 27 Dec 2026.**
+**21 open in the United States. Updated 28 Dec 2026.**
 
 Every Lockheed Martin role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from Lockheed Martin's own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/lockheed-martin?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
