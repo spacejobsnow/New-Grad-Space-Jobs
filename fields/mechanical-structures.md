@@ -5,7 +5,7 @@ description: "50 open entry-level mechanical, structures and thermal roles at sp
 
 # Entry-level mechanical, structures and thermal jobs at space companies (new grad 2026 and 2027)
 
-**50 open in the United States at 15 companies, most at Relativity Space, SpaceX, Firefly Aerospace, United Launch Alliance, Rocket Lab. Updated 29 Dec 2026.**
+**50 open in the United States at 16 companies, most at Relativity Space, SpaceX, Firefly Aerospace, United Launch Alliance, Rocket Lab. Updated 29 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/mechanical-structures?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -42,6 +42,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **SpaceX** | [New Graduate Engineer, Mechanical - Satellites (Starlink)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-mechanical-satellites-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $100,000–$135,000/yr | Nov 5 |
 | **SpaceX** | [New Graduate Engineer, Mechanical - '26/'27 (Starlink/Starmind)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-mechanical-26-27-starlink-starmind?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX |  | Nov 5 |
 | **Lockheed Martin** | [Materials Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/materials-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $65,500–$121,700/yr | Oct 31 |
+| **BAE Systems** | [Engineer I – Mechanical Ground Support Equipment (MGSE)](https://spacejobs.now/jobs/bae-systems-space/engineer-i-mechanical-ground-support-equipment-mgse?utm_source=github&utm_medium=new-grad-list) | Boulder, CO | $64,926–$110,374/yr | Oct 30 |
 | **Virgin Galactic** | [Stress Engineer I](https://spacejobs.now/jobs/virgin-galactic/stress-engineer-i?utm_source=github&utm_medium=new-grad-list) | Truth or Consequences, NM | $93,387–$135,508/yr | Oct 30 |
 | **United Launch Alliance** | [Weld Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/weld-engineer-1?utm_source=github&utm_medium=new-grad-list) | Decatur, AL |  | Oct 30 |
 | **Cowboy Space** | [Fluids Engineer - Early Career](https://spacejobs.now/jobs/cowboy-space/fluids-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | Kent, Washington | $116,000–$148,500/yr | Oct 30 |
@@ -60,6 +61,5 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **SpaceX** | [New Graduate Engineer, Civil/Structural (Starship)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-civil-structural-starship?utm_source=github&utm_medium=new-grad-list) | Starbase, TX |  | Aug 20 |
 | **SpaceX** | [New Graduate Engineer, Mechanical (Starship)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-mechanical-starship?utm_source=github&utm_medium=new-grad-list) | Starbase, TX |  | Aug 19 |
 | **SpaceX** | [New Graduate Engineer, Mechanical - '26/'27 (Starlink)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-mechanical-26-27-starlink?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $100,000–$135,000/yr | Aug 14 |
-| **Rocket Lab** | [Mechanical Engineer I](https://spacejobs.now/jobs/rocket-lab/mechanical-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $82,400–$123,600/yr | Aug 10 |
 | **SpaceX** | [New Graduate Engineer, Mechanical (Cape Canaveral)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-mechanical-cape-canaveral?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL |  | Jul 7 |
 | **SpaceX** | [New Graduate Engineer, Launch & Test (Starship)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-launch-test-starship?utm_source=github&utm_medium=new-grad-list) | Starbase, TX |  | Jun 9 |

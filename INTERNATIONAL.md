@@ -1,6 +1,6 @@
 # New grad space jobs in Europe, Canada and Asia-Pacific
 
-34 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 29 Dec 2026.
+33 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 29 Dec 2026.
 
 [Back to the United States list](README.md)
 
@@ -20,7 +20,6 @@
 | **OHB** | [Ausbildungsplatz: Fachinformatiker Fachrichtung Daten und Prozessanalyse(m/w/d)](https://spacejobs.now/jobs/ohb/ausbildungsplatz-fachinformatiker-fachrichtung-daten-und-prozessanalyse-m-w-d?utm_source=github&utm_medium=new-grad-list) | Germany |  | Nov 25 |
 | **OHB** | [Ausbildungsplatz: Fachinformatiker Fachrichtung Systemintegration (m/w/d)](https://spacejobs.now/jobs/ohb/ausbildungsplatz-fachinformatiker-fachrichtung-systemintegration-m-w-d?utm_source=github&utm_medium=new-grad-list) | Germany |  | Nov 25 |
 | **Eutelsat** | [Apprenti(e) Technicien(ne) Micro Réseau Téléphonie](https://spacejobs.now/jobs/eutelsat/apprenti-e-technicien-ne-micro-reseau-telephonie?utm_source=github&utm_medium=new-grad-list) | Issy-Les-Moulineaux, France |  | Nov 24 |
-| **Isar Aerospace** | [(Junior) People Operations Specialist (m/f/d)](https://spacejobs.now/jobs/isar-aerospace/junior-people-operations-specialist-m-f-d?utm_source=github&utm_medium=new-grad-list) | Parsdorf, Bavaria, Germany |  | Nov 13 |
 | **OHB** | [Junior Plant Operator AFP (m/f/d)](https://spacejobs.now/jobs/ohb/junior-plant-operator-afp-m-f-d?utm_source=github&utm_medium=new-grad-list) | Augsburg, Germany |  | Nov 12 |
 | **German Aerospace Center (DLR)** | [Duales Studium Embedded Systems - Fachrichtung Aerospace Engineering (w/m/d)](https://spacejobs.now/jobs/dlr/duales-studium-embedded-systems-fachrichtung-aerospace-engineering-w-m-d?utm_source=github&utm_medium=new-grad-list) | Braunschweig, Germany |  | Nov 6 |
 | **SES** | [Junior Analyst, Security Operations](https://spacejobs.now/jobs/ses/junior-analyst-security-operations?utm_source=github&utm_medium=new-grad-list) | Bucharest, Romania |  | Nov 6 |

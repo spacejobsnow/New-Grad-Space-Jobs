@@ -1,11 +1,11 @@
 ---
 title: "Entry-level space and aerospace jobs in Colorado (new grad 2026 and 2027)"
-description: "68 open entry-level space jobs in Colorado (Lockheed Martin, United Launch Alliance, True Anomaly, Rocket Lab and more), updated daily."
+description: "67 open entry-level space jobs in Colorado (United Launch Alliance, Lockheed Martin, True Anomaly, BAE Systems and more), updated daily."
 ---
 
 # Entry-level space and aerospace jobs in Colorado (new grad 2026 and 2027)
 
-**68 open at 19 companies, most at Lockheed Martin, United Launch Alliance, True Anomaly, Rocket Lab, BAE Systems. Updated 29 Dec 2026.**
+**67 open at 19 companies, most at United Launch Alliance, Lockheed Martin, True Anomaly, BAE Systems, Rocket Lab. Updated 29 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/colorado?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **BAE Systems** | [Engineer I - Test - Vacuum & Climatics Lab Data Acquisition](https://spacejobs.now/jobs/bae-systems-space/engineer-i-test-vacuum-climatics-lab-data-acquisition?utm_source=github&utm_medium=new-grad-list) | Boulder, CO | $64,926–$110,374/yr | Dec 28 |
 | **Parsons** | [Jr. Cloud Operations Engineer](https://spacejobs.now/jobs/parsons/jr-cloud-operations-engineer?utm_source=github&utm_medium=new-grad-list) | Colorado Springs, CO | $74,800–$130,900/yr | Dec 27 |
 | **PlanetiQ** | [Entry-Level Embedded Software Engineer](https://spacejobs.now/jobs/planetiq/entry-level-embedded-software-engineer?utm_source=github&utm_medium=new-grad-list) | Golden, CO | $80,000–$140,000/yr | Dec 23 |
 | **PlanetiQ** | [Entry-Level Full-Stack Software Engineer](https://spacejobs.now/jobs/planetiq/entry-level-full-stack-software-engineer?utm_source=github&utm_medium=new-grad-list) | Golden, CO | $70,000–$130,000/yr | Dec 23 |
@@ -27,7 +28,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **United Launch Alliance** | [Systems Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/systems-engineer-1?utm_source=github&utm_medium=new-grad-list) | Centennial, CO | $67,895–$113,159/yr | Dec 16 |
 | **Northrop Grumman** | [Systems Engineer - Level 1 or 2](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-1-or-2?utm_source=github&utm_medium=new-grad-list) | Aurora, CO | $78,500–$118,000/yr | Dec 16 |
 | **Lockheed Martin** | [Financial Management Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/financial-management-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Sunnyvale, CA and 1 more | $55,700–$114,900/yr | Dec 15 |
-| **BAE Systems** | [Estimating & Pricing Analyst I](https://spacejobs.now/jobs/bae-systems-space/estimating-pricing-analyst-i?utm_source=github&utm_medium=new-grad-list) | Boulder, CO | $56,401–$95,881/yr | Dec 15 |
 | **York Space Systems** | [AI&T Technician I](https://spacejobs.now/jobs/york-space-systems/ai-t-technician-i?utm_source=github&utm_medium=new-grad-list) | Greenwood Village, CO | $27–$29/hr | Dec 11 |
 | **United Launch Alliance** | [Dynamic Environments Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/dynamic-environments-engineer-1?utm_source=github&utm_medium=new-grad-list) | Centennial, CO | $70,952–$118,253/yr | Dec 11 |
 | **Lockheed Martin** | [Project Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/project-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Englewood, CO and 1 more | $65,500–$121,700/yr | Dec 10 |
@@ -63,17 +63,16 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Rocket Lab** | [Business Development Engineer I](https://spacejobs.now/jobs/rocket-lab/business-development-engineer-i?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $66,000–$90,000/yr | Nov 5 |
 | **Lockheed Martin** | [Materials Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/materials-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $65,500–$121,700/yr | Oct 31 |
 | **Lockheed Martin** | [A/AI Machine Learning Engineering - Early Career](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO and 2 more | $75,400–$140,000/yr | Oct 31 |
+| **BAE Systems** | [Engineer I – Mechanical Ground Support Equipment (MGSE)](https://spacejobs.now/jobs/bae-systems-space/engineer-i-mechanical-ground-support-equipment-mgse?utm_source=github&utm_medium=new-grad-list) | Boulder, CO | $64,926–$110,374/yr | Oct 30 |
 | **BAE Systems** | [Systems Engineer I – Core Systems Engineering - $5,000 Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/systems-engineer-i-core-systems-engineering-5-000-sign-on-bonus?utm_source=github&utm_medium=new-grad-list) | Broomfield, CO | $64,926–$110,374/yr | Oct 30 |
 | **United Launch Alliance** | [Contamination Control Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/contamination-control-engineer-1?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL and 1 more |  | Oct 30 |
 | **True Anomaly** | [Harness Engineer I](https://spacejobs.now/jobs/true-anomaly/harness-engineer-i?utm_source=github&utm_medium=new-grad-list) | Denver, CO and 1 more | $75,000–$110,000/yr | Oct 27 |
 | **Rendezvous Robotics** | [Flight Software Engineer (Early Career)](https://spacejobs.now/jobs/rendezvous-robotics/flight-software-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | Golden, CO | $85,000–$115,000/yr | Oct 22 |
 | **True Anomaly** | [Mission Security Administrator II](https://spacejobs.now/jobs/true-anomaly/mission-security-administrator-ii?utm_source=github&utm_medium=new-grad-list) | Denver, CO and 1 more | $85,000–$120,000/yr | Oct 20 |
 | **Lockheed Martin** | [Systems Engineer Junior - MBSE Top Secret](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-junior-mbse-top-secret?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $79,300–$147,300/yr | Oct 6 |
-| **York Space Systems** | [Junior Software Test Automation Engineer](https://spacejobs.now/jobs/york-space-systems/junior-software-test-automation-engineer?utm_source=github&utm_medium=new-grad-list) | Greenwood Village, CO and 1 more | $100,000–$128,000/yr | Oct 6 |
 | **Lockheed Martin** | [Manufacturing Support Team Member / Buy Part Planner - Level 1](https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-team-member-buy-part-planner-level-1?utm_source=github&utm_medium=new-grad-list) | Highlands Ranch, CO | $55,700–$103,400/yr | Oct 1 |
 | **Lockheed Martin** | [System Integration & Test Engineer 1](https://spacejobs.now/jobs/lockheed-martin/system-integration-test-engineer-1?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $65,500–$121,700/yr | Oct 1 |
 | **Rocket Lab** | [Flight Analysis Engineer I/II](https://spacejobs.now/jobs/rocket-lab/flight-analysis-engineer-i-ii?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $100,000–$125,000/yr | Sep 30 |
-| **York Space Systems** | [Orbital Analyst I](https://spacejobs.now/jobs/york-space-systems/orbital-analyst-i?utm_source=github&utm_medium=new-grad-list) | Greenwood Village, CO | $95,000–$135,000/yr | Sep 30 |
 | **Intuitive Machines** | [Orbit Determination and Navigation Engineer I, II](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-i-ii?utm_source=github&utm_medium=new-grad-list) | Glen Burnie, MD and 11 more | $71,000–$104,000/yr | Sep 23 |
 | **CesiumAstro** | [Business Systems Analyst I](https://spacejobs.now/jobs/cesiumastro/business-systems-analyst-i?utm_source=github&utm_medium=new-grad-list) | Westminster, CO | $83,000–$99,000/yr | Sep 14 |
 | **True Anomaly** | [Machine Learning Engineer (II-III), Space Edge Deployment](https://spacejobs.now/jobs/true-anomaly/machine-learning-engineer-ii-iii-space-edge-deployment?utm_source=github&utm_medium=new-grad-list) | Denver, CO and 2 more | $125,000–$220,000/yr | Sep 9 |

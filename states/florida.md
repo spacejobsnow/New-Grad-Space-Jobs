@@ -1,11 +1,11 @@
 ---
 title: "Entry-level space and aerospace jobs in Florida (new grad 2026 and 2027)"
-description: "12 open entry-level space jobs in Florida (Relativity Space, United Launch Alliance, SpaceX, Lockheed Martin and more), updated daily."
+description: "13 open entry-level space jobs in Florida (Relativity Space, United Launch Alliance, SpaceX, CACI and more), updated daily."
 ---
 
 # Entry-level space and aerospace jobs in Florida (new grad 2026 and 2027)
 
-**12 open at 6 companies, most at Relativity Space, United Launch Alliance, SpaceX, Lockheed Martin, CACI. Updated 29 Dec 2026.**
+**13 open at 7 companies, most at Relativity Space, United Launch Alliance, SpaceX, CACI, L3Harris. Updated 29 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/florida?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **ASRC Federal** | [ORION Technician Apprentice](https://spacejobs.now/jobs/asrc-federal/orion-technician-apprentice?utm_source=github&utm_medium=new-grad-list) | FL |  | Dec 28 |
 | **SpaceX** | [Jr. Sous Chef - Temporary (Cape Canaveral)](https://spacejobs.now/jobs/spacex/jr-sous-chef-temporary-cape-canaveral?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL |  | Dec 21 |
 | **Lockheed Martin** | [Integrated Program Planner Associate - Early Career](https://spacejobs.now/jobs/lockheed-martin/integrated-program-planner-associate-early-career?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL | $49,500–$91,900/yr | Dec 15 |
 | **CACI** | [Junior Systems Engineer](https://spacejobs.now/jobs/caci/junior-systems-engineer?utm_source=github&utm_medium=new-grad-list) | Sarasota, FL | $55,100–$134,400/yr | Dec 9 |

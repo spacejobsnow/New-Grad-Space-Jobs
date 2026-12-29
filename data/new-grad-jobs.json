@@ -4,6 +4,48 @@
  "updated": "2026-12-29",
  "jobs": [
   {
+   "company": "SpaceX",
+   "title": "Entry Level Laser Production Technician",
+   "location": "Redmond, WA",
+   "in_us": true,
+   "states": [
+    "WA"
+   ],
+   "pay": "$25.00\u2013$29.50/hr",
+   "term": "posted-this-week",
+   "field": "manufacturing",
+   "posted": "2026-12-28",
+   "url": "https://spacejobs.now/jobs/spacex/entry-level-laser-production-technician?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "BAE Systems",
+   "title": "Engineer I - Test - Vacuum & Climatics Lab Data Acquisition",
+   "location": "Boulder, CO",
+   "in_us": true,
+   "states": [
+    "CO"
+   ],
+   "pay": "$64,926\u2013$110,374/yr",
+   "term": "posted-this-week",
+   "field": "systems-test",
+   "posted": "2026-12-28",
+   "url": "https://spacejobs.now/jobs/bae-systems-space/engineer-i-test-vacuum-climatics-lab-data-acquisition?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "ASRC Federal",
+   "title": "ORION Technician Apprentice",
+   "location": "FL",
+   "in_us": true,
+   "states": [
+    "FL"
+   ],
+   "pay": null,
+   "term": "posted-this-week",
+   "field": "manufacturing",
+   "posted": "2026-12-28",
+   "url": "https://spacejobs.now/jobs/asrc-federal/orion-technician-apprentice?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "Firefly Aerospace",
    "title": "Mechanical Engineer I",
    "location": "Cedar Park, TX",
@@ -18,6 +60,20 @@
    "url": "https://spacejobs.now/jobs/firefly-aerospace/mechanical-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
+   "company": "Firefly Aerospace",
+   "title": "Fluid Systems Engineer I / II (Alpha)",
+   "location": "Cedar Park, TX",
+   "in_us": true,
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "propulsion",
+   "posted": "2026-12-27",
+   "url": "https://spacejobs.now/jobs/firefly-aerospace/fluid-systems-engineer-i-ii-alpha?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "Parsons",
    "title": "Jr. Cloud Operations Engineer",
    "location": "Colorado Springs, CO",
@@ -30,20 +86,6 @@
    "field": "ground-software",
    "posted": "2026-12-27",
    "url": "https://spacejobs.now/jobs/parsons/jr-cloud-operations-engineer?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Oceaneering",
-   "title": "Electrical Engineer I",
-   "location": "Houston, TX",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "term": "posted-this-week",
-   "field": "avionics-electrical",
-   "posted": "2026-12-27",
-   "url": "https://spacejobs.now/jobs/oceaneering/electrical-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Voyager Technologies",
@@ -691,20 +733,6 @@
    "field": "manufacturing",
    "posted": "2026-12-15",
    "url": "https://spacejobs.now/jobs/cowboy-space/tooling-design-engineer-early-career-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "BAE Systems",
-   "title": "Estimating & Pricing Analyst I",
-   "location": "Boulder, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$56,401\u2013$95,881/yr",
-   "term": null,
-   "field": "business-programs",
-   "posted": "2026-12-15",
-   "url": "https://spacejobs.now/jobs/bae-systems-space/estimating-pricing-analyst-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "NASA Jet Propulsion Laboratory (JPL)",
@@ -1567,20 +1595,6 @@
    "url": "https://spacejobs.now/jobs/millennium-space-systems/spacecraft-thermal-engineer-early-career?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Firefly Aerospace",
-   "title": "Test Operations Technician I",
-   "location": "Briggs, TX",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-11-28",
-   "url": "https://spacejobs.now/jobs/firefly-aerospace/test-operations-technician-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Rocket Lab",
    "title": "Radar Phased Array Engineer I",
    "location": "Long Beach, CA",
@@ -2179,6 +2193,20 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/production-planner-scheduler-level-1?utm_source=github&utm_medium=new-grad-list"
   },
   {
+   "company": "Revolution Space",
+   "title": "Assembly Technician I/II",
+   "location": "Wilmington, Massachusetts",
+   "in_us": true,
+   "states": [
+    "MA"
+   ],
+   "pay": "$28\u2013$32/hr",
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-11-13",
+   "url": "https://spacejobs.now/jobs/revolution-space/assembly-technician-i-ii?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "Relativity Space",
    "title": "Vehicle Structures Engineer I",
    "location": "Long Beach, California",
@@ -2207,16 +2235,18 @@
    "url": "https://spacejobs.now/jobs/vast/compensation-analyst-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Isar Aerospace",
-   "title": "(Junior) People Operations Specialist (m/f/d)",
-   "location": "Parsdorf, Bavaria, Germany",
-   "in_us": false,
-   "states": [],
+   "company": "Firefly Aerospace",
+   "title": "Propulsion Engineer I (Valves)",
+   "location": "Cedar Park, TX",
+   "in_us": true,
+   "states": [
+    "TX"
+   ],
    "pay": null,
    "term": null,
-   "field": "business-programs",
+   "field": "propulsion",
    "posted": "2026-11-13",
-   "url": "https://spacejobs.now/jobs/isar-aerospace/junior-people-operations-specialist-m-f-d?utm_source=github&utm_medium=new-grad-list"
+   "url": "https://spacejobs.now/jobs/firefly-aerospace/propulsion-engineer-i-valves?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Observable Space",
@@ -2299,20 +2329,6 @@
    "field": "systems-test",
    "posted": "2026-11-12",
    "url": "https://spacejobs.now/jobs/firefly-aerospace/launch-vehicle-integration-engineer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Firefly Aerospace",
-   "title": "Propulsion Engineer I (Valves)",
-   "location": "Cedar Park, TX",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "propulsion",
-   "posted": "2026-11-12",
-   "url": "https://spacejobs.now/jobs/firefly-aerospace/propulsion-engineer-i-valves?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "BAE Systems",
@@ -2791,6 +2807,20 @@
   },
   {
    "company": "BAE Systems",
+   "title": "Engineer I \u2013 Mechanical Ground Support Equipment (MGSE)",
+   "location": "Boulder, CO",
+   "in_us": true,
+   "states": [
+    "CO"
+   ],
+   "pay": "$64,926\u2013$110,374/yr",
+   "term": null,
+   "field": "mechanical-structures",
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/bae-systems-space/engineer-i-mechanical-ground-support-equipment-mgse?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "BAE Systems",
    "title": "Systems Engineer I \u2013 Core Systems Engineering - $5,000 Sign On Bonus",
    "location": "Broomfield, CO",
    "in_us": true,
@@ -2887,6 +2917,20 @@
   },
   {
    "company": "United Launch Alliance",
+   "title": "Systems Test Engineer 1 (3x12 Fri-Sun Day Shift)",
+   "location": "Decatur, AL",
+   "in_us": true,
+   "states": [
+    "AL"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "systems-test",
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-1-3x12-fri-sun-day-shift?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "United Launch Alliance",
    "title": "Contamination Control Engineer 1",
    "location": "Cape Canaveral, FL and 1 more",
    "in_us": true,
@@ -2899,20 +2943,6 @@
    "field": "quality-safety",
    "posted": "2026-10-30",
    "url": "https://spacejobs.now/jobs/united-launch-alliance/contamination-control-engineer-1?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "United Launch Alliance",
-   "title": "Systems Test Engineer 1 (3x12 Fri-Sun Day Shift)",
-   "location": "Decatur, AL",
-   "in_us": true,
-   "states": [
-    "AL"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-1-3x12-fri-sun-day-shift?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Cowboy Space",
@@ -3651,21 +3681,6 @@
    "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineer-junior-mbse-top-secret?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "York Space Systems",
-   "title": "Junior Software Test Automation Engineer",
-   "location": "Greenwood Village, CO and 1 more",
-   "in_us": true,
-   "states": [
-    "CO",
-    "TX"
-   ],
-   "pay": "$100,000\u2013$128,000/yr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-10-06",
-   "url": "https://spacejobs.now/jobs/york-space-systems/junior-software-test-automation-engineer?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Relativity Space",
    "title": "Propulsion Technician I, First Shift",
    "location": "Long Beach, California",
@@ -3804,20 +3819,6 @@
    "url": "https://spacejobs.now/jobs/rocket-lab/flight-analysis-engineer-i-ii?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "York Space Systems",
-   "title": "Orbital Analyst I",
-   "location": "Greenwood Village, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$95,000\u2013$135,000/yr",
-   "term": null,
-   "field": "gnc-flight-software",
-   "posted": "2026-09-30",
-   "url": "https://spacejobs.now/jobs/york-space-systems/orbital-analyst-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Rocket Lab",
    "title": "Spacecraft Thermal Engineer I",
    "location": "Long Beach, CA",
@@ -3844,6 +3845,20 @@
    "field": "gnc-flight-software",
    "posted": "2026-09-29",
    "url": "https://spacejobs.now/jobs/spacex/new-graduate-engineer-software-starfall?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Relativity Space",
+   "title": "Factory Test Technical Specialist I - 2nd Shift",
+   "location": "Long Beach, California",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$33.80\u2013$60.30/hr",
+   "term": null,
+   "field": "manufacturing",
+   "posted": "2026-09-28",
+   "url": "https://spacejobs.now/jobs/relativity-space/factory-test-technical-specialist-i-2nd-shift?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Rocket Lab",
@@ -4403,20 +4418,6 @@
    "url": "https://spacejobs.now/jobs/amazon-leo/manufacturing-technician-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Rocket Lab",
-   "title": "Mechanical Engineer I",
-   "location": "Long Beach, CA",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$82,400\u2013$123,600/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-08-10",
-   "url": "https://spacejobs.now/jobs/rocket-lab/mechanical-engineer-i?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "SpaceX",
    "title": "Apprentice Fabrication Technician - 2nd Shift",
    "location": "McGregor, TX",
@@ -4471,20 +4472,6 @@
    "field": "manufacturing",
    "posted": "2026-07-30",
    "url": "https://spacejobs.now/jobs/spacex/entry-level-production-technician-pcba?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Relativity Space",
-   "title": "Factory Test Technical Specialist I - 2nd Shift",
-   "location": "Long Beach, California",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$33.80\u2013$50.70/hr",
-   "term": null,
-   "field": "manufacturing",
-   "posted": "2026-07-29",
-   "url": "https://spacejobs.now/jobs/relativity-space/factory-test-technical-specialist-i-2nd-shift?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "OHB",

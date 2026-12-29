@@ -1,6 +1,6 @@
 ---
 title: "Amazon Leo new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "7 open entry-level Amazon Leo roles in the US (Software and IT; Avionics and electrical; Manufacturing), updated daily."
+description: "7 open entry-level Amazon Leo roles in the US (Software and IT; Manufacturing; Avionics and electrical), updated daily."
 ---
 
 # Amazon Leo new grad and entry-level jobs
