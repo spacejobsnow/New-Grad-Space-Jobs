@@ -10,6 +10,7 @@ A role is added when the company posts it and taken off when the company takes i
 - [Europe, Canada and Asia-Pacific](INTERNATIONAL.md) (33 roles)
 - Internships and co-ops have their own list: [Summer2027-Space-Internships](https://github.com/spacejobsnow/Summer2027-Space-Internships)
 - International students and graduates: roles whose posting states no US citizenship requirement, in [Space-Jobs-for-International-Students](https://github.com/spacejobsnow/Space-Jobs-for-International-Students)
+- Already have experience? [Aerospace and Defense Engineering Jobs, 2027](https://github.com/founden-bot/2027-Aerospace-Defense-Engineering-Jobs), by specialty, with pay and who may apply
 - Roles that name a security clearance, entry-level first: [Cleared-Space-Jobs](https://github.com/spacejobsnow/Cleared-Space-Jobs)
 - The same list as data: [data/new-grad-jobs.json](data/new-grad-jobs.json) (CC BY 4.0)
 - The next launch: Falcon 9 Block 5, USSF-494, 30 Dec 2026 (UTC). [Who built it, and which of those teams are hiring](https://spacejobs.now/rocket-launches/falcon-9-ussf-494?utm_source=github&utm_medium=new-grad-list)

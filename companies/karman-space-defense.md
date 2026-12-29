@@ -1,6 +1,6 @@
 ---
 title: "Karman Space & Defense new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "5 open entry-level Karman Space & Defense roles in the US (Manufacturing; Mechanical, structures and thermal; Avionics and electrical), updated daily."
+description: "5 open entry-level Karman Space & Defense roles in the US (Manufacturing; Avionics and electrical; Mechanical, structures and thermal), updated daily."
 ---
 
 # Karman Space & Defense new grad and entry-level jobs

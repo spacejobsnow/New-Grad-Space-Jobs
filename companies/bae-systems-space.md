@@ -1,6 +1,6 @@
 ---
 title: "BAE Systems new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "8 open entry-level BAE Systems roles in the US (Systems, integration and test; Avionics and electrical; Launch and mission operations), updated daily."
+description: "8 open entry-level BAE Systems roles in the US (Systems, integration and test; Avionics and electrical; Flight software and GNC), updated daily."
 ---
 
 # BAE Systems new grad and entry-level jobs
