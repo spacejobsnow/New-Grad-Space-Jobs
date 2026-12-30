@@ -1,11 +1,11 @@
 ---
 title: "Entry-level flight software and gnc jobs at space companies (new grad 2026 and 2027)"
-description: "25 open entry-level flight software and gnc roles at space companies in the US (SpaceX, METECS, True Anomaly, Rocket Lab and more), updated daily."
+description: "24 open entry-level flight software and gnc roles at space companies in the US (SpaceX, METECS, True Anomaly, Relativity Space and more), updated daily."
 ---
 
 # Entry-level flight software and gnc jobs at space companies (new grad 2026 and 2027)
 
-**25 open in the United States at 15 companies, most at SpaceX, METECS, True Anomaly, Rocket Lab, Relativity Space. Updated 30 Dec 2026.**
+**24 open in the United States at 14 companies, most at SpaceX, METECS, True Anomaly, Relativity Space, Rocket Lab. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/gnc-flight-software?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -32,7 +32,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Viasat** | [Embedded Software Engineer, Early Career](https://spacejobs.now/jobs/viasat/embedded-software-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | Marlborough, MA | $95,000–$150,000/yr | Oct 27 |
 | **Rendezvous Robotics** | [Flight Software Engineer (Early Career)](https://spacejobs.now/jobs/rendezvous-robotics/flight-software-engineer-early-career?utm_source=github&utm_medium=new-grad-list) | Golden, CO | $85,000–$115,000/yr | Oct 22 |
 | **SpaceX** | [New Graduate Engineer, Software (Starfall)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-software-starfall?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Sep 29 |
-| **Intuitive Machines** | [Orbit Determination and Navigation Engineer I, II](https://spacejobs.now/jobs/intuitive-machines/orbit-determination-and-navigation-engineer-i-ii?utm_source=github&utm_medium=new-grad-list) | Glen Burnie, MD and 11 more | $71,000–$104,000/yr | Sep 23 |
 | **True Anomaly** | [Machine Learning Engineer (II-III), Space Edge Deployment](https://spacejobs.now/jobs/true-anomaly/machine-learning-engineer-ii-iii-space-edge-deployment?utm_source=github&utm_medium=new-grad-list) | Denver, CO and 2 more | $125,000–$220,000/yr | Sep 9 |
 | **SpaceX** | [New Graduate Engineer, Software (Starship)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-software-starship?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA and 1 more |  | Sep 8 |
 | **True Anomaly** | [Flight Software Engineer I (Temp-to-hire)](https://spacejobs.now/jobs/true-anomaly/flight-software-engineer-i-temp-to-hire?utm_source=github&utm_medium=new-grad-list) | Denver, CO and 1 more | $90,000–$95,000/yr | Aug 25 |

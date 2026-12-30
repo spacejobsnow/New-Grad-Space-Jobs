@@ -1,11 +1,11 @@
 ---
 title: "Entry-level systems, integration and test jobs at space companies (new grad 2026 and 2027)"
-description: "44 open entry-level systems, integration and test roles at space companies in the US (Lockheed Martin, United Launch Alliance, Rocket Lab, Relativity Space and more), updated daily."
+description: "44 open entry-level systems, integration and test roles at space companies in the US (Lockheed Martin, Rocket Lab, United Launch Alliance, BAE Systems and more), updated daily."
 ---
 
 # Entry-level systems, integration and test jobs at space companies (new grad 2026 and 2027)
 
-**44 open in the United States at 20 companies, most at Lockheed Martin, United Launch Alliance, Rocket Lab, Relativity Space, Voyager Technologies. Updated 30 Dec 2026.**
+**44 open in the United States at 20 companies, most at Lockheed Martin, Rocket Lab, United Launch Alliance, BAE Systems, Relativity Space. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/systems-test?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Rocket Lab** | [Systems Engineer I](https://spacejobs.now/jobs/rocket-lab/systems-engineer-i?utm_source=github&utm_medium=new-grad-list) | Tempe, AZ and 1 more |  | Dec 30 |
+| **BAE Systems** | [Systems Engineer I – Spacecraft](https://spacejobs.now/jobs/bae-systems-space/systems-engineer-i-spacecraft?utm_source=github&utm_medium=new-grad-list) | Boulder, CO | $64,926–$110,374/yr | Dec 29 |
 | **BAE Systems** | [Engineer I - Test - Vacuum & Climatics Lab Data Acquisition](https://spacejobs.now/jobs/bae-systems-space/engineer-i-test-vacuum-climatics-lab-data-acquisition?utm_source=github&utm_medium=new-grad-list) | Boulder, CO | $64,926–$110,374/yr | Dec 28 |
 | **Katalyst Space Technologies** | [Avionics Test Engineer I](https://spacejobs.now/jobs/katalyst-space/avionics-test-engineer-i?utm_source=github&utm_medium=new-grad-list) | Broomfield, Colorado | $75,000–$100,000/yr | Dec 21 |
 | **Voyager Technologies** | [Aerospace Systems Engineer I](https://spacejobs.now/jobs/voyager/aerospace-systems-engineer-i?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $70,000–$155,000/yr | Dec 21 |
@@ -44,14 +46,12 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Lockheed Martin** | [Electrical Engineer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/electrical-engineer-asc-e1?utm_source=github&utm_medium=new-grad-list) | Kings Bay Base, GA | $58,200–$108,200/yr | Nov 4 |
 | **BAE Systems** | [Systems Engineer I – Core Systems Engineering - $5,000 Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/systems-engineer-i-core-systems-engineering-5-000-sign-on-bonus?utm_source=github&utm_medium=new-grad-list) | Broomfield, CO | $64,926–$110,374/yr | Oct 30 |
 | **United Launch Alliance** | [Systems Test Engineer 1 (3x12 Fri-Sun Day Shift)](https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-1-3x12-fri-sun-day-shift?utm_source=github&utm_medium=new-grad-list) | Decatur, AL |  | Oct 30 |
-| **Rocket Lab** | [Systems Engineer I](https://spacejobs.now/jobs/rocket-lab/systems-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $82,400–$113,300/yr | Oct 28 |
+| **Rocket Lab** | [Mechanical Development & Test Engineer I](https://spacejobs.now/jobs/rocket-lab/mechanical-development-test-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $82,400–$123,600/yr | Oct 28 |
 | **Inversion Space** | [Hardware Test and Automation Engineer I](https://spacejobs.now/jobs/inversion-space/hardware-test-and-automation-engineer-i?utm_source=github&utm_medium=new-grad-list) | Los Angeles, California | $77,000–$116,000/yr | Oct 22 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Robotics Systems Engineer I](https://spacejobs.now/jobs/jpl/robotics-systems-engineer-i?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $102,232–$123,136/yr | Oct 22 |
 | **Rocket Lab** | [Integration & Test Engineer I](https://spacejobs.now/jobs/rocket-lab/integration-test-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $83,000–$114,000/yr | Oct 14 |
 | **Lockheed Martin** | [Systems Engineer Junior - MBSE Top Secret](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-junior-mbse-top-secret?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $79,300–$147,300/yr | Oct 6 |
-| **Lockheed Martin** | [Satellite Mission Engr Asc - E1](https://spacejobs.now/jobs/lockheed-martin/satellite-mission-engr-asc-e1?utm_source=github&utm_medium=new-grad-list) | Grand Forks, ND and 1 more | $52,400–$108,200/yr | Oct 5 |
 | **Lockheed Martin** | [System Integration & Test Engineer 1](https://spacejobs.now/jobs/lockheed-martin/system-integration-test-engineer-1?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $65,500–$121,700/yr | Oct 1 |
-| **L3Harris** | [Specialist, Integration and Test Engineer 1](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-1?utm_source=github&utm_medium=new-grad-list) | Palm Bay, FL |  | Oct 1 |
 | **Matter Intelligence** | [Early Career Systems Engineer](https://spacejobs.now/jobs/matter-intelligence/early-career-systems-engineer?utm_source=github&utm_medium=new-grad-list) | El Segundo |  | Sep 15 |
 | **Relativity Space** | [Instrumentation and Controls Engineer I (Operations)](https://spacejobs.now/jobs/relativity-space/instrumentation-and-controls-engineer-i-operations?utm_source=github&utm_medium=new-grad-list) | Mississippi | $90,000–$136,000/yr | Jun 24 |
 | **Relativity Space** | [Propulsion Test Engineer I](https://spacejobs.now/jobs/relativity-space/propulsion-test-engineer-i?utm_source=github&utm_medium=new-grad-list) | Mississippi | $90,000–$136,000/yr | Apr 23 |

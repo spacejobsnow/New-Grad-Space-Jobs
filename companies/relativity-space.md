@@ -1,11 +1,11 @@
 ---
 title: "Relativity Space new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "48 open entry-level Relativity Space roles in the US (Manufacturing; Mechanical, structures and thermal; Quality and mission assurance), updated daily."
+description: "49 open entry-level Relativity Space roles in the US (Manufacturing; Mechanical, structures and thermal; Quality and mission assurance), updated daily."
 ---
 
 # Relativity Space new grad and entry-level jobs
 
-**48 open in the United States. Updated 30 Dec 2026.**
+**49 open in the United States. Updated 30 Dec 2026.**
 
 Every Relativity Space role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from Relativity Space's own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/relativity-space?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,8 @@ Every Relativity Space role whose posting asks for no prior experience, names ne
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Relativity Space** | [Structures Technician I, First Shift](https://spacejobs.now/jobs/relativity-space/structures-technician-i-first-shift?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $22.58–$38.37/hr | Dec 29 |
+| **Relativity Space** | [Avionics Test Engineer I](https://spacejobs.now/jobs/relativity-space/avionics-test-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $106,000–$160,000/yr | Dec 29 |
 | **Relativity Space** | [Avionics Test Automation Engineer I](https://spacejobs.now/jobs/relativity-space/avionics-test-automation-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $106,000–$160,000/yr | Dec 18 |
 | **Relativity Space** | [CNC Setup Operator I, Second Shift](https://spacejobs.now/jobs/relativity-space/cnc-setup-operator-i-second-shift?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $26.92–$40.38/hr | Dec 17 |
 | **Relativity Space** | [Machinist I, MET Lab](https://spacejobs.now/jobs/relativity-space/machinist-i-met-lab?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $26.92–$40.38/hr | Dec 15 |
@@ -39,7 +41,6 @@ Every Relativity Space role whose posting asks for no prior experience, names ne
 | **Relativity Space** | [GNC Performance Engineer I](https://spacejobs.now/jobs/relativity-space/gnc-performance-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $106,000–$160,000/yr | Oct 28 |
 | **Relativity Space** | [Build Reliability Engineer I](https://spacejobs.now/jobs/relativity-space/build-reliability-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Oct 27 |
 | **Relativity Space** | [IT Associate I](https://spacejobs.now/jobs/relativity-space/it-associate-i?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, Florida | $26.80–$40.20/hr | Oct 23 |
-| **Relativity Space** | [Vehicle Technician I](https://spacejobs.now/jobs/relativity-space/vehicle-technician-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $25.58–$38.37/hr | Oct 23 |
 | **Relativity Space** | [Offshore Recovery Electrical Engineer I](https://spacejobs.now/jobs/relativity-space/offshore-recovery-electrical-engineer-i?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, Florida | $90,000–$136,000/yr | Oct 21 |
 | **Relativity Space** | [CNC Setup Operator I, First Shift](https://spacejobs.now/jobs/relativity-space/cnc-setup-operator-i-first-shift?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $26.92–$40.38/hr | Oct 19 |
 | **Relativity Space** | [FSW Technician I, Second Shift](https://spacejobs.now/jobs/relativity-space/fsw-technician-i-second-shift?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $25.58–$38.37/hr | Oct 15 |

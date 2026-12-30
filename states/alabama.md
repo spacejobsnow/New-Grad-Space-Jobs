@@ -1,11 +1,11 @@
 ---
 title: "Entry-level space and aerospace jobs in Alabama (new grad 2026 and 2027)"
-description: "12 open entry-level space jobs in Alabama (United Launch Alliance, Lockheed Martin and more), updated daily."
+description: "11 open entry-level space jobs in Alabama (United Launch Alliance, Lockheed Martin and more), updated daily."
 ---
 
 # Entry-level space and aerospace jobs in Alabama (new grad 2026 and 2027)
 
-**12 open at 2 companies, most at United Launch Alliance, Lockheed Martin. Updated 30 Dec 2026.**
+**11 open at 2 companies, most at United Launch Alliance, Lockheed Martin. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/alabama?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -24,4 +24,3 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Lockheed Martin** | [Manufacturing Support Team Member Asc - E1](https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-team-member-asc-e1?utm_source=github&utm_medium=new-grad-list) | Silverdale, WA and 1 more | $49,500–$103,400/yr | Nov 3 |
 | **United Launch Alliance** | [Weld Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/weld-engineer-1?utm_source=github&utm_medium=new-grad-list) | Decatur, AL |  | Oct 30 |
 | **United Launch Alliance** | [Systems Test Engineer 1 (3x12 Fri-Sun Day Shift)](https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-1-3x12-fri-sun-day-shift?utm_source=github&utm_medium=new-grad-list) | Decatur, AL |  | Oct 30 |
-| **Lockheed Martin** | [Satellite Mission Engr Asc - E1](https://spacejobs.now/jobs/lockheed-martin/satellite-mission-engr-asc-e1?utm_source=github&utm_medium=new-grad-list) | Grand Forks, ND and 1 more | $52,400–$108,200/yr | Oct 5 |

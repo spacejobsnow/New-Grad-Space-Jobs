@@ -1,6 +1,6 @@
 # New grad space jobs in Europe, Canada and Asia-Pacific
 
-31 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 30 Dec 2026.
+30 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 30 Dec 2026.
 
 [Back to the United States list](README.md)
 
@@ -36,4 +36,3 @@
 | **OHB** | [Ausbildung Zerspanungsmechaniker*in (m/w/d) ab 2027 in unserer Technologiewerkstatt](https://spacejobs.now/jobs/ohb/ausbildung-zerspanungsmechaniker-in-m-w-d-ab-2027-in-unserer-technologiewerkstatt?utm_source=github&utm_medium=new-grad-list) | Augsburg, Germany |  | Jul 28 |
 | **OKAPI:Orbits** | [(Junior) Aerospace Engineer - Space Safety & SSA (m/w/d)](https://spacejobs.now/jobs/okapi-orbits/junior-aerospace-engineer-space-safety-ssa-m-w-d?utm_source=github&utm_medium=new-grad-list) | Brunswick, Germany |  | Feb 17 |
 | **NanoAvionics** | [Junior Electronics Engineer](https://spacejobs.now/jobs/nanoavionics/junior-electronics-engineer?utm_source=github&utm_medium=new-grad-list) | Vilnius, Lithuania |  | Sep 10 |
-| **CesiumAstro** | [Communications Test Engineer I](https://spacejobs.now/jobs/cesiumastro/communications-test-engineer-i?utm_source=github&utm_medium=new-grad-list) | Milton Keynes, United Kingdom |  | Sep 3 |

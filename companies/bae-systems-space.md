@@ -1,11 +1,11 @@
 ---
 title: "BAE Systems new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "8 open entry-level BAE Systems roles in the US (Systems, integration and test; Avionics and electrical; Launch and mission operations), updated daily."
+description: "9 open entry-level BAE Systems roles in the US (Systems, integration and test; Avionics and electrical; Mechanical, structures and thermal), updated daily."
 ---
 
 # BAE Systems new grad and entry-level jobs
 
-**8 open in the United States. Updated 30 Dec 2026.**
+**9 open in the United States. Updated 30 Dec 2026.**
 
 Every BAE Systems role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from BAE Systems's own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/bae-systems-space?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Every BAE Systems role whose posting asks for no prior experience, names new or 
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **BAE Systems** | [Systems Engineer I – Spacecraft](https://spacejobs.now/jobs/bae-systems-space/systems-engineer-i-spacecraft?utm_source=github&utm_medium=new-grad-list) | Boulder, CO | $64,926–$110,374/yr | Dec 29 |
 | **BAE Systems** | [Engineer I - Test - Vacuum & Climatics Lab Data Acquisition](https://spacejobs.now/jobs/bae-systems-space/engineer-i-test-vacuum-climatics-lab-data-acquisition?utm_source=github&utm_medium=new-grad-list) | Boulder, CO | $64,926–$110,374/yr | Dec 28 |
 | **BAE Systems Space & Mission Systems** | [Project Engineer I - Electrical](https://spacejobs.now/jobs/bae-systems-space/project-engineer-i-electrical?utm_source=github&utm_medium=new-grad-list) | Westminster, CO | $118,095–$200,762/yr | Dec 23 |
 | **BAE Systems Space & Mission Systems** | [Project Engineer I – Electrical Harness](https://spacejobs.now/jobs/bae-systems-space/project-engineer-i-electrical-harness?utm_source=github&utm_medium=new-grad-list) | Westminster, CO | $118,095–$200,762/yr | Dec 23 |

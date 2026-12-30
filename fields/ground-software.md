@@ -1,11 +1,11 @@
 ---
 title: "Entry-level software and it jobs at space companies (new grad 2026 and 2027)"
-description: "27 open entry-level software and it roles at space companies in the US (Lockheed Martin, Relativity Space, SpaceX, True Anomaly and more), updated daily."
+description: "25 open entry-level software and it roles at space companies in the US (Relativity Space, Lockheed Martin, SpaceX, Amazon Leo and more), updated daily."
 ---
 
 # Entry-level software and it jobs at space companies (new grad 2026 and 2027)
 
-**27 open in the United States at 13 companies, most at Lockheed Martin, Relativity Space, SpaceX, True Anomaly, Iridium. Updated 30 Dec 2026.**
+**25 open in the United States at 12 companies, most at Relativity Space, Lockheed Martin, SpaceX, Amazon Leo, True Anomaly. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/ground-software?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -16,8 +16,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Parsons** | [Jr. Cloud Operations Engineer](https://spacejobs.now/jobs/parsons/jr-cloud-operations-engineer?utm_source=github&utm_medium=new-grad-list) | Colorado Springs, CO | $74,800–$130,900/yr | Dec 27 |
 | **PlanetiQ** | [Entry-Level Full-Stack Software Engineer](https://spacejobs.now/jobs/planetiq/entry-level-full-stack-software-engineer?utm_source=github&utm_medium=new-grad-list) | Golden, CO | $70,000–$130,000/yr | Dec 23 |
 | **Lockheed Martin** | [UX Designer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/ux-designer-asc-e1?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL | $58,200–$108,200/yr | Dec 22 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Scientific Applications Software Engineer I](https://spacejobs.now/jobs/jpl/scientific-applications-software-engineer-i?utm_source=github&utm_medium=new-grad-list) | Pasadena, CA | $94,328–$115,648/yr | Dec 15 |
-| **Lockheed Martin** | [Database Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/database-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | King of Prussia, PA | $65,500–$121,700/yr | Dec 10 |
 | **Omitron** | [SOLACE - Junior Software Test Engineer](https://spacejobs.now/jobs/omitron/solace-junior-software-test-engineer?utm_source=github&utm_medium=new-grad-list) | Colorado Springs, CO | $90,000–$120,000/yr | Dec 10 |
 | **Relativity Space** | [Software Engineer I](https://spacejobs.now/jobs/relativity-space/software-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $115,000–$173,000/yr | Dec 3 |
 | **Lockheed Martin** | [Dev Sec Engineering Asc - E1](https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-asc-e1?utm_source=github&utm_medium=new-grad-list) | King of Prussia, PA | $75,400–$140,000/yr | Dec 1 |

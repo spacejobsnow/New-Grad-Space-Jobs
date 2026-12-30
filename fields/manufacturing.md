@@ -5,7 +5,7 @@ description: "74 open entry-level manufacturing roles at space companies in the 
 
 # Entry-level manufacturing jobs at space companies (new grad 2026 and 2027)
 
-**74 open in the United States at 22 companies, most at Relativity Space, Lockheed Martin, SpaceX, Northrop Grumman, AST SpaceMobile. Updated 30 Dec 2026.**
+**74 open in the United States at 21 companies, most at Relativity Space, Lockheed Martin, SpaceX, Northrop Grumman, AST SpaceMobile. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/manufacturing?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,12 +13,14 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **CesiumAstro** | [CNC Machinist I](https://spacejobs.now/jobs/cesiumastro/cnc-machinist-i?utm_source=github&utm_medium=new-grad-list) | Austin, TX |  | Dec 29 |
+| **Relativity Space** | [Structures Technician I, First Shift](https://spacejobs.now/jobs/relativity-space/structures-technician-i-first-shift?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $22.58–$38.37/hr | Dec 29 |
 | **SpaceX** | [Entry Level Laser Production Technician](https://spacejobs.now/jobs/spacex/entry-level-laser-production-technician?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $25.00–$29.50/hr | Dec 28 |
 | **ASRC Federal** | [ORION Technician Apprentice](https://spacejobs.now/jobs/asrc-federal/orion-technician-apprentice?utm_source=github&utm_medium=new-grad-list) | FL |  | Dec 28 |
+| **Northrop Grumman** | [(Skillbridge) Production Test Technician - Level 1 or Level 2](https://spacejobs.now/jobs/northrop-grumman/skillbridge-production-test-technician-level-1-or-level-2?utm_source=github&utm_medium=new-grad-list) | Dulles, VA | $44,600–$74,300/yr | Dec 23 |
 | **Northrop Grumman** | [Cable and Harness Technician – Level 1 or Level 2](https://spacejobs.now/jobs/northrop-grumman/cable-and-harness-technician-level-1-or-level-2?utm_source=github&utm_medium=new-grad-list) | Sterling, VA | $48,600–$81,000/yr | Dec 23 |
 | **Northrop Grumman** | [Electronic Technician - Level 1 or Level 2](https://spacejobs.now/jobs/northrop-grumman/electronic-technician-level-1-or-level-2?utm_source=github&utm_medium=new-grad-list) | Dulles, VA | $48,600–$81,000/yr | Dec 23 |
 | **Northrop Grumman** | [Production Test Technician - Level 1 or Level 2](https://spacejobs.now/jobs/northrop-grumman/production-test-technician-level-1-or-level-2?utm_source=github&utm_medium=new-grad-list) | Dulles, VA | $44,600–$74,300/yr | Dec 23 |
-| **Northrop Grumman** | [(Skillbridge) Production Test Technician - Level 1 or Level 2](https://spacejobs.now/jobs/northrop-grumman/skillbridge-production-test-technician-level-1-or-level-2?utm_source=github&utm_medium=new-grad-list) | Dulles, VA | $44,600–$74,300/yr | Dec 23 |
 | **Frontgrade Technologies** | [Production Test Technician I, 2nd Shift](https://spacejobs.now/jobs/frontgrade/production-test-technician-i-2nd-shift?utm_source=github&utm_medium=new-grad-list) | Carlsbad, CA | $20.75–$24.91/hr | Dec 22 |
 | **SpaceX** | [Starlink Production Technician - Entry Level](https://spacejobs.now/jobs/spacex/starlink-production-technician-entry-level?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $25.00–$29.50/hr | Dec 21 |
 | **Relativity Space** | [CNC Setup Operator I, Second Shift](https://spacejobs.now/jobs/relativity-space/cnc-setup-operator-i-second-shift?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $26.92–$40.38/hr | Dec 17 |
@@ -48,7 +50,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Revolution Space** | [Assembly Technician I/II](https://spacejobs.now/jobs/revolution-space/assembly-technician-i-ii?utm_source=github&utm_medium=new-grad-list) | Wilmington, Massachusetts | $28–$32/hr | Nov 13 |
 | **AST SpaceMobile** | [Technician I, 3rd shift, 20703 MLI](https://spacejobs.now/jobs/ast-spacemobile/technician-i-3rd-shift-20703-mli?utm_source=github&utm_medium=new-grad-list) | Midland, Texas | $20.00/hr | Nov 10 |
 | **Rocket Lab** | [Manufacturing Engineer I - Propulsion](https://spacejobs.now/jobs/rocket-lab/manufacturing-engineer-i-propulsion?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $82,400–$115,025/yr | Nov 9 |
-| **Varda Space Industries** | [CNC Lathe Machinist I and II, Prototype Shop](https://spacejobs.now/jobs/varda/cnc-lathe-machinist-i-and-ii-prototype-shop?utm_source=github&utm_medium=new-grad-list) | El Segundo, California | $29–$40/hr | Nov 7 |
 | **Relativity Space** | [Additive Post Processing Technician I, Second Shift](https://spacejobs.now/jobs/relativity-space/additive-post-processing-technician-i-second-shift?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $23.38–$35.06/hr | Nov 3 |
 | **SpaceX** | [Apprentice Weld Support Technician](https://spacejobs.now/jobs/spacex/apprentice-weld-support-technician?utm_source=github&utm_medium=new-grad-list) | McGregor, TX |  | Nov 2 |
 | **Northrop Grumman** | [Manufacturing Technician 1/2 - C Shift](https://spacejobs.now/jobs/northrop-grumman/manufacturing-technician-1-2-c-shift?utm_source=github&utm_medium=new-grad-list) | Salt Lake City, UT | $37,400–$62,400/yr | Oct 31 |
@@ -57,7 +58,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Lockheed Martin** | [Fleet Mechanic Asc](https://spacejobs.now/jobs/lockheed-martin/fleet-mechanic-asc?utm_source=github&utm_medium=new-grad-list) | Silverdale, WA | $31.39–$48.02/hr | Oct 28 |
 | **AST SpaceMobile** | [Technician I, 1st shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/technician-i-1st-shift-site-2?utm_source=github&utm_medium=new-grad-list) | Midland, Texas |  | Oct 26 |
 | **Northrop Grumman** | [Calibration Technician 1/2](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-1-2?utm_source=github&utm_medium=new-grad-list) | Devens, MA | $47,200–$78,600/yr | Oct 26 |
-| **Relativity Space** | [Vehicle Technician I](https://spacejobs.now/jobs/relativity-space/vehicle-technician-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $25.58–$38.37/hr | Oct 23 |
 | **Firefly Aerospace** | [Propulsion Fluids Technician I](https://spacejobs.now/jobs/firefly-aerospace/propulsion-fluids-technician-i?utm_source=github&utm_medium=new-grad-list) | Briggs, TX |  | Oct 20 |
 | **Relativity Space** | [CNC Setup Operator I, First Shift](https://spacejobs.now/jobs/relativity-space/cnc-setup-operator-i-first-shift?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $26.92–$40.38/hr | Oct 19 |
 | **Relativity Space** | [FSW Technician I, Second Shift](https://spacejobs.now/jobs/relativity-space/fsw-technician-i-second-shift?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $25.58–$38.37/hr | Oct 15 |
