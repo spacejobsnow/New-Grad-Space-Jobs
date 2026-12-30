@@ -1,11 +1,11 @@
 ---
 title: "Entry-level manufacturing jobs at space companies (new grad 2026 and 2027)"
-description: "65 open entry-level manufacturing roles at space companies in the US (Relativity Space, SpaceX, Northrop Grumman, AST SpaceMobile and more), updated daily."
+description: "74 open entry-level manufacturing roles at space companies in the US (Relativity Space, Lockheed Martin, SpaceX, Northrop Grumman and more), updated daily."
 ---
 
 # Entry-level manufacturing jobs at space companies (new grad 2026 and 2027)
 
-**65 open in the United States at 22 companies, most at Relativity Space, SpaceX, Northrop Grumman, AST SpaceMobile, Karman Space & Defense. Updated 29 Dec 2026.**
+**74 open in the United States at 22 companies, most at Relativity Space, Lockheed Martin, SpaceX, Northrop Grumman, AST SpaceMobile. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/manufacturing?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -22,6 +22,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Frontgrade Technologies** | [Production Test Technician I, 2nd Shift](https://spacejobs.now/jobs/frontgrade/production-test-technician-i-2nd-shift?utm_source=github&utm_medium=new-grad-list) | Carlsbad, CA | $20.75–$24.91/hr | Dec 22 |
 | **SpaceX** | [Starlink Production Technician - Entry Level](https://spacejobs.now/jobs/spacex/starlink-production-technician-entry-level?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $25.00–$29.50/hr | Dec 21 |
 | **Relativity Space** | [CNC Setup Operator I, Second Shift](https://spacejobs.now/jobs/relativity-space/cnc-setup-operator-i-second-shift?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $26.92–$40.38/hr | Dec 17 |
+| **Lockheed Martin** | [Missile Electronic Tech Asc](https://spacejobs.now/jobs/lockheed-martin/missile-electronic-tech-asc?utm_source=github&utm_medium=new-grad-list) | Silverdale, WA | $35.92–$49.35/hr | Dec 16 |
+| **Lockheed Martin** | [Missile Mechanic Asc](https://spacejobs.now/jobs/lockheed-martin/missile-mechanic-asc?utm_source=github&utm_medium=new-grad-list) | Kings Bay Base, GA | $31.33–$40.97/hr | Dec 16 |
 | **Relativity Space** | [Machinist I, MET Lab](https://spacejobs.now/jobs/relativity-space/machinist-i-met-lab?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $26.92–$40.38/hr | Dec 15 |
 | **Cowboy Space** | [Tooling Design Engineer (Early Career I)](https://spacejobs.now/jobs/cowboy-space/tooling-design-engineer-early-career-i?utm_source=github&utm_medium=new-grad-list) | Kent, Washington | $116,000–$148,500/yr | Dec 15 |
 | **York Space Systems** | [AI&T Technician I](https://spacejobs.now/jobs/york-space-systems/ai-t-technician-i?utm_source=github&utm_medium=new-grad-list) | Greenwood Village, CO | $27–$29/hr | Dec 11 |
@@ -31,12 +33,16 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Karman Space & Defense** | [Test Technician I](https://spacejobs.now/jobs/karman-space-defense/test-technician-i?utm_source=github&utm_medium=new-grad-list) | Seattle, Washington | $23.50–$32/hr | Dec 5 |
 | **Voyager Technologies** | [Energetics Technician I - 1st Shift](https://spacejobs.now/jobs/voyager/energetics-technician-i-1st-shift?utm_source=github&utm_medium=new-grad-list) | Pueblo, CO | $27.00/hr | Dec 4 |
 | **National Radio Astronomy Observatory** | [Technician I-IV, Cryogenics](https://spacejobs.now/jobs/national-radio-astronomy-observatory/technician-i-iv-cryogenics?utm_source=github&utm_medium=new-grad-list) | NM | $18.94–$29.00/hr | Dec 4 |
+| **Lockheed Martin** | [Environmental & Functional Test Asc](https://spacejobs.now/jobs/lockheed-martin/environmental-functional-test-asc?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $21.32–$42.33/hr | Dec 3 |
 | **Karman Space & Defense** | [Composites Technician I - Swing Shift](https://spacejobs.now/jobs/karman-space-defense/composites-technician-i-swing-shift?utm_source=github&utm_medium=new-grad-list) | Seattle, Washington | $23–$31/hr | Dec 3 |
 | **Relativity Space** | [Launch Integration Technician I](https://spacejobs.now/jobs/relativity-space/launch-integration-technician-i?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, Florida | $22.80–$34.20/hr | Dec 2 |
 | **BAE Systems** | [Technical Specialist I - Mechanical & Machining](https://spacejobs.now/jobs/bae-systems-space/technical-specialist-i-mechanical-machining?utm_source=github&utm_medium=new-grad-list) | Boulder, CO | $66,017–$105,628/yr | Dec 2 |
+| **Lockheed Martin** | [Vehicle Test Ops Tech Asc C](https://spacejobs.now/jobs/lockheed-martin/vehicle-test-ops-tech-asc-c?utm_source=github&utm_medium=new-grad-list) | Sunnyvale, CA | $26.90–$46.13/hr | Dec 1 |
+| **Lockheed Martin** | [Service Mechanic Asc](https://spacejobs.now/jobs/lockheed-martin/service-mechanic-asc?utm_source=github&utm_medium=new-grad-list) | Silverdale, WA and 1 more | $27.03–$47.68/hr | Nov 30 |
 | **United Launch Alliance** | [Manufacturing Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/manufacturing-engineer-1?utm_source=github&utm_medium=new-grad-list) | Pueblo, CO | $61,658–$102,764/yr | Nov 25 |
 | **Lockheed Martin** | [Manufacturing Support Team Member Asc - Level 1](https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-team-member-asc-level-1?utm_source=github&utm_medium=new-grad-list) | Courtland, AL | $49,500–$91,900/yr | Nov 23 |
 | **Karman Space & Defense** | [Manufacturing Engineer I](https://spacejobs.now/jobs/karman-space-defense/manufacturing-engineer-i?utm_source=github&utm_medium=new-grad-list) | Seattle, Washington | $80,200–$110,000/yr | Nov 18 |
+| **Lockheed Martin** | [Ordnance Mechanic Asc](https://spacejobs.now/jobs/lockheed-martin/ordnance-mechanic-asc?utm_source=github&utm_medium=new-grad-list) | Silverdale, WA | $35.92–$48.98/hr | Nov 17 |
 | **Enjet Aero** | [Manufacturing & Process Engineer Entry Level](https://spacejobs.now/jobs/enjet-aero/manufacturing-process-engineer-entry-level?utm_source=github&utm_medium=new-grad-list) | Bloomfield, CT | $65,000–$75,000/yr | Nov 16 |
 | **Lockheed Martin** | [Production Planner/Scheduler - Level 1](https://spacejobs.now/jobs/lockheed-martin/production-planner-scheduler-level-1?utm_source=github&utm_medium=new-grad-list) | MS and 1 more | $49,500–$91,900/yr | Nov 14 |
 | **Revolution Space** | [Assembly Technician I/II](https://spacejobs.now/jobs/revolution-space/assembly-technician-i-ii?utm_source=github&utm_medium=new-grad-list) | Wilmington, Massachusetts | $28–$32/hr | Nov 13 |
@@ -48,6 +54,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Northrop Grumman** | [Manufacturing Technician 1/2 - C Shift](https://spacejobs.now/jobs/northrop-grumman/manufacturing-technician-1-2-c-shift?utm_source=github&utm_medium=new-grad-list) | Salt Lake City, UT | $37,400–$62,400/yr | Oct 31 |
 | **Firefly Aerospace** | [AFP Operator I](https://spacejobs.now/jobs/firefly-aerospace/afp-operator-i?utm_source=github&utm_medium=new-grad-list) | Briggs, TX |  | Oct 29 |
 | **Firefly Aerospace** | [Composites Technician I-IV All Shifts](https://spacejobs.now/jobs/firefly-aerospace/composites-technician-i-iv-all-shifts?utm_source=github&utm_medium=new-grad-list) | Briggs, TX |  | Oct 29 |
+| **Lockheed Martin** | [Fleet Mechanic Asc](https://spacejobs.now/jobs/lockheed-martin/fleet-mechanic-asc?utm_source=github&utm_medium=new-grad-list) | Silverdale, WA | $31.39–$48.02/hr | Oct 28 |
 | **AST SpaceMobile** | [Technician I, 1st shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/technician-i-1st-shift-site-2?utm_source=github&utm_medium=new-grad-list) | Midland, Texas |  | Oct 26 |
 | **Northrop Grumman** | [Calibration Technician 1/2](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-1-2?utm_source=github&utm_medium=new-grad-list) | Devens, MA | $47,200–$78,600/yr | Oct 26 |
 | **Relativity Space** | [Vehicle Technician I](https://spacejobs.now/jobs/relativity-space/vehicle-technician-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $25.58–$38.37/hr | Oct 23 |
@@ -58,6 +65,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Relativity Space** | [Manufacturing Engineer I, Turbomachinery](https://spacejobs.now/jobs/relativity-space/manufacturing-engineer-i-turbomachinery?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Oct 15 |
 | **AST SpaceMobile** | [Environmental Test Technician I, 3rd Shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/environmental-test-technician-i-3rd-shift-site-2?utm_source=github&utm_medium=new-grad-list) | Midland, Texas |  | Oct 14 |
 | **AST SpaceMobile** | [Environmental Test Technician I, 2nd Shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/environmental-test-technician-i-2nd-shift-site-2?utm_source=github&utm_medium=new-grad-list) | Midland, Texas |  | Oct 14 |
+| **Lockheed Martin** | [Electrician A - Maint, Asc](https://spacejobs.now/jobs/lockheed-martin/electrician-a-maint-asc?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $32.24–$46.01/hr | Oct 13 |
 | **Relativity Space** | [Propulsion Technician I, First Shift](https://spacejobs.now/jobs/relativity-space/propulsion-technician-i-first-shift?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $25.58–$38.37/hr | Oct 5 |
 | **Relativity Space** | [Manufacturing Engineer 1, Unpressurized Structures](https://spacejobs.now/jobs/relativity-space/manufacturing-engineer-1-unpressurized-structures?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Oct 2 |
 | **Relativity Space** | [Propulsion Technician I, Second Shift](https://spacejobs.now/jobs/relativity-space/propulsion-technician-i-second-shift?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $25.58–$38.37/hr | Oct 1 |
@@ -68,6 +76,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **SpaceX** | [New Graduate Engineer, Manufacturing (Starshield)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-manufacturing-starshield?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $100,000–$130,000/yr | Aug 28 |
 | **SpaceX** | [Apprentice Controls Technician](https://spacejobs.now/jobs/spacex/apprentice-controls-technician?utm_source=github&utm_medium=new-grad-list) | McGregor, TX |  | Aug 25 |
 | **SpaceX** | [New Graduate Engineer, Manufacturing (Starship)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-manufacturing-starship?utm_source=github&utm_medium=new-grad-list) | Starbase, TX |  | Aug 19 |
+| **Lockheed Martin** | [Calibration Tech Asc](https://spacejobs.now/jobs/lockheed-martin/calibration-tech-asc?utm_source=github&utm_medium=new-grad-list) | Kings Bay Base, GA | $31.91–$44.02/hr | Aug 18 |
 | **SpaceX** | [Machining Technician (Starlink) - Entry Level](https://spacejobs.now/jobs/spacex/machining-technician-starlink-entry-level?utm_source=github&utm_medium=new-grad-list) | Woodinville, WA | $22.00–$26.50/hr | Aug 12 |
 | **Amazon Leo** | [Manufacturing Technician I](https://spacejobs.now/jobs/amazon-leo/manufacturing-technician-i?utm_source=github&utm_medium=new-grad-list) | Kirkland, Washington | $26–$30/hr | Aug 12 |
 | **SpaceX** | [Apprentice Fabrication Technician - 2nd Shift](https://spacejobs.now/jobs/spacex/apprentice-fabrication-technician-2nd-shift?utm_source=github&utm_medium=new-grad-list) | McGregor, TX |  | Aug 5 |

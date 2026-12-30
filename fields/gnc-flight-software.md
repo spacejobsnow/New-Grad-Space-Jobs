@@ -1,11 +1,11 @@
 ---
 title: "Entry-level flight software and gnc jobs at space companies (new grad 2026 and 2027)"
-description: "22 open entry-level flight software and gnc roles at space companies in the US (SpaceX, True Anomaly, Rocket Lab, Relativity Space and more), updated daily."
+description: "25 open entry-level flight software and gnc roles at space companies in the US (SpaceX, METECS, True Anomaly, Rocket Lab and more), updated daily."
 ---
 
 # Entry-level flight software and gnc jobs at space companies (new grad 2026 and 2027)
 
-**22 open in the United States at 14 companies, most at SpaceX, True Anomaly, Rocket Lab, Relativity Space, Iridium. Updated 29 Dec 2026.**
+**25 open in the United States at 15 companies, most at SpaceX, METECS, True Anomaly, Rocket Lab, Relativity Space. Updated 30 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/gnc-flight-software?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,9 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **METECS** | [Junior Simulation Software Engineer](https://spacejobs.now/jobs/metecs/junior-simulation-software-engineer?utm_source=github&utm_medium=new-grad-list) | Houston, TX |  | Dec 29 |
+| **METECS** | [Junior Software Engineer](https://spacejobs.now/jobs/metecs/junior-software-engineer?utm_source=github&utm_medium=new-grad-list) | Houston, TX |  | Dec 29 |
+| **METECS** | [Junior Spacecraft Guidance, Navigation and Control Engineer](https://spacejobs.now/jobs/metecs/junior-spacecraft-guidance-navigation-and-control-engineer?utm_source=github&utm_medium=new-grad-list) | Houston, TX |  | Dec 29 |
 | **PlanetiQ** | [Entry-Level Embedded Software Engineer](https://spacejobs.now/jobs/planetiq/entry-level-embedded-software-engineer?utm_source=github&utm_medium=new-grad-list) | Golden, CO | $80,000–$140,000/yr | Dec 23 |
 | **Millennium Space Systems** | [Astrodynamics Engineer (Entry-Level)](https://spacejobs.now/jobs/millennium-space-systems/astrodynamics-engineer-entry-level?utm_source=github&utm_medium=new-grad-list) | El Segundo, CA | $80,750–$118,750/yr | Dec 17 |
 | **SpaceX** | [New Graduate Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/new-graduate-software-engineer-starshield?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Dec 11 |

@@ -1,6 +1,6 @@
 # New grad space jobs in Europe, Canada and Asia-Pacific
 
-33 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 29 Dec 2026.
+31 open entry-level roles outside the United States, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list). Updated 30 Dec 2026.
 
 [Back to the United States list](README.md)
 
@@ -18,7 +18,6 @@
 | **Rocket Lab** | [Reaction Wheels Technician I](https://spacejobs.now/jobs/rocket-lab/reaction-wheels-technician-i?utm_source=github&utm_medium=new-grad-list) | Auckland, New Zealand |  | Dec 3 |
 | **Rocket Lab** | [Composite Apprentice](https://spacejobs.now/jobs/rocket-lab/composite-apprentice?utm_source=github&utm_medium=new-grad-list) | Auckland, New Zealand |  | Dec 1 |
 | **OHB** | [Ausbildungsplatz: Fachinformatiker Fachrichtung Daten und Prozessanalyse(m/w/d)](https://spacejobs.now/jobs/ohb/ausbildungsplatz-fachinformatiker-fachrichtung-daten-und-prozessanalyse-m-w-d?utm_source=github&utm_medium=new-grad-list) | Germany |  | Nov 25 |
-| **OHB** | [Ausbildungsplatz: Fachinformatiker Fachrichtung Systemintegration (m/w/d)](https://spacejobs.now/jobs/ohb/ausbildungsplatz-fachinformatiker-fachrichtung-systemintegration-m-w-d?utm_source=github&utm_medium=new-grad-list) | Germany |  | Nov 25 |
 | **Eutelsat** | [Apprenti(e) Technicien(ne) Micro Réseau Téléphonie](https://spacejobs.now/jobs/eutelsat/apprenti-e-technicien-ne-micro-reseau-telephonie?utm_source=github&utm_medium=new-grad-list) | Issy-Les-Moulineaux, France |  | Nov 24 |
 | **OHB** | [Junior Plant Operator AFP (m/f/d)](https://spacejobs.now/jobs/ohb/junior-plant-operator-afp-m-f-d?utm_source=github&utm_medium=new-grad-list) | Augsburg, Germany |  | Nov 12 |
 | **German Aerospace Center (DLR)** | [Duales Studium Embedded Systems - Fachrichtung Aerospace Engineering (w/m/d)](https://spacejobs.now/jobs/dlr/duales-studium-embedded-systems-fachrichtung-aerospace-engineering-w-m-d?utm_source=github&utm_medium=new-grad-list) | Braunschweig, Germany |  | Nov 6 |
@@ -31,7 +30,6 @@
 | **OHB** | [Ausbildung Industriemechaniker*in (m/w/d) ab 2027 in unserer Technologiewerkstatt](https://spacejobs.now/jobs/ohb/ausbildung-industriemechaniker-in-m-w-d-ab-2027-in-unserer-technologiewerkstatt?utm_source=github&utm_medium=new-grad-list) | Augsburg, Germany |  | Oct 15 |
 | **Rocket Lab** | [Junior Manufacturing Engineer](https://spacejobs.now/jobs/rocket-lab/junior-manufacturing-engineer?utm_source=github&utm_medium=new-grad-list) | Auckland, New Zealand |  | Oct 14 |
 | **Foundational** | [Apprentice Technician](https://spacejobs.now/jobs/foundational/apprentice-technician?utm_source=github&utm_medium=new-grad-list) | London, United Kingdom |  | Sep 30 |
-| **Rocket Lab** | [Junior Development Engineer - Neutron](https://spacejobs.now/jobs/rocket-lab/junior-development-engineer-neutron?utm_source=github&utm_medium=new-grad-list) | Auckland, New Zealand |  | Sep 14 |
 | **Rocket Lab** | [Launch Technician I - Mechanical](https://spacejobs.now/jobs/rocket-lab/launch-technician-i-mechanical?utm_source=github&utm_medium=new-grad-list) | Mahia, New Zealand |  | Sep 2 |
 | **OHB** | [Ausbildung Konstruktionsmechaniker*in (m/w/d) ab 2027 in unserer Technologiewerkstatt](https://spacejobs.now/jobs/ohb/ausbildung-konstruktionsmechaniker-in-m-w-d-ab-2027-in-unserer-technologiewerkstatt?utm_source=github&utm_medium=new-grad-list) | Augsburg, Germany |  | Jul 28 |
 | **OHB** | [Ausbildung Leichtflugzeugbauer*in (m/w/d) ab 2027 in unserer Technologiewerkstatt](https://spacejobs.now/jobs/ohb/ausbildung-leichtflugzeugbauer-in-m-w-d-ab-2027-in-unserer-technologiewerkstatt?utm_source=github&utm_medium=new-grad-list) | Augsburg, Germany |  | Jul 28 |
