@@ -1,11 +1,11 @@
 ---
 title: "Entry-level launch and mission operations jobs at space companies (new grad 2026 and 2027)"
-description: "15 open entry-level launch and mission operations roles at space companies in the US (Northrop Grumman, NASA Jet Propulsion Laboratory (JPL), Iridium, Relativity Space and more), updated daily."
+description: "15 open entry-level launch and mission operations roles at space companies in the US (Northrop Grumman, Iridium, NASA Jet Propulsion Laboratory (JPL), Relativity Space and more), updated daily."
 ---
 
 # Entry-level launch and mission operations jobs at space companies (new grad 2026 and 2027)
 
-**15 open in the United States at 8 companies, most at Northrop Grumman, NASA Jet Propulsion Laboratory (JPL), Iridium, Relativity Space, Quantum Space. Updated 30 Dec 2026.**
+**15 open in the United States at 8 companies, most at Northrop Grumman, Iridium, NASA Jet Propulsion Laboratory (JPL), Relativity Space, Quantum Space. Updated 31 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/launch-mission-ops?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

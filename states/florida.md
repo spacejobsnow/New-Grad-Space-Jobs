@@ -5,7 +5,7 @@ description: "15 open entry-level space jobs in Florida (Relativity Space, Lockh
 
 # Entry-level space and aerospace jobs in Florida (new grad 2026 and 2027)
 
-**15 open at 6 companies, most at Relativity Space, Lockheed Martin, United Launch Alliance, SpaceX, CACI. Updated 30 Dec 2026.**
+**15 open at 6 companies, most at Relativity Space, Lockheed Martin, United Launch Alliance, SpaceX, ASRC Federal. Updated 31 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/florida?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
