@@ -5,7 +5,7 @@ description: "57 open entry-level space jobs in Texas (SpaceX, Firefly Aerospace
 
 # Entry-level space and aerospace jobs in Texas (new grad 2026 and 2027)
 
-**57 open at 9 companies, most at SpaceX, Firefly Aerospace, AST SpaceMobile, METECS, E-Space. Updated 31 Dec 2026.**
+**57 open at 9 companies, most at SpaceX, Firefly Aerospace, AST SpaceMobile, METECS, CesiumAstro. Updated 31 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/texas?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -25,10 +25,10 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **METECS** | [Junior Electrical Engineer](https://spacejobs.now/jobs/metecs/junior-electrical-engineer?utm_source=github&utm_medium=new-grad-list) | Houston, TX |  | Dec 17 |
 | **Firefly Aerospace** | [(DoW SkillBridge) Mechanical Engineer I](https://spacejobs.now/jobs/firefly-aerospace/dow-skillbridge-mechanical-engineer-i?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Dec 17 |
 | **E-Space** | [Junior Mechanical Designer](https://spacejobs.now/jobs/e-space/junior-mechanical-designer?utm_source=github&utm_medium=new-grad-list) | Arlington, TX |  | Dec 15 |
+| **Firefly Aerospace** | [Fluid Systems Engineer I/II (Eclipse)](https://spacejobs.now/jobs/firefly-aerospace/fluid-systems-engineer-i-ii-eclipse?utm_source=github&utm_medium=new-grad-list) | Briggs, TX |  | Dec 9 |
 | **SpaceX** | [New Graduate Engineer, Chemical & Materials - '26/'27 (Starlink/Starmind)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-chemical-materials-26-27-starlink-starmind?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX |  | Dec 7 |
 | **SpaceX** | [New Graduate Engineer, Electrical - '26/'27 (Starlink/Starmind)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-electrical-26-27-starlink-starmind?utm_source=github&utm_medium=new-grad-list) | Bastrop, TX |  | Dec 7 |
 | **Firefly Aerospace** | [Fluid Systems Engineer I/II (Spacecraft)](https://spacejobs.now/jobs/firefly-aerospace/fluid-systems-engineer-i-ii-spacecraft?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Dec 4 |
-| **Firefly Aerospace** | [Fluid Systems Engineer I/II (Eclipse)](https://spacejobs.now/jobs/firefly-aerospace/fluid-systems-engineer-i-ii-eclipse?utm_source=github&utm_medium=new-grad-list) | Briggs, TX |  | Dec 3 |
 | **X-Bow Systems** | [Junior Technical Writer](https://spacejobs.now/jobs/x-bow-systems/junior-technical-writer?utm_source=github&utm_medium=new-grad-list) | Luling, TX |  | Dec 2 |
 | **Firefly Aerospace** | [Propulsion Engineer I (Valves)](https://spacejobs.now/jobs/firefly-aerospace/propulsion-engineer-i-valves?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Nov 13 |
 | **Firefly Aerospace** | [Launch Vehicle Integration Engineer I](https://spacejobs.now/jobs/firefly-aerospace/launch-vehicle-integration-engineer-i?utm_source=github&utm_medium=new-grad-list) | Briggs, TX |  | Nov 12 |

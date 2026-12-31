@@ -1,11 +1,11 @@
 ---
 title: "Entry-level space and aerospace jobs in Colorado (new grad 2026 and 2027)"
-description: "84 open entry-level space jobs in Colorado (Lockheed Martin, United Launch Alliance, True Anomaly, BAE Systems and more), updated daily."
+description: "83 open entry-level space jobs in Colorado (Lockheed Martin, United Launch Alliance, True Anomaly, BAE Systems and more), updated daily."
 ---
 
 # Entry-level space and aerospace jobs in Colorado (new grad 2026 and 2027)
 
-**84 open at 18 companies, most at Lockheed Martin, United Launch Alliance, True Anomaly, BAE Systems, Northrop Grumman. Updated 31 Dec 2026.**
+**83 open at 18 companies, most at Lockheed Martin, United Launch Alliance, True Anomaly, BAE Systems, Northrop Grumman. Updated 31 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/colorado?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -36,7 +36,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **United Launch Alliance** | [Dynamic Environments Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/dynamic-environments-engineer-1?utm_source=github&utm_medium=new-grad-list) | Centennial, CO | $70,952–$118,253/yr | Dec 11 |
 | **Omitron** | [SOLACE - Junior Software Test Engineer](https://spacejobs.now/jobs/omitron/solace-junior-software-test-engineer?utm_source=github&utm_medium=new-grad-list) | Colorado Springs, CO | $90,000–$120,000/yr | Dec 10 |
 | **Lockheed Martin** | [Project Engineer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/project-engineer-asc-e1?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $65,500–$121,700/yr | Dec 8 |
-| **Rocket Lab** | [Flight Software Engineer I](https://spacejobs.now/jobs/rocket-lab/flight-software-engineer-i?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $81,000–$112,000/yr | Dec 8 |
 | **United Launch Alliance** | [Electronics Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/electronics-engineer-1?utm_source=github&utm_medium=new-grad-list) | Centennial, CO | $67,895–$113,159/yr | Dec 8 |
 | **United Launch Alliance** | [Mechanical Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/mechanical-engineer-1?utm_source=github&utm_medium=new-grad-list) | Decatur, AL and 1 more |  | Dec 5 |
 | **Voyager Technologies** | [Energetics Technician I - 1st Shift](https://spacejobs.now/jobs/voyager/energetics-technician-i-1st-shift?utm_source=github&utm_medium=new-grad-list) | Pueblo, CO | $27.00/hr | Dec 4 |

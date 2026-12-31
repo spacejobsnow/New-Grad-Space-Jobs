@@ -33,6 +33,20 @@
    "url": "https://spacejobs.now/jobs/rocket-lab/systems-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
+   "company": "Omitron",
+   "title": "Junior BASH/PERL Scripter",
+   "location": "Alexandria, VA",
+   "in_us": true,
+   "states": [
+    "VA"
+   ],
+   "pay": "$128,000\u2013$158,000/yr",
+   "term": "posted-this-week",
+   "field": "ground-software",
+   "posted": "2026-12-30",
+   "url": "https://spacejobs.now/jobs/omitron/junior-bash-perl-scripter?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "BAE Systems",
    "title": "Systems Engineer I \u2013 Spacecraft",
    "location": "Boulder, CO",
@@ -140,7 +154,7 @@
    ],
    "pay": "$106,000\u2013$160,000/yr",
    "term": "posted-this-week",
-   "field": "avionics-electrical",
+   "field": "systems-test",
    "posted": "2026-12-29",
    "url": "https://spacejobs.now/jobs/relativity-space/avionics-test-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
@@ -1115,6 +1129,20 @@
    "url": "https://spacejobs.now/jobs/relativity-space/manufacturing-engineer-i-integrated-components?utm_source=github&utm_medium=new-grad-list"
   },
   {
+   "company": "Firefly Aerospace",
+   "title": "Fluid Systems Engineer I/II (Eclipse)",
+   "location": "Briggs, TX",
+   "in_us": true,
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "mechanical-structures",
+   "posted": "2026-12-09",
+   "url": "https://spacejobs.now/jobs/firefly-aerospace/fluid-systems-engineer-i-ii-eclipse?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "CACI",
    "title": "Junior Systems Engineer",
    "location": "Sarasota, FL",
@@ -1197,20 +1225,6 @@
    "field": "systems-test",
    "posted": "2026-12-08",
    "url": "https://spacejobs.now/jobs/viasat/systems-integration-engineer-antenna-systems-early-career?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Rocket Lab",
-   "title": "Flight Software Engineer I",
-   "location": "Littleton, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$81,000\u2013$112,000/yr",
-   "term": null,
-   "field": "gnc-flight-software",
-   "posted": "2026-12-08",
-   "url": "https://spacejobs.now/jobs/rocket-lab/flight-software-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Isar Aerospace",
@@ -1599,20 +1613,6 @@
    "url": "https://spacejobs.now/jobs/karman-space-defense/composites-technician-i-swing-shift?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "Firefly Aerospace",
-   "title": "Fluid Systems Engineer I/II (Eclipse)",
-   "location": "Briggs, TX",
-   "in_us": true,
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-12-03",
-   "url": "https://spacejobs.now/jobs/firefly-aerospace/fluid-systems-engineer-i-ii-eclipse?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "Relativity Space",
    "title": "Launch Integration Technician I",
    "location": "Cape Canaveral, Florida",
@@ -1906,20 +1906,6 @@
    "field": "manufacturing",
    "posted": "2026-11-30",
    "url": "https://spacejobs.now/jobs/lockheed-martin/service-mechanic-asc?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Millennium Space Systems",
-   "title": "Spacecraft Thermal Engineer (Early Career)",
-   "location": "El Segundo, CA",
-   "in_us": true,
-   "states": [
-    "CA"
-   ],
-   "pay": "$63,000\u2013$113,000/yr",
-   "term": null,
-   "field": "mechanical-structures",
-   "posted": "2026-11-30",
-   "url": "https://spacejobs.now/jobs/millennium-space-systems/spacecraft-thermal-engineer-early-career?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Rocket Lab",
@@ -3404,20 +3390,6 @@
   },
   {
    "company": "United Launch Alliance",
-   "title": "Systems Test Engineer 1 (3x12 Fri-Sun Day Shift)",
-   "location": "Decatur, AL",
-   "in_us": true,
-   "states": [
-    "AL"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-1-3x12-fri-sun-day-shift?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "United Launch Alliance",
    "title": "Contamination Control Engineer 1",
    "location": "Cape Canaveral, FL and 1 more",
    "in_us": true,
@@ -3430,6 +3402,20 @@
    "field": "quality-safety",
    "posted": "2026-10-30",
    "url": "https://spacejobs.now/jobs/united-launch-alliance/contamination-control-engineer-1?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "United Launch Alliance",
+   "title": "Systems Test Engineer 1 (3x12 Fri-Sun Day Shift)",
+   "location": "Decatur, AL",
+   "in_us": true,
+   "states": [
+    "AL"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "systems-test",
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-1-3x12-fri-sun-day-shift?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Cowboy Space",
@@ -3808,18 +3794,6 @@
    "field": "manufacturing",
    "posted": "2026-10-26",
    "url": "https://spacejobs.now/jobs/northrop-grumman/calibration-technician-1-2?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Thales Alenia Space",
-   "title": "Concepteur Electronique RF Junior - F/H",
-   "location": "Toulouse, Haute-Garonne, France",
-   "in_us": false,
-   "states": [],
-   "pay": null,
-   "term": null,
-   "field": "rf-communications",
-   "posted": "2026-10-24",
-   "url": "https://spacejobs.now/jobs/thales-alenia-space/concepteur-electronique-rf-junior-f-h?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Relativity Space",
@@ -4211,6 +4185,20 @@
    "url": "https://spacejobs.now/jobs/firefly-aerospace/propulsion-engineer-i-spacecraft-fluids?utm_source=github&utm_medium=new-grad-list"
   },
   {
+   "company": "Relativity Space",
+   "title": "Instrumentation & Controls Engineer I",
+   "location": "Cape Canaveral, Florida",
+   "in_us": true,
+   "states": [
+    "FL"
+   ],
+   "pay": "$90,000\u2013$136,000/yr",
+   "term": null,
+   "field": "launch-mission-ops",
+   "posted": "2026-10-07",
+   "url": "https://spacejobs.now/jobs/relativity-space/instrumentation-controls-engineer-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "Lockheed Martin",
    "title": "Systems Engineer Junior - MBSE Top Secret",
    "location": "Littleton, CO",
@@ -4223,6 +4211,18 @@
    "field": "systems-test",
    "posted": "2026-10-06",
    "url": "https://spacejobs.now/jobs/lockheed-martin/systems-engineer-junior-mbse-top-secret?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Thales Alenia Space",
+   "title": "Concepteur Electronique RF Junior - F/H",
+   "location": "Toulouse, Haute-Garonne, France",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "term": null,
+   "field": "rf-communications",
+   "posted": "2026-10-06",
+   "url": "https://spacejobs.now/jobs/thales-alenia-space/concepteur-electronique-rf-junior-f-h?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Relativity Space",
@@ -4457,6 +4457,18 @@
    "field": "systems-test",
    "posted": "2026-09-15",
    "url": "https://spacejobs.now/jobs/matter-intelligence/early-career-systems-engineer?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Rocket Lab",
+   "title": "Junior Development Engineer - Neutron",
+   "location": "Auckland, New Zealand",
+   "in_us": false,
+   "states": [],
+   "pay": null,
+   "term": null,
+   "field": "mechanical-structures",
+   "posted": "2026-09-14",
+   "url": "https://spacejobs.now/jobs/rocket-lab/junior-development-engineer-neutron?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "CesiumAstro",

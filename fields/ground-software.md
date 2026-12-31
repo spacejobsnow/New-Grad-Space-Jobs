@@ -1,11 +1,11 @@
 ---
 title: "Entry-level software and it jobs at space companies (new grad 2026 and 2027)"
-description: "25 open entry-level software and it roles at space companies in the US (Relativity Space, Lockheed Martin, SpaceX, Amazon Leo and more), updated daily."
+description: "26 open entry-level software and it roles at space companies in the US (SpaceX, Lockheed Martin, Relativity Space, Omitron and more), updated daily."
 ---
 
 # Entry-level software and it jobs at space companies (new grad 2026 and 2027)
 
-**25 open in the United States at 12 companies, most at Relativity Space, Lockheed Martin, SpaceX, Amazon Leo, Iridium. Updated 31 Dec 2026.**
+**26 open in the United States at 12 companies, most at SpaceX, Lockheed Martin, Relativity Space, Omitron, Iridium. Updated 31 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/ground-software?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Omitron** | [Junior BASH/PERL Scripter](https://spacejobs.now/jobs/omitron/junior-bash-perl-scripter?utm_source=github&utm_medium=new-grad-list) | Alexandria, VA | $128,000–$158,000/yr | Dec 30 |
 | **Parsons** | [Jr. Cloud Operations Engineer](https://spacejobs.now/jobs/parsons/jr-cloud-operations-engineer?utm_source=github&utm_medium=new-grad-list) | Colorado Springs, CO | $74,800–$130,900/yr | Dec 27 |
 | **PlanetiQ** | [Entry-Level Full-Stack Software Engineer](https://spacejobs.now/jobs/planetiq/entry-level-full-stack-software-engineer?utm_source=github&utm_medium=new-grad-list) | Golden, CO | $70,000–$130,000/yr | Dec 23 |
 | **Lockheed Martin** | [UX Designer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/ux-designer-asc-e1?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL | $58,200–$108,200/yr | Dec 22 |

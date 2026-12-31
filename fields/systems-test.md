@@ -1,11 +1,11 @@
 ---
 title: "Entry-level systems, integration and test jobs at space companies (new grad 2026 and 2027)"
-description: "44 open entry-level systems, integration and test roles at space companies in the US (Lockheed Martin, United Launch Alliance, Rocket Lab, Relativity Space and more), updated daily."
+description: "45 open entry-level systems, integration and test roles at space companies in the US (Lockheed Martin, Rocket Lab, United Launch Alliance, Relativity Space and more), updated daily."
 ---
 
 # Entry-level systems, integration and test jobs at space companies (new grad 2026 and 2027)
 
-**44 open in the United States at 20 companies, most at Lockheed Martin, United Launch Alliance, Rocket Lab, Relativity Space, BAE Systems. Updated 31 Dec 2026.**
+**45 open in the United States at 20 companies, most at Lockheed Martin, Rocket Lab, United Launch Alliance, Relativity Space, BAE Systems. Updated 31 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/systems-test?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -15,6 +15,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 |---|---|---|---|---|
 | **Rocket Lab** | [Systems Engineer I](https://spacejobs.now/jobs/rocket-lab/systems-engineer-i?utm_source=github&utm_medium=new-grad-list) | Tempe, AZ and 1 more |  | Dec 30 |
 | **BAE Systems** | [Systems Engineer I – Spacecraft](https://spacejobs.now/jobs/bae-systems-space/systems-engineer-i-spacecraft?utm_source=github&utm_medium=new-grad-list) | Boulder, CO | $64,926–$110,374/yr | Dec 29 |
+| **Relativity Space** | [Avionics Test Engineer I](https://spacejobs.now/jobs/relativity-space/avionics-test-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $106,000–$160,000/yr | Dec 29 |
 | **BAE Systems** | [Engineer I - Test - Vacuum & Climatics Lab Data Acquisition](https://spacejobs.now/jobs/bae-systems-space/engineer-i-test-vacuum-climatics-lab-data-acquisition?utm_source=github&utm_medium=new-grad-list) | Boulder, CO | $64,926–$110,374/yr | Dec 28 |
 | **Katalyst Space Technologies** | [Avionics Test Engineer I](https://spacejobs.now/jobs/katalyst-space/avionics-test-engineer-i?utm_source=github&utm_medium=new-grad-list) | Broomfield, Colorado | $75,000–$100,000/yr | Dec 21 |
 | **Voyager Technologies** | [Aerospace Systems Engineer I](https://spacejobs.now/jobs/voyager/aerospace-systems-engineer-i?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $70,000–$155,000/yr | Dec 21 |

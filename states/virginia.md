@@ -1,11 +1,11 @@
 ---
 title: "Entry-level space and aerospace jobs in Virginia (new grad 2026 and 2027)"
-description: "7 open entry-level space jobs in Virginia (Northrop Grumman, Rocket Lab, Peraton, Iridium and more), updated daily."
+description: "8 open entry-level space jobs in Virginia (Northrop Grumman, Iridium, Rocket Lab, Peraton and more), updated daily."
 ---
 
 # Entry-level space and aerospace jobs in Virginia (new grad 2026 and 2027)
 
-**7 open at 4 companies, most at Northrop Grumman, Rocket Lab, Peraton, Iridium. Updated 31 Dec 2026.**
+**8 open at 5 companies, most at Northrop Grumman, Iridium, Rocket Lab, Peraton, Omitron. Updated 31 Dec 2026.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/virginia?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Omitron** | [Junior BASH/PERL Scripter](https://spacejobs.now/jobs/omitron/junior-bash-perl-scripter?utm_source=github&utm_medium=new-grad-list) | Alexandria, VA | $128,000–$158,000/yr | Dec 30 |
 | **Northrop Grumman** | [(Skillbridge) Production Test Technician - Level 1 or Level 2](https://spacejobs.now/jobs/northrop-grumman/skillbridge-production-test-technician-level-1-or-level-2?utm_source=github&utm_medium=new-grad-list) | Dulles, VA | $44,600–$74,300/yr | Dec 23 |
 | **Northrop Grumman** | [Cable and Harness Technician – Level 1 or Level 2](https://spacejobs.now/jobs/northrop-grumman/cable-and-harness-technician-level-1-or-level-2?utm_source=github&utm_medium=new-grad-list) | Sterling, VA | $48,600–$81,000/yr | Dec 23 |
 | **Northrop Grumman** | [Electronic Technician - Level 1 or Level 2](https://spacejobs.now/jobs/northrop-grumman/electronic-technician-level-1-or-level-2?utm_source=github&utm_medium=new-grad-list) | Dulles, VA | $48,600–$81,000/yr | Dec 23 |
