@@ -1,11 +1,11 @@
 ---
 title: "Entry-level flight software and gnc jobs at space companies (new grad 2026 and 2027)"
-description: "23 open entry-level flight software and gnc roles at space companies in the US (SpaceX, True Anomaly, METECS, Relativity Space and more), updated daily."
+description: "24 open entry-level flight software and gnc roles at space companies in the US (SpaceX, True Anomaly, METECS, Relativity Space and more), updated daily."
 ---
 
 # Entry-level flight software and gnc jobs at space companies (new grad 2026 and 2027)
 
-**23 open in the United States at 14 companies, most at SpaceX, True Anomaly, METECS, Relativity Space, Iridium. Updated 1 Jan 2027.**
+**24 open in the United States at 15 companies, most at SpaceX, True Anomaly, METECS, Relativity Space, Voyager Technologies. Updated 1 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/gnc-flight-software?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Voyager Technologies** | [GNC Engineer Entry Level](https://spacejobs.now/jobs/voyager/gnc-engineer-entry-level?utm_source=github&utm_medium=new-grad-list) | Pittsburgh, PA |  | Dec 31 |
 | **METECS** | [Junior Simulation Software Engineer](https://spacejobs.now/jobs/metecs/junior-simulation-software-engineer?utm_source=github&utm_medium=new-grad-list) | Houston, TX |  | Dec 29 |
 | **METECS** | [Junior Software Engineer](https://spacejobs.now/jobs/metecs/junior-software-engineer?utm_source=github&utm_medium=new-grad-list) | Houston, TX |  | Dec 29 |
 | **METECS** | [Junior Spacecraft Guidance, Navigation and Control Engineer](https://spacejobs.now/jobs/metecs/junior-spacecraft-guidance-navigation-and-control-engineer?utm_source=github&utm_medium=new-grad-list) | Houston, TX |  | Dec 29 |

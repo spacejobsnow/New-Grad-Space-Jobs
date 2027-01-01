@@ -1,11 +1,11 @@
 ---
 title: "Entry-level systems, integration and test jobs at space companies (new grad 2026 and 2027)"
-description: "45 open entry-level systems, integration and test roles at space companies in the US (Lockheed Martin, United Launch Alliance, Rocket Lab, Relativity Space and more), updated daily."
+description: "45 open entry-level systems, integration and test roles at space companies in the US (Lockheed Martin, Rocket Lab, United Launch Alliance, Relativity Space and more), updated daily."
 ---
 
 # Entry-level systems, integration and test jobs at space companies (new grad 2026 and 2027)
 
-**45 open in the United States at 20 companies, most at Lockheed Martin, United Launch Alliance, Rocket Lab, Relativity Space, BAE Systems. Updated 1 Jan 2027.**
+**45 open in the United States at 20 companies, most at Lockheed Martin, Rocket Lab, United Launch Alliance, Relativity Space, BAE Systems. Updated 1 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/systems-test?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -34,7 +34,6 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **United Launch Alliance** | [Human Spaceflight Integration Systems Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/human-spaceflight-integration-systems-engineer-1?utm_source=github&utm_medium=new-grad-list) | Centennial, CO | $67,895–$113,159/yr | Dec 4 |
 | **Lockheed Martin** | [Early Career Model Based Test Engineer](https://spacejobs.now/jobs/lockheed-martin/early-career-model-based-test-engineer?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $79,300–$147,300/yr | Dec 3 |
 | **Frontgrade Technologies** | [Test Engineer II](https://spacejobs.now/jobs/frontgrade/test-engineer-ii?utm_source=github&utm_medium=new-grad-list) | Hauppauge, NY | $91,093–$113,866/yr | Dec 2 |
-| **L3Harris** | [Associate, Integration / Test Engineer 1](https://spacejobs.now/jobs/l3harris/associate-integration-test-engineer-1?utm_source=github&utm_medium=new-grad-list) | Colorado Springs, CO | $59,000–$110,000/yr | Dec 2 |
 | **Lockheed Martin** | [Systems Engineer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-asc-e1?utm_source=github&utm_medium=new-grad-list) | Littleton, CO and 2 more | $65,500–$135,200/yr | Dec 1 |
 | **United Launch Alliance** | [Systems Test Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-1?utm_source=github&utm_medium=new-grad-list) | Pueblo, CO | $64,740–$107,900/yr | Nov 25 |
 | **United Launch Alliance** | [Electrical Test Engineer 1](https://spacejobs.now/jobs/united-launch-alliance/electrical-test-engineer-1?utm_source=github&utm_medium=new-grad-list) | Decatur, AL | $61,657–$102,762/yr | Nov 21 |
@@ -53,6 +52,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Rocket Lab** | [Integration & Test Engineer I](https://spacejobs.now/jobs/rocket-lab/integration-test-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $83,000–$114,000/yr | Oct 14 |
 | **Lockheed Martin** | [Systems Engineer Junior - MBSE Top Secret](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-junior-mbse-top-secret?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $79,300–$147,300/yr | Oct 6 |
 | **Lockheed Martin** | [System Integration & Test Engineer 1](https://spacejobs.now/jobs/lockheed-martin/system-integration-test-engineer-1?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $65,500–$121,700/yr | Oct 1 |
+| **CesiumAstro** | [Communication Systems Engineer I](https://spacejobs.now/jobs/cesiumastro/communication-systems-engineer-i?utm_source=github&utm_medium=new-grad-list) | El Segundo, CA | $100,000–$121,000/yr | Sep 24 |
 | **Matter Intelligence** | [Early Career Systems Engineer](https://spacejobs.now/jobs/matter-intelligence/early-career-systems-engineer?utm_source=github&utm_medium=new-grad-list) | El Segundo |  | Sep 15 |
 | **Relativity Space** | [Instrumentation and Controls Engineer I (Operations)](https://spacejobs.now/jobs/relativity-space/instrumentation-and-controls-engineer-i-operations?utm_source=github&utm_medium=new-grad-list) | Mississippi | $90,000–$136,000/yr | Jun 24 |
 | **Relativity Space** | [Propulsion Test Engineer I](https://spacejobs.now/jobs/relativity-space/propulsion-test-engineer-i?utm_source=github&utm_medium=new-grad-list) | Mississippi | $90,000–$136,000/yr | Apr 23 |

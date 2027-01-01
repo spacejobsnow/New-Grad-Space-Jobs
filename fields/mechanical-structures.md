@@ -1,11 +1,11 @@
 ---
 title: "Entry-level mechanical, structures and thermal jobs at space companies (new grad 2026 and 2027)"
-description: "52 open entry-level mechanical, structures and thermal roles at space companies in the US (SpaceX, Relativity Space, Firefly Aerospace, Lockheed Martin and more), updated daily."
+description: "53 open entry-level mechanical, structures and thermal roles at space companies in the US (SpaceX, Relativity Space, Firefly Aerospace, United Launch Alliance and more), updated daily."
 ---
 
 # Entry-level mechanical, structures and thermal jobs at space companies (new grad 2026 and 2027)
 
-**52 open in the United States at 15 companies, most at SpaceX, Relativity Space, Firefly Aerospace, Lockheed Martin, United Launch Alliance. Updated 1 Jan 2027.**
+**53 open in the United States at 15 companies, most at SpaceX, Relativity Space, Firefly Aerospace, United Launch Alliance, Lockheed Martin. Updated 1 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/mechanical-structures?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -29,6 +29,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Firefly Aerospace** | [Fluid Systems Engineer I/II (Spacecraft)](https://spacejobs.now/jobs/firefly-aerospace/fluid-systems-engineer-i-ii-spacecraft?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Dec 4 |
 | **Lockheed Martin** | [Engineering Design Checking Asc - E1](https://spacejobs.now/jobs/lockheed-martin/engineering-design-checking-asc-e1?utm_source=github&utm_medium=new-grad-list) | Vandenberg AFB, CA | $55,700–$103,400/yr | Dec 2 |
 | **ThinkOrbital** | [Junior Mechanical Engineer](https://spacejobs.now/jobs/thinkorbital/junior-mechanical-engineer?utm_source=github&utm_medium=new-grad-list) | Boulder, Colorado | $85,000–$115,000/yr • Offers Equity | Dec 1 |
+| **Firefly Aerospace** | [Mechanical Engineer I (Unpressurized Structures)](https://spacejobs.now/jobs/firefly-aerospace/mechanical-engineer-i-unpressurized-structures?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Nov 28 |
 | **Relativity Space** | [New Grad 2027 - Thermal Engineer I](https://spacejobs.now/jobs/relativity-space/new-grad-2027-thermal-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Nov 24 |
 | **Relativity Space** | [New Grad 2027 - Aerodynamics Engineer I](https://spacejobs.now/jobs/relativity-space/new-grad-2027-aerodynamics-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Nov 24 |
 | **Relativity Space** | [Vehicle Fluids Engineer I](https://spacejobs.now/jobs/relativity-space/vehicle-fluids-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Nov 24 |

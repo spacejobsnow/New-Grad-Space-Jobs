@@ -1,11 +1,11 @@
 ---
 title: "Entry-level space and aerospace jobs in California (new grad 2026 and 2027)"
-description: "120 open entry-level space jobs in California (Relativity Space, Rocket Lab, SpaceX, Lockheed Martin and more), updated daily."
+description: "121 open entry-level space jobs in California (Relativity Space, Rocket Lab, SpaceX, Lockheed Martin and more), updated daily."
 ---
 
 # Entry-level space and aerospace jobs in California (new grad 2026 and 2027)
 
-**120 open at 21 companies, most at Relativity Space, Rocket Lab, SpaceX, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL). Updated 1 Jan 2027.**
+**121 open at 22 companies, most at Relativity Space, Rocket Lab, SpaceX, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL). Updated 1 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/california?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -110,6 +110,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **SpaceX** | [New Graduate Engineer, Software (Starfall)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-software-starfall?utm_source=github&utm_medium=new-grad-list) | Hawthorne, CA | $125,000–$160,000/yr | Sep 29 |
 | **Relativity Space** | [Factory Test Technical Specialist I - 2nd Shift](https://spacejobs.now/jobs/relativity-space/factory-test-technical-specialist-i-2nd-shift?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $33.80–$60.30/hr | Sep 28 |
 | **Rocket Lab** | [Spacecraft Structural Analysis Engineer I](https://spacejobs.now/jobs/rocket-lab/spacecraft-structural-analysis-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, CA | $82,400–$113,300/yr | Sep 28 |
+| **CesiumAstro** | [Communication Systems Engineer I](https://spacejobs.now/jobs/cesiumastro/communication-systems-engineer-i?utm_source=github&utm_medium=new-grad-list) | El Segundo, CA | $100,000–$121,000/yr | Sep 24 |
 | **Relativity Space** | [Materials & Processes Engineer I](https://spacejobs.now/jobs/relativity-space/materials-processes-engineer-i?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $90,000–$136,000/yr | Sep 22 |
 | **Lockheed Martin** | [PWB Analyst Asc - E1](https://spacejobs.now/jobs/lockheed-martin/pwb-analyst-asc-e1?utm_source=github&utm_medium=new-grad-list) | Sunnyvale, CA | $61,900–$114,900/yr | Sep 21 |
 | **SpaceX** | [New Graduate Engineer, Security Software (Starshield)](https://spacejobs.now/jobs/spacex/new-graduate-engineer-security-software-starshield?utm_source=github&utm_medium=new-grad-list) | Washington, DC and 1 more | $130,000–$160,000/yr | Sep 11 |

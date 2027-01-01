@@ -1,11 +1,11 @@
 ---
 title: "Firefly Aerospace new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "17 open entry-level Firefly Aerospace roles in the US (Mechanical, structures and thermal; Propulsion; Manufacturing), updated daily."
+description: "18 open entry-level Firefly Aerospace roles in the US (Mechanical, structures and thermal; Propulsion; Manufacturing), updated daily."
 ---
 
 # Firefly Aerospace new grad and entry-level jobs
 
-**17 open in the United States. Updated 1 Jan 2027.**
+**18 open in the United States. Updated 1 Jan 2027.**
 
 Every Firefly Aerospace role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from Firefly Aerospace's own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/firefly-aerospace?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -19,6 +19,7 @@ Every Firefly Aerospace role whose posting asks for no prior experience, names n
 | **Firefly Aerospace** | [(DoW SkillBridge) Mechanical Engineer I](https://spacejobs.now/jobs/firefly-aerospace/dow-skillbridge-mechanical-engineer-i?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Dec 17 |
 | **Firefly Aerospace** | [Fluid Systems Engineer I/II (Eclipse)](https://spacejobs.now/jobs/firefly-aerospace/fluid-systems-engineer-i-ii-eclipse?utm_source=github&utm_medium=new-grad-list) | Briggs, TX |  | Dec 9 |
 | **Firefly Aerospace** | [Fluid Systems Engineer I/II (Spacecraft)](https://spacejobs.now/jobs/firefly-aerospace/fluid-systems-engineer-i-ii-spacecraft?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Dec 4 |
+| **Firefly Aerospace** | [Mechanical Engineer I (Unpressurized Structures)](https://spacejobs.now/jobs/firefly-aerospace/mechanical-engineer-i-unpressurized-structures?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Nov 28 |
 | **Firefly Aerospace** | [Propulsion Engineer I (Valves)](https://spacejobs.now/jobs/firefly-aerospace/propulsion-engineer-i-valves?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Nov 13 |
 | **Firefly Aerospace** | [Launch Vehicle Integration Engineer I](https://spacejobs.now/jobs/firefly-aerospace/launch-vehicle-integration-engineer-i?utm_source=github&utm_medium=new-grad-list) | Briggs, TX |  | Nov 12 |
 | **Firefly Aerospace** | [AFP Operator I](https://spacejobs.now/jobs/firefly-aerospace/afp-operator-i?utm_source=github&utm_medium=new-grad-list) | Briggs, TX |  | Oct 29 |

@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "27 open entry-level Rocket Lab roles in the US (Systems, integration and test; RF, communications and payloads; Quality and mission assurance), updated daily."
+description: "27 open entry-level Rocket Lab roles in the US (Systems, integration and test; RF, communications and payloads; Manufacturing), updated daily."
 ---
 
 # Rocket Lab new grad and entry-level jobs

@@ -1,11 +1,11 @@
 ---
 title: "Entry-level manufacturing jobs at space companies (new grad 2026 and 2027)"
-description: "74 open entry-level manufacturing roles at space companies in the US (Relativity Space, Lockheed Martin, SpaceX, Northrop Grumman and more), updated daily."
+description: "76 open entry-level manufacturing roles at space companies in the US (Relativity Space, Lockheed Martin, SpaceX, Northrop Grumman and more), updated daily."
 ---
 
 # Entry-level manufacturing jobs at space companies (new grad 2026 and 2027)
 
-**74 open in the United States at 21 companies, most at Relativity Space, Lockheed Martin, SpaceX, Northrop Grumman, AST SpaceMobile. Updated 1 Jan 2027.**
+**76 open in the United States at 21 companies, most at Relativity Space, Lockheed Martin, SpaceX, Northrop Grumman, AST SpaceMobile. Updated 1 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/manufacturing?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -13,6 +13,8 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
+| **Karman Space & Defense** | [Materials Test Lab Technician I](https://spacejobs.now/jobs/karman-space-defense/materials-test-lab-technician-i?utm_source=github&utm_medium=new-grad-list) | Seattle, Washington | $23.50–$32/hr | Dec 31 |
+| **Karman Space & Defense** | [Machinist I](https://spacejobs.now/jobs/karman-space-defense/machinist-i?utm_source=github&utm_medium=new-grad-list) | Mount Vernon, Washington | $22.50–$31/hr | Dec 31 |
 | **CesiumAstro** | [CNC Machinist I](https://spacejobs.now/jobs/cesiumastro/cnc-machinist-i?utm_source=github&utm_medium=new-grad-list) | Austin, TX |  | Dec 29 |
 | **Relativity Space** | [Structures Technician I, First Shift](https://spacejobs.now/jobs/relativity-space/structures-technician-i-first-shift?utm_source=github&utm_medium=new-grad-list) | Long Beach, California | $22.58–$38.37/hr | Dec 29 |
 | **SpaceX** | [Entry Level Laser Production Technician](https://spacejobs.now/jobs/spacex/entry-level-laser-production-technician?utm_source=github&utm_medium=new-grad-list) | Redmond, WA | $25.00–$29.50/hr | Dec 28 |

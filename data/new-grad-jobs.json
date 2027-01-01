@@ -4,6 +4,48 @@
  "updated": "2027-01-01",
  "jobs": [
   {
+   "company": "Karman Space & Defense",
+   "title": "Materials Test Lab Technician I",
+   "location": "Seattle, Washington",
+   "in_us": true,
+   "states": [
+    "WA"
+   ],
+   "pay": "$23.50\u2013$32/hr",
+   "term": "posted-this-week",
+   "field": "manufacturing",
+   "posted": "2026-12-31",
+   "url": "https://spacejobs.now/jobs/karman-space-defense/materials-test-lab-technician-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Karman Space & Defense",
+   "title": "Machinist I",
+   "location": "Mount Vernon, Washington",
+   "in_us": true,
+   "states": [
+    "WA"
+   ],
+   "pay": "$22.50\u2013$31/hr",
+   "term": "posted-this-week",
+   "field": "manufacturing",
+   "posted": "2026-12-31",
+   "url": "https://spacejobs.now/jobs/karman-space-defense/machinist-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Voyager Technologies",
+   "title": "GNC Engineer Entry Level",
+   "location": "Pittsburgh, PA",
+   "in_us": true,
+   "states": [
+    "PA"
+   ],
+   "pay": null,
+   "term": "posted-this-week",
+   "field": "gnc-flight-software",
+   "posted": "2026-12-31",
+   "url": "https://spacejobs.now/jobs/voyager/gnc-engineer-entry-level?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "True Anomaly",
    "title": "Financial Analyst, Program Finance",
    "location": "Denver, CO",
@@ -1725,20 +1767,6 @@
    "url": "https://spacejobs.now/jobs/rocket-lab/quality-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
-   "company": "L3Harris",
-   "title": "Associate, Integration / Test Engineer 1",
-   "location": "Colorado Springs, CO",
-   "in_us": true,
-   "states": [
-    "CO"
-   ],
-   "pay": "$59,000\u2013$110,000/yr",
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-12-02",
-   "url": "https://spacejobs.now/jobs/l3harris/associate-integration-test-engineer-1?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
    "company": "CesiumAstro",
    "title": "Electrical Engineer I",
    "location": "Westminster, CO",
@@ -1906,6 +1934,20 @@
    "field": "manufacturing",
    "posted": "2026-11-30",
    "url": "https://spacejobs.now/jobs/lockheed-martin/service-mechanic-asc?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "Firefly Aerospace",
+   "title": "Mechanical Engineer I (Unpressurized Structures)",
+   "location": "Cedar Park, TX",
+   "in_us": true,
+   "states": [
+    "TX"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "mechanical-structures",
+   "posted": "2026-11-28",
+   "url": "https://spacejobs.now/jobs/firefly-aerospace/mechanical-engineer-i-unpressurized-structures?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Rocket Lab",
@@ -3390,6 +3432,20 @@
   },
   {
    "company": "United Launch Alliance",
+   "title": "Systems Test Engineer 1 (3x12 Fri-Sun Day Shift)",
+   "location": "Decatur, AL",
+   "in_us": true,
+   "states": [
+    "AL"
+   ],
+   "pay": null,
+   "term": null,
+   "field": "systems-test",
+   "posted": "2026-10-30",
+   "url": "https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-1-3x12-fri-sun-day-shift?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
+   "company": "United Launch Alliance",
    "title": "Contamination Control Engineer 1",
    "location": "Cape Canaveral, FL and 1 more",
    "in_us": true,
@@ -3402,20 +3458,6 @@
    "field": "quality-safety",
    "posted": "2026-10-30",
    "url": "https://spacejobs.now/jobs/united-launch-alliance/contamination-control-engineer-1?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "United Launch Alliance",
-   "title": "Systems Test Engineer 1 (3x12 Fri-Sun Day Shift)",
-   "location": "Decatur, AL",
-   "in_us": true,
-   "states": [
-    "AL"
-   ],
-   "pay": null,
-   "term": null,
-   "field": "systems-test",
-   "posted": "2026-10-30",
-   "url": "https://spacejobs.now/jobs/united-launch-alliance/systems-test-engineer-1-3x12-fri-sun-day-shift?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Cowboy Space",
@@ -4391,6 +4433,20 @@
    "url": "https://spacejobs.now/jobs/rocket-lab/spacecraft-structural-analysis-engineer-i?utm_source=github&utm_medium=new-grad-list"
   },
   {
+   "company": "CesiumAstro",
+   "title": "Communication Systems Engineer I",
+   "location": "El Segundo, CA",
+   "in_us": true,
+   "states": [
+    "CA"
+   ],
+   "pay": "$100,000\u2013$121,000/yr",
+   "term": null,
+   "field": "systems-test",
+   "posted": "2026-09-24",
+   "url": "https://spacejobs.now/jobs/cesiumastro/communication-systems-engineer-i?utm_source=github&utm_medium=new-grad-list"
+  },
+  {
    "company": "Relativity Space",
    "title": "Apprentice Propulsion Test Technician",
    "location": "Mississippi",
@@ -4697,20 +4753,6 @@
    "field": "gnc-flight-software",
    "posted": "2026-08-25",
    "url": "https://spacejobs.now/jobs/true-anomaly/flight-software-engineer-i-temp-to-hire?utm_source=github&utm_medium=new-grad-list"
-  },
-  {
-   "company": "Amazon Leo",
-   "title": "Software Development Engineer, Amazon Leo, Early Career - 2026",
-   "location": "Redmond, Washington",
-   "in_us": true,
-   "states": [
-    "WA"
-   ],
-   "pay": "$129,000/yr",
-   "term": null,
-   "field": "ground-software",
-   "posted": "2026-08-25",
-   "url": "https://spacejobs.now/jobs/amazon-leo/software-development-engineer-amazon-leo-early-career-2026?utm_source=github&utm_medium=new-grad-list"
   },
   {
    "company": "Relativity Space",
