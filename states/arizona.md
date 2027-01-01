@@ -5,7 +5,7 @@ description: "8 open entry-level space jobs in Arizona (Iridium, Rocket Lab, Hon
 
 # Entry-level space and aerospace jobs in Arizona (new grad 2026 and 2027)
 
-**8 open at 3 companies, most at Iridium, Rocket Lab, Honeywell Aerospace. Updated 31 Dec 2026.**
+**8 open at 3 companies, most at Iridium, Rocket Lab, Honeywell Aerospace. Updated 1 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/arizona?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

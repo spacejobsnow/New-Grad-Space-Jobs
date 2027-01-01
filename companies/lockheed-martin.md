@@ -5,7 +5,7 @@ description: "56 open entry-level Lockheed Martin roles in the US (Manufacturing
 
 # Lockheed Martin new grad and entry-level jobs
 
-**56 open in the United States. Updated 31 Dec 2026.**
+**56 open in the United States. Updated 1 Jan 2027.**
 
 Every Lockheed Martin role whose posting asks for no prior experience, names new or recent graduates, or is an early-career level, read each night from Lockheed Martin's own careers site by [SpaceJobs.Now](https://spacejobs.now/employers/lockheed-martin?utm_source=github&utm_medium=new-grad-list). Each role opens its full posting there, with how to apply. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
