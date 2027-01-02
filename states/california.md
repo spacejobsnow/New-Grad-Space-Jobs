@@ -5,7 +5,7 @@ description: "121 open entry-level space jobs in California (Relativity Space, R
 
 # Entry-level space and aerospace jobs in California (new grad 2026 and 2027)
 
-**121 open at 22 companies, most at Relativity Space, Rocket Lab, SpaceX, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL). Updated 1 Jan 2027.**
+**121 open at 22 companies, most at Relativity Space, Rocket Lab, SpaceX, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL). Updated 2 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/california?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 

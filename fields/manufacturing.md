@@ -5,7 +5,7 @@ description: "76 open entry-level manufacturing roles at space companies in the 
 
 # Entry-level manufacturing jobs at space companies (new grad 2026 and 2027)
 
-**76 open in the United States at 21 companies, most at Relativity Space, Lockheed Martin, SpaceX, Northrop Grumman, AST SpaceMobile. Updated 1 Jan 2027.**
+**76 open in the United States at 21 companies, most at Relativity Space, Lockheed Martin, SpaceX, Northrop Grumman, AST SpaceMobile. Updated 2 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/manufacturing?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
