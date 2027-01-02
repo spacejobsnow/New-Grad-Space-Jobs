@@ -1,11 +1,11 @@
 ---
 title: "Entry-level avionics and electrical jobs at space companies (new grad 2026 and 2027)"
-description: "34 open entry-level avionics and electrical roles at space companies in the US (SpaceX, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), United Launch Alliance and more), updated daily."
+description: "35 open entry-level avionics and electrical roles at space companies in the US (SpaceX, Lockheed Martin, United Launch Alliance, NASA Jet Propulsion Laboratory (JPL) and more), updated daily."
 ---
 
 # Entry-level avionics and electrical jobs at space companies (new grad 2026 and 2027)
 
-**34 open in the United States at 17 companies, most at SpaceX, Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), United Launch Alliance, Firefly Aerospace. Updated 2 Jan 2027.**
+**35 open in the United States at 18 companies, most at SpaceX, Lockheed Martin, United Launch Alliance, NASA Jet Propulsion Laboratory (JPL), Firefly Aerospace. Updated 2 Jan 2027.**
 
 Read each night from each company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience/avionics-electrical?utm_source=github&utm_medium=new-grad-list), which shows the same list with pay, filters and the full postings. Many roles require US citizenship or US person status (export rules); each role's page says so.
 
@@ -17,6 +17,7 @@ Read each night from each company's own careers site by [SpaceJobs.Now](https://
 | **Voyager Technologies** | [Cable Harness Engineer I](https://spacejobs.now/jobs/voyager/cable-harness-engineer-i?utm_source=github&utm_medium=new-grad-list) | Pittsburgh, PA |  | Dec 24 |
 | **BAE Systems Space & Mission Systems** | [Project Engineer I - Electrical](https://spacejobs.now/jobs/bae-systems-space/project-engineer-i-electrical?utm_source=github&utm_medium=new-grad-list) | Westminster, CO | $118,095–$200,762/yr | Dec 23 |
 | **BAE Systems Space & Mission Systems** | [Project Engineer I – Electrical Harness](https://spacejobs.now/jobs/bae-systems-space/project-engineer-i-electrical-harness?utm_source=github&utm_medium=new-grad-list) | Westminster, CO | $118,095–$200,762/yr | Dec 23 |
+| **Boeing** | [Entry Level Command and Data Handling Network Engineer (Autonomous Navigation Systems)](https://spacejobs.now/jobs/boeing/entry-level-command-and-data-handling-network-engineer-autonomous-navigation-systems?utm_source=github&utm_medium=new-grad-list) | El Segundo, CA | $80,750–$109,250/yr | Dec 23 |
 | **Firefly Aerospace** | [(DoW SkillBridge) Wire Harness Electrical Engineer I](https://spacejobs.now/jobs/firefly-aerospace/dow-skillbridge-wire-harness-electrical-engineer-i?utm_source=github&utm_medium=new-grad-list) | Cedar Park, TX |  | Dec 17 |
 | **METECS** | [Junior Electrical Engineer](https://spacejobs.now/jobs/metecs/junior-electrical-engineer?utm_source=github&utm_medium=new-grad-list) | Houston, TX |  | Dec 17 |
 | **Lockheed Martin** | [Component Engineer Asc - Early Career](https://spacejobs.now/jobs/lockheed-martin/component-engineer-asc-early-career?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $65,500–$121,700/yr | Dec 16 |

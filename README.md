@@ -2,7 +2,7 @@
 
 Every open entry-level job at space companies, read each night from the company's own careers site by [SpaceJobs.Now](https://spacejobs.now/space-jobs-no-experience?utm_source=github&utm_medium=new-grad-list), a free job board for the space industry. A role is listed when its posting asks for no prior experience, names new or recent graduates, or is an early-career level.
 
-**353 open in the United States, 31 in Europe, Canada and Asia-Pacific, at 66 companies. Updated 2 Jan 2027.**
+**354 open in the United States, 31 in Europe, Canada and Asia-Pacific, at 67 companies. Updated 2 Jan 2027.**
 
 A role is added when the company posts it and taken off when the company takes it down. Pay is shown only where the posting states it. Each role opens its page on SpaceJobs.Now with the full posting, who may apply and how.
 
@@ -22,7 +22,7 @@ Many US roles require US citizenship or US person status (export rules); each ro
 - [Software and IT](fields/ground-software.md) (25 in the US)
 - [Flight software and GNC](fields/gnc-flight-software.md) (24 in the US)
 - [Mechanical, structures and thermal](fields/mechanical-structures.md) (53 in the US)
-- [Avionics and electrical](fields/avionics-electrical.md) (34 in the US)
+- [Avionics and electrical](fields/avionics-electrical.md) (35 in the US)
 - [RF, communications and payloads](fields/rf-communications.md) (10 in the US)
 - [Propulsion](fields/propulsion.md) (12 in the US)
 - [Systems, integration and test](fields/systems-test.md) (45 in the US)
@@ -35,7 +35,7 @@ Many US roles require US citizenship or US person status (export rules); each ro
 
 ## By state
 
-[California](states/california.md) (121), [Colorado](states/colorado.md) (82), [Texas](states/texas.md) (58), [Washington](states/washington.md) (35), [Florida](states/florida.md) (16), [Alabama](states/alabama.md) (11), [Pennsylvania](states/pennsylvania.md) (10), [Arizona](states/arizona.md) (8), [Virginia](states/virginia.md) (8), [Mississippi](states/mississippi.md) (7), [Maryland](states/maryland.md) (4), [New Mexico](states/new-mexico.md) (4), [District of Columbia](states/district-of-columbia.md) (3), [New York](states/new-york.md) (3), [Utah](states/utah.md) (2)
+[California](states/california.md) (122), [Colorado](states/colorado.md) (82), [Texas](states/texas.md) (58), [Washington](states/washington.md) (35), [Florida](states/florida.md) (16), [Alabama](states/alabama.md) (11), [Pennsylvania](states/pennsylvania.md) (10), [Arizona](states/arizona.md) (8), [Virginia](states/virginia.md) (8), [Mississippi](states/mississippi.md) (7), [Maryland](states/maryland.md) (4), [New Mexico](states/new-mexico.md) (4), [District of Columbia](states/district-of-columbia.md) (3), [New York](states/new-york.md) (3), [Utah](states/utah.md) (2)
 
 ## By company
 
@@ -48,7 +48,7 @@ Many US roles require US citizenship or US person status (export rules); each ro
 - [Entry-level space jobs that need a security clearance](https://spacejobs.now/space-jobs-with-security-clearance/entry-level?utm_source=github&utm_medium=new-grad-list) (ROTC, veterans, clearance-eligible graduates)
 - [What space employers pay, by employer and kind of work](https://spacejobs.now/salaries?utm_source=github&utm_medium=new-grad-list)
 
-## United States (353)
+## United States (354)
 
 | Company | Role | Location | Pay | Posted |
 |---|---|---|---|---|
@@ -81,6 +81,7 @@ Many US roles require US citizenship or US person status (export rules); each ro
 | **Northrop Grumman** | [Cable and Harness Technician – Level 1 or Level 2](https://spacejobs.now/jobs/northrop-grumman/cable-and-harness-technician-level-1-or-level-2?utm_source=github&utm_medium=new-grad-list) | Sterling, VA | $48,600–$81,000/yr | Dec 23 |
 | **Northrop Grumman** | [Electronic Technician - Level 1 or Level 2](https://spacejobs.now/jobs/northrop-grumman/electronic-technician-level-1-or-level-2?utm_source=github&utm_medium=new-grad-list) | Dulles, VA | $48,600–$81,000/yr | Dec 23 |
 | **Northrop Grumman** | [Production Test Technician - Level 1 or Level 2](https://spacejobs.now/jobs/northrop-grumman/production-test-technician-level-1-or-level-2?utm_source=github&utm_medium=new-grad-list) | Dulles, VA | $44,600–$74,300/yr | Dec 23 |
+| **Boeing** | [Entry Level Command and Data Handling Network Engineer (Autonomous Navigation Systems)](https://spacejobs.now/jobs/boeing/entry-level-command-and-data-handling-network-engineer-autonomous-navigation-systems?utm_source=github&utm_medium=new-grad-list) | El Segundo, CA | $80,750–$109,250/yr | Dec 23 |
 | **Lockheed Martin** | [UX Designer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/ux-designer-asc-e1?utm_source=github&utm_medium=new-grad-list) | Cape Canaveral, FL | $58,200–$108,200/yr | Dec 22 |
 | **Lockheed Martin** | [Program Quality Engineer Asc - E1](https://spacejobs.now/jobs/lockheed-martin/program-quality-engineer-asc-e1?utm_source=github&utm_medium=new-grad-list) | Littleton, CO | $65,500–$121,700/yr | Dec 22 |
 | **Frontgrade Technologies** | [Production Test Technician I, 2nd Shift](https://spacejobs.now/jobs/frontgrade/production-test-technician-i-2nd-shift?utm_source=github&utm_medium=new-grad-list) | Carlsbad, CA | $20.75–$24.91/hr | Dec 22 |

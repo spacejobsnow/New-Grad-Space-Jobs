@@ -1,6 +1,6 @@
 ---
 title: "CesiumAstro new grad and entry-level jobs (2026 and 2027 graduates)"
-description: "5 open entry-level CesiumAstro roles in the US (Manufacturing; Avionics and electrical; Business and programs), updated daily."
+description: "5 open entry-level CesiumAstro roles in the US (Manufacturing; Business and programs; Systems, integration and test), updated daily."
 ---
 
 # CesiumAstro new grad and entry-level jobs
